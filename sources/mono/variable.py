@@ -85,12 +85,13 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
         if hits:
             hits.sort(); a, b = hits[0], hits[1]
             mid, h = (a + b) / 2, stem * .72
-            cs = [[(x, max(y, 0) if y > -150 else y) for x, y in c] for c in cs]
-            top = max(y for c in cs for x, y in c if a - 40 <= x <= b + 40 and y <= 1200)
             if root == 'I':
-                bars = [m.bar(mid - 330, mid + 330, 0, h), m.bar(mid - 330, mid + 330, 1000 - h, h)]
+                cs = [[(x, (h / 2 if -150 < y < h / 2 else 1000 - h / 2 if 1000 - h / 2 < y <= 1010 else y) if a - 40 <= x <= b + 40 else y) for x, y in c] for c in cs]
+                bars = [m.foot(mid - 330, mid + 330, 0, h), m.foot(mid - 330, mid + 330, 1000 - h, h)]
             else:
-                bars = [m.bar(mid - 310, mid + 330, 0, h), m.bar(a - 250, mid, top - h - 55, h)]
+                cs = [[(x, h / 2 if -150 < y < h / 2 and a - 40 <= x <= b + 40 else y) for x, y in c] for c in cs]
+                top = max(y for c in cs for x, y in c if a - 40 <= x <= b + 40 and y <= 1200)
+                bars = [m.foot(mid - 310, mid + 330, 0, h), m.foot(a - 250, mid, top - h - 55, h)]
             extra = [r for g in bars for r in rings(g)]
     if ch in ('(', ')'): cs = rings(m.paren(box(*bounds(cs)), stem, ch == '('))
     if ch and ch in m.PUNCT:

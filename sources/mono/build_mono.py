@@ -75,7 +75,7 @@ def thin_sideways(g, d):
     frame = box(x0 - 2 * d, y0 - 50, x1 + 2 * d, y1 + 50)
     return box(x0 - d, y0, x1 + d, y1).difference(thicken(frame.difference(g), d))
 
-def bar(x0, x1, y0, h):
+def foot(x0, x1, y0, h):
     """a foot or flag, its ends cut on the star's 72.8 degree line"""
     k = h * .31
     return Polygon([(x0, y0), (x1 - k, y0), (x1, y0 + h), (x0 + k, y0 + h)])
@@ -93,9 +93,9 @@ def footed(g, ch, stem):
     g = g.difference(box(-2000, -600, 4000, 0))            # the slanted stem end dips below the foot
     if base == 'I':
         x0, y0, x1, y1 = g.intersection(box(a - 1, 0, b + 1, 1010)).bounds
-        return unary_union([g, bar(mid - 330, mid + 330, 0, h), bar(mid - 330, mid + 330, 1000 - h, h)])
+        return unary_union([g, foot(mid - 330, mid + 330, 0, h), foot(mid - 330, mid + 330, 1000 - h, h)])
     top = g.intersection(box(a - 1, 0, b + 1, 1200)).bounds[3]
-    return unary_union([g, bar(mid - 310, mid + 330, 0, h), bar(a - 250, mid, top - h - 55, h)])
+    return unary_union([g, foot(mid - 310, mid + 330, 0, h), foot(a - 250, mid, top - h - 55, h)])
 
 def pentagon(cx, cy, r):
     """the star's core, point down"""
