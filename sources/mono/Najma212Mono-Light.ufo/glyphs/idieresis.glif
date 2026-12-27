@@ -2,32 +2,28 @@
 <glyph name="idieresis" format="2">
   <advance width="680"/>
   <unicode hex="00EF"/>
-  <anchor x="401" y="1096" name="top"/>
-  <anchor x="401" y="-70" name="bottom"/>
+  <anchor x="340" y="1096" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="565" y="859" type="line"/>
-      <point x="547" y="924" type="line"/>
-      <point x="489" y="924" type="line"/>
-      <point x="471" y="859" type="line"/>
-      <point x="518" y="819" type="line"/>
+      <point x="428" y="924" type="line"/>
+      <point x="410" y="858" type="line"/>
+      <point x="457" y="818" type="line"/>
+      <point x="503" y="858" type="line"/>
+      <point x="486" y="924" type="line"/>
     </contour>
     <contour>
-      <point x="356" y="557" type="line"/>
-      <point x="356" y="0" type="line"/>
-      <point x="443" y="48" type="line"/>
-      <point x="443" y="702" type="line"/>
-      <point x="356" y="654" type="line"/>
-      <point x="356" y="636" type="line"/>
-      <point x="139" y="636" type="line"/>
-      <point x="115" y="557" type="line"/>
+      <point x="383" y="48" type="line"/>
+      <point x="383" y="703" type="line"/>
+      <point x="297" y="654" type="line"/>
+      <point x="297" y="0" type="line"/>
     </contour>
     <contour>
-      <point x="327" y="859" type="line"/>
-      <point x="310" y="924" type="line"/>
+      <point x="194" y="924" type="line"/>
+      <point x="177" y="858" type="line"/>
+      <point x="223" y="818" type="line"/>
+      <point x="270" y="858" type="line"/>
       <point x="252" y="924" type="line"/>
-      <point x="234" y="859" type="line"/>
-      <point x="281" y="819" type="line"/>
     </contour>
   </outline>
 </glyph>

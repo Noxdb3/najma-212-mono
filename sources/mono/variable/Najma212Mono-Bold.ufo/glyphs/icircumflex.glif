@@ -2,29 +2,23 @@
 <glyph name="icircumflex" format="2">
   <advance width="680"/>
   <unicode hex="00EE"/>
-  <anchor x="393" y="1098" name="top"/>
-  <anchor x="393" y="-70" name="bottom"/>
+  <anchor x="340" y="1098" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="304" y="0" type="line"/>
-      <point x="483" y="85" type="line"/>
-      <point x="483" y="741" type="line"/>
-      <point x="304" y="655" type="line"/>
+      <point x="249" y="0" type="line"/>
+      <point x="431" y="86" type="line"/>
+      <point x="431" y="742" type="line"/>
+      <point x="249" y="656" type="line"/>
     </contour>
     <contour>
-      <point x="317" y="764" type="line"/>
-      <point x="394" y="828" type="line"/>
-      <point x="470" y="764" type="line"/>
-      <point x="653" y="764" type="line"/>
-      <point x="477" y="942" type="line"/>
-      <point x="311" y="942" type="line"/>
-      <point x="135" y="764" type="line"/>
-    </contour>
-    <contour>
-      <point x="374" y="434" type="line"/>
-      <point x="422" y="581" type="line"/>
-      <point x="95" y="581" type="line"/>
-      <point x="47" y="434" type="line"/>
+      <point x="264" y="762" type="line"/>
+      <point x="340" y="826" type="line"/>
+      <point x="416" y="762" type="line"/>
+      <point x="602" y="762" type="line"/>
+      <point x="424" y="942" type="line"/>
+      <point x="256" y="942" type="line"/>
+      <point x="78" y="762" type="line"/>
     </contour>
   </outline>
   <lib>

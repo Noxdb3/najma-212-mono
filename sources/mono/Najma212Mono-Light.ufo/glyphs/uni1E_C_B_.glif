@@ -2,32 +2,28 @@
 <glyph name="uni1ECB" format="2">
   <advance width="680"/>
   <unicode hex="1ECB"/>
-  <anchor x="462" y="1096" name="top"/>
-  <anchor x="462" y="-255" name="bottom"/>
+  <anchor x="340" y="1096" name="top"/>
+  <anchor x="340" y="-255" name="bottom"/>
   <outline>
     <contour>
-      <point x="485" y="1026" type="line"/>
-      <point x="424" y="1026" type="line"/>
-      <point x="405" y="955" type="line"/>
-      <point x="455" y="912" type="line"/>
-      <point x="504" y="955" type="line"/>
+      <point x="298" y="955" type="line"/>
+      <point x="340" y="911" type="line"/>
+      <point x="382" y="954" type="line"/>
+      <point x="366" y="1026" type="line"/>
+      <point x="315" y="1026" type="line"/>
     </contour>
     <contour>
-      <point x="497" y="58" type="line"/>
-      <point x="497" y="702" type="line"/>
-      <point x="412" y="655" type="line"/>
-      <point x="412" y="636" type="line"/>
-      <point x="200" y="636" type="line"/>
-      <point x="176" y="556" type="line"/>
-      <point x="412" y="556" type="line"/>
-      <point x="412" y="10" type="line"/>
+      <point x="304" y="656" type="line"/>
+      <point x="304" y="10" type="line"/>
+      <point x="377" y="58" type="line"/>
+      <point x="377" y="703" type="line"/>
     </contour>
     <contour>
-      <point x="491" y="-154" type="line"/>
-      <point x="476" y="-102" type="line"/>
-      <point x="432" y="-102" type="line"/>
-      <point x="417" y="-154" type="line"/>
-      <point x="454" y="-185" type="line"/>
+      <point x="321" y="-101" type="line"/>
+      <point x="308" y="-153" type="line"/>
+      <point x="340" y="-185" type="line"/>
+      <point x="371" y="-153" type="line"/>
+      <point x="358" y="-101" type="line"/>
     </contour>
   </outline>
 </glyph>

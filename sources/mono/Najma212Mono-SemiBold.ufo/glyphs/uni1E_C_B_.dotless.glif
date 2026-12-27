@@ -1,25 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1ECB.dotless" format="2">
   <advance width="680"/>
-  <anchor x="465" y="790" name="top"/>
-  <anchor x="465" y="-257" name="bottom"/>
+  <anchor x="340" y="790" name="top"/>
+  <anchor x="340" y="-257" name="bottom"/>
   <outline>
     <contour>
-      <point x="386" y="-14" type="line"/>
-      <point x="526" y="60" type="line"/>
-      <point x="526" y="720" type="line"/>
-      <point x="386" y="646" type="line"/>
-      <point x="386" y="606" type="line"/>
-      <point x="190" y="606" type="line"/>
-      <point x="154" y="481" type="line"/>
-      <point x="386" y="481" type="line"/>
+      <point x="401" y="720" type="line"/>
+      <point x="279" y="646" type="line"/>
+      <point x="279" y="-15" type="line"/>
+      <point x="401" y="60" type="line"/>
     </contour>
     <contour>
-      <point x="497" y="-43" type="line"/>
-      <point x="413" y="-43" type="line"/>
-      <point x="387" y="-132" type="line"/>
-      <point x="455" y="-187" type="line"/>
-      <point x="524" y="-132" type="line"/>
+      <point x="303" y="-42" type="line"/>
+      <point x="280" y="-132" type="line"/>
+      <point x="339" y="-187" type="line"/>
+      <point x="399" y="-132" type="line"/>
+      <point x="376" y="-42" type="line"/>
     </contour>
   </outline>
 </glyph>

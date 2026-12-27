@@ -84,20 +84,17 @@ def footed(g, ch, stem):
     """give narrow letters foot strokes so they sit properly in the cell"""
     base = unicodedata.normalize('NFD', ch)[0]
     base = {'ı': 'i', 'ł': 'l', 'ŀ': 'l'}.get(base, base)
-    if base not in 'iIl': return g            # r keeps just its own stroke
+    if base not in 'Il': return g             # i and r keep just their own stroke
     # the stem is the ink that crosses mid x-height
     cut = g.intersection(LineString([(-2000, 350), (4000, 350)]))
     if cut.is_empty: return g
     a, _, b, _ = (cut.geoms[0] if hasattr(cut, 'geoms') else cut).bounds
     mid, h = (a + b) / 2, stem * .72
-    if base != 'i':
-        g = g.difference(box(-2000, -600, 4000, 0))        # the slanted stem end dips below the foot
+    g = g.difference(box(-2000, -600, 4000, 0))            # the slanted stem end dips below the foot
     if base == 'I':
         x0, y0, x1, y1 = g.intersection(box(a - 1, 0, b + 1, 1010)).bounds
         return unary_union([g, bar(mid - 330, mid + 330, 0, h), bar(mid - 330, mid + 330, 1000 - h, h)])
-    top = g.intersection(box(a - 1, 0, b + 1, 690 if base == 'i' else 1200)).bounds[3]
-    if base == 'i':
-        return unary_union([g, bar(a - 250, mid, top - h - 30, h)])
+    top = g.intersection(box(a - 1, 0, b + 1, 1200)).bounds[3]
     return unary_union([g, bar(mid - 310, mid + 330, 0, h), bar(a - 250, mid, top - h - 55, h)])
 
 def pentagon(cx, cy, r):
@@ -270,7 +267,15 @@ def latin(g, n, ch, d_in, stem, master, zero_width):
         g = thicken(affinity.scale(g, s, 1, origin=(0, 0)), own * (1 - s) * (.9 if crowded else 1))
         a, _, b, _ = g.bounds
         scale *= s
-    shift = (-CELL / 2 if zero_width else CELL / 2) - (a + b) / 2
+    if base == 'j' and not zero_width:
+        cut = g.intersection(LineString([(-2000, 350), (4000, 350)]))
+        if not cut.is_empty:
+            sa, _, sb, _ = (cut.geoms[0] if hasattr(cut, 'geoms') else cut).bounds
+            shift = CELL / 2 - (sa + sb) / 2
+        else:
+            shift = CELL / 2 - (a + b) / 2
+    else:
+        shift = (-CELL / 2 if zero_width else CELL / 2) - (a + b) / 2
     g = affinity.translate(g, shift)
     if ch == '0' and not n.startswith('zero.slash'):
         x0, y0, x1, y1 = g.bounds

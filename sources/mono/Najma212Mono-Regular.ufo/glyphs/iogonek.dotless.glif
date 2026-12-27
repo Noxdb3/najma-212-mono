@@ -1,24 +1,20 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="iogonek.dotless" format="2">
   <advance width="680"/>
-  <anchor x="438" y="790" name="top"/>
-  <anchor x="438" y="-191" name="bottom"/>
+  <anchor x="358" y="790" name="top"/>
+  <anchor x="358" y="-191" name="bottom"/>
   <outline>
     <contour>
-      <point x="385" y="4" type="line"/>
-      <point x="489" y="60" type="line"/>
-      <point x="489" y="720" type="line"/>
-      <point x="377" y="659" type="line"/>
-      <point x="377" y="617" type="line"/>
-      <point x="171" y="617" type="line"/>
-      <point x="141" y="516" type="line"/>
-      <point x="377" y="516" type="line"/>
-      <point x="377" y="99" type="line"/>
-      <point x="292" y="29" type="line"/>
-      <point x="352" y="-121" type="line"/>
-      <point x="539" y="-121" type="line"/>
-      <point x="539" y="-53" type="line"/>
-      <point x="415" y="-53" type="line"/>
+      <point x="411" y="60" type="line"/>
+      <point x="411" y="720" type="line"/>
+      <point x="303" y="659" type="line"/>
+      <point x="303" y="99" type="line"/>
+      <point x="221" y="29" type="line"/>
+      <point x="279" y="-121" type="line"/>
+      <point x="459" y="-121" type="line"/>
+      <point x="459" y="-52" type="line"/>
+      <point x="340" y="-52" type="line"/>
+      <point x="312" y="4" type="line"/>
     </contour>
   </outline>
   <lib>

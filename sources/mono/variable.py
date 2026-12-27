@@ -80,18 +80,15 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
         if e - b > 250: cs = move(cs, sy=(y1 - y0) / (e - b), dy=y0 - b * (y1 - y0) / (e - b))
     extra = []
     root = {'\u0131': 'i', '\u0142': 'l', '\u0140': 'l'}.get(base, base)
-    if root in ('i', 'I', 'l'):
+    if root in ('I', 'l'):
         hits = [p[0] + (q[0] - p[0]) * (350 - p[1]) / (q[1] - p[1]) for c in cs for p, q in zip(c, c[1:] + c[:1]) if (p[1] - 350) * (q[1] - 350) < 0]
         if hits:
             hits.sort(); a, b = hits[0], hits[1]
             mid, h = (a + b) / 2, stem * .72
-            if root != 'i':
-                cs = [[(x, max(y, 0) if y > -150 else y) for x, y in c] for c in cs]
-            top = max(y for c in cs for x, y in c if a - 40 <= x <= b + 40 and y <= (690 if root == 'i' else 1200))
+            cs = [[(x, max(y, 0) if y > -150 else y) for x, y in c] for c in cs]
+            top = max(y for c in cs for x, y in c if a - 40 <= x <= b + 40 and y <= 1200)
             if root == 'I':
                 bars = [m.bar(mid - 330, mid + 330, 0, h), m.bar(mid - 330, mid + 330, 1000 - h, h)]
-            elif root == 'i':
-                bars = [m.bar(a - 250, mid, top - h - 30, h)]
             else:
                 bars = [m.bar(mid - 310, mid + 330, 0, h), m.bar(a - 250, mid, top - h - 55, h)]
             extra = [r for g in bars for r in rings(g)]
@@ -123,7 +120,15 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
         cs = offset(move(cs, sx=s), own * (1 - s) * (.9 if crowded else 1) / 2, 0)
         a, _, b, _ = bounds(cs)
         scale *= s
-    shift = (-m.CELL / 2 if zero_width else m.CELL / 2) - (a + b) / 2
+    if base == 'j' and not zero_width:
+        hits = [p[0] + (q[0] - p[0]) * (350 - p[1]) / (q[1] - p[1]) for c in cs for p, q in zip(c, c[1:] + c[:1]) if (p[1] - 350) * (q[1] - 350) < 0]
+        if len(hits) >= 2:
+            hits.sort()
+            shift = m.CELL / 2 - (hits[0] + hits[1]) / 2
+        else:
+            shift = m.CELL / 2 - (a + b) / 2
+    else:
+        shift = (-m.CELL / 2 if zero_width else m.CELL / 2) - (a + b) / 2
     cs = move(cs, dx=shift)
     if ch == '0' and not n.startswith('zero.slash'):
         a, b, e, f = bounds(cs)

@@ -2,25 +2,21 @@
 <glyph name="igrave" format="2">
   <advance width="680"/>
   <unicode hex="00EC"/>
-  <anchor x="430" y="1096" name="top"/>
-  <anchor x="430" y="-70" name="bottom"/>
+  <anchor x="328" y="1096" name="top"/>
+  <anchor x="328" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="320" y="931" type="line"/>
-      <point x="460" y="816" type="line"/>
-      <point x="536" y="816" type="line"/>
-      <point x="448" y="929" type="line"/>
-      <point x="321" y="932" type="line"/>
+      <point x="433" y="816" type="line"/>
+      <point x="358" y="929" type="line"/>
+      <point x="247" y="932" type="line"/>
+      <point x="247" y="931" type="line"/>
+      <point x="368" y="816" type="line"/>
     </contour>
     <contour>
-      <point x="462" y="47" type="line"/>
-      <point x="462" y="702" type="line"/>
-      <point x="378" y="655" type="line"/>
-      <point x="378" y="637" type="line"/>
-      <point x="168" y="637" type="line"/>
-      <point x="144" y="558" type="line"/>
-      <point x="378" y="558" type="line"/>
-      <point x="378" y="0" type="line"/>
+      <point x="370" y="703" type="line"/>
+      <point x="297" y="655" type="line"/>
+      <point x="297" y="0" type="line"/>
+      <point x="370" y="48" type="line"/>
     </contour>
   </outline>
 </glyph>

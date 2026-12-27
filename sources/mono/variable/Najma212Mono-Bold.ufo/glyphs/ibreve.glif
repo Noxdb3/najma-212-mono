@@ -2,30 +2,24 @@
 <glyph name="ibreve" format="2">
   <advance width="680"/>
   <unicode hex="012D"/>
-  <anchor x="393" y="1098" name="top"/>
-  <anchor x="393" y="-70" name="bottom"/>
+  <anchor x="340" y="1098" name="top"/>
+  <anchor x="340" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="304" y="0" type="line"/>
-      <point x="482" y="85" type="line"/>
-      <point x="482" y="740" type="line"/>
-      <point x="304" y="655" type="line"/>
+      <point x="250" y="0" type="line"/>
+      <point x="430" y="86" type="line"/>
+      <point x="430" y="742" type="line"/>
+      <point x="250" y="656" type="line"/>
     </contour>
     <contour>
-      <point x="254" y="764" type="line"/>
-      <point x="532" y="764" type="line"/>
-      <point x="641" y="941" type="line"/>
-      <point x="495" y="941" type="line"/>
-      <point x="445" y="884" type="line"/>
-      <point x="342" y="884" type="line"/>
-      <point x="292" y="941" type="line"/>
-      <point x="145" y="941" type="line"/>
-    </contour>
-    <contour>
-      <point x="373" y="434" type="line"/>
-      <point x="421" y="580" type="line"/>
-      <point x="95" y="580" type="line"/>
-      <point x="47" y="434" type="line"/>
+      <point x="200" y="763" type="line"/>
+      <point x="480" y="763" type="line"/>
+      <point x="590" y="941" type="line"/>
+      <point x="441" y="941" type="line"/>
+      <point x="391" y="884" type="line"/>
+      <point x="289" y="884" type="line"/>
+      <point x="239" y="941" type="line"/>
+      <point x="90" y="941" type="line"/>
     </contour>
   </outline>
   <lib>

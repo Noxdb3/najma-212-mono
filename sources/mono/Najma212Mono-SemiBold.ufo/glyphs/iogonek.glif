@@ -2,31 +2,27 @@
 <glyph name="iogonek" format="2">
   <advance width="680"/>
   <unicode hex="012F"/>
-  <anchor x="439" y="1096" name="top"/>
-  <anchor x="439" y="-193" name="bottom"/>
+  <anchor x="361" y="1096" name="top"/>
+  <anchor x="361" y="-193" name="bottom"/>
   <outline>
     <contour>
-      <point x="505" y="63" type="line"/>
-      <point x="505" y="738" type="line"/>
-      <point x="362" y="662" type="line"/>
-      <point x="362" y="622" type="line"/>
-      <point x="166" y="622" type="line"/>
-      <point x="128" y="493" type="line"/>
-      <point x="362" y="493" type="line"/>
-      <point x="362" y="117" type="line"/>
-      <point x="272" y="45" type="line"/>
-      <point x="341" y="-123" type="line"/>
-      <point x="552" y="-123" type="line"/>
-      <point x="552" y="-23" type="line"/>
-      <point x="422" y="-23" type="line"/>
-      <point x="405" y="10" type="line"/>
+      <point x="429" y="739" type="line"/>
+      <point x="291" y="662" type="line"/>
+      <point x="291" y="118" type="line"/>
+      <point x="206" y="46" type="line"/>
+      <point x="272" y="-123" type="line"/>
+      <point x="474" y="-123" type="line"/>
+      <point x="474" y="-22" type="line"/>
+      <point x="350" y="-22" type="line"/>
+      <point x="334" y="10" type="line"/>
+      <point x="429" y="63" type="line"/>
     </contour>
     <contour>
-      <point x="485" y="1026" type="line"/>
-      <point x="382" y="1026" type="line"/>
-      <point x="350" y="916" type="line"/>
-      <point x="434" y="846" type="line"/>
-      <point x="516" y="916" type="line"/>
+      <point x="280" y="915" type="line"/>
+      <point x="360" y="845" type="line"/>
+      <point x="440" y="915" type="line"/>
+      <point x="410" y="1026" type="line"/>
+      <point x="311" y="1026" type="line"/>
     </contour>
   </outline>
   <lib>
