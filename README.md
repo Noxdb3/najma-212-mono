@@ -115,7 +115,7 @@ Typeface by [Salah Eddine Lachkar](https://www.instagram.com/artpumpkin/). Origi
 
 ### AI disclosure
 
-AI coding tools were used throughout this project: OpenAI Codex for the first version, and Claude Code for versions 1.1 to 1.2.1. The letters are drawn with Python code, and these tools wrote most of that code, including letter outlines, spacing, Arabic joining and vowel mark positions. They also helped with testing and documentation. I set the design direction, starting from the star and the MOROCCO lettering, and reviewed the results.
+AI coding tools were used throughout this project: OpenAI Codex for the first version, and Claude Code for versions 1.1 to 1.2.2. The letters are drawn with Python code, and these tools wrote most of that code, including letter outlines, spacing, Arabic joining and vowel mark positions. They also helped with testing and documentation. I set the design direction, starting from the star and the MOROCCO lettering, and reviewed the results.
 
 ## License
 
