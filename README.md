@@ -106,6 +106,17 @@ A variable font and five static weights, Light to Bold, in [fonts/mono](fonts/mo
 
 The sources are in `sources/mono/`: `build_mono.py` writes one UFO per weight and builds the fonts. It overwrites the UFOs, so make lasting changes in the script or upstream. The variable font is in `fonts/mono/variable/` (weight 300 to 700). It is drawn point by point from three masters in `sources/mono/variable/`, so details differ slightly from the static fonts. Arabic is proportional in it too. Install either the variable font or the static ones, not both.
 
+### Changed
+
+Changes in **Najma 212 Mono v1.2.2** compared to v1.2.1 (`406fff0`):
+
+<img width="2400" height="1680" alt="10-mono-changes" src="documentation/10-mono-changes.png" />
+
+- **`@` glyph:** resized proportionally with open counters across all weights (SemiBold and Bold reduced from 4 contours to 2).
+- **Capital `I` and `l` serifs:** fixed a shadowed `bar()` helper in `sources/mono/build_mono.py` (renamed to `foot()`) so bottom serifs sit flush at `y = 0` instead of dipping below the baseline (`-31` to `-57`), and `I` top serifs sit flush at `y = 1000` with clean 12-point contours in static fonts and stem ends tucked inside the bars in the variable masters.
+- **Lowercase `i`:** switched to a single stroke (matching `r`) across static and variable builds.
+- **Lowercase `j`:** stem-centered inside the 680-unit cell for even horizontal alignment in code.
+
 ### Use Najma 212 Mono on the web
 
 Keep [najma-mono.css](fonts/mono/webfonts/najma-mono.css) beside the WOFF2 files in [fonts/mono/webfonts](fonts/mono/webfonts), load the stylesheet and apply `najma-mono-variable` (for the variable font) or `najma-mono` (for the static weights).
