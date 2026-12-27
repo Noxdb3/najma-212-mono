@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni06C2.fina" format="2">
   <advance width="1130"/>
-  <anchor x="528" y="1406" name="top"/>
+  <anchor x="528" y="1461" name="top"/>
   <anchor x="725" y="-60" name="bottom"/>
   <outline>
     <component base="uni0647.fina"/>
-    <component base="part.hamza" xOffset="327" yOffset="10"/>
+    <component base="part.hamza" xOffset="327" yOffset="65"/>
   </outline>
   <lib>
     <dict>

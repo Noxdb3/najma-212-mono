@@ -3,10 +3,10 @@
   <advance width="1045"/>
   <unicode hex="0162"/>
   <anchor x="562" y="1070" name="top"/>
-  <anchor x="522" y="-285" name="bottom"/>
+  <anchor x="522" y="-300" name="bottom"/>
   <outline>
     <component base="T"/>
-    <component base="uni0327" xOffset="464" yOffset="63"/>
+    <component base="uni0327" xOffset="460" yOffset="48"/>
   </outline>
   <lib>
     <dict>

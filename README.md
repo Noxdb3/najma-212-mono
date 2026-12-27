@@ -14,6 +14,12 @@ Najma 212 is a Moroccan variable display typeface inspired by the star on the na
 
 [Try the typeface](https://najma.lachkar.me/#tester) · [Explore glyphs](https://najma.lachkar.me/#glyphs) · [Website repository](https://github.com/artpumpkin/najma-212-site) · [Specimen PDF](https://najma.lachkar.me/assets/Najma-212.pdf)
 
+## New in version 1.2.2
+
+- The horn of ư and Ư joins the letter cleanly, in every accent and weight. Thanks to Noxdb3 for the report.
+- Every character was checked for strokes that do not join cleanly, at nine weights. Small steps are gone from Ω ₽ ₦ ∂ ð Ƙ Ţ Ḩ ḩ ۴, and bold ج ح خ چ ك ک گ no longer have a spike where they join.
+- The hamza of ۂ and ۓ stands clear of the letter in every weight.
+
 ## New in version 1.2.1
 
 - Cleaner sources. Accented and dotted letters are built from shared parts, so a change to one letter reaches every version of it. Kerning is in groups.

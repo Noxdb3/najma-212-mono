@@ -1501,22 +1501,17 @@
       <string>cacute</string>
       <string>cdotaccent</string>
       <string>gcircumflex</string>
-      <string>gbreve</string>
       <string>gdotaccent</string>
       <string>uni0123</string>
       <string>omacron</string>
-      <string>obreve</string>
       <string>ohungarumlaut</string>
       <string>uni1E21</string>
       <string>uni1ECD</string>
       <string>uni1ECF</string>
-      <string>gcaron</string>
       <string>ohorn</string>
-      <string>uni01D2</string>
       <string>uni1ED1</string>
       <string>uni1ED3</string>
       <string>uni1ED5</string>
-      <string>uni1ED7</string>
       <string>uni1ED9</string>
       <string>uni1EDB</string>
       <string>uni1EDD</string>
@@ -1612,6 +1607,14 @@
     <key>public.kern2.four</key>
     <array>
       <string>four</string>
+    </array>
+    <key>public.kern2.gbreve</key>
+    <array>
+      <string>gbreve</string>
+      <string>obreve</string>
+      <string>gcaron</string>
+      <string>uni01D2</string>
+      <string>uni1ED7</string>
     </array>
     <key>public.kern2.germandbls</key>
     <array>

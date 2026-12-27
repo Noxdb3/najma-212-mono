@@ -1,17 +1,17 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uhorn" format="2">
-  <advance width="1047"/>
+  <advance width="1049"/>
   <unicode hex="01B0"/>
   <anchor x="410" y="790" name="top"/>
   <anchor x="410" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="669" y="554" type="line"/>
-      <point x="974" y="554" type="line"/>
-      <point x="1027" y="852" type="line"/>
-      <point x="871" y="773" type="line"/>
-      <point x="857" y="695" type="line"/>
-      <point x="669" y="695" type="line"/>
+      <point x="660" y="580" type="line"/>
+      <point x="973" y="580" type="line"/>
+      <point x="1029" y="852" type="line"/>
+      <point x="869" y="772" type="line"/>
+      <point x="858" y="720" type="line"/>
+      <point x="750" y="720" type="line"/>
     </contour>
     <component base="u"/>
   </outline>

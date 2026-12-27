@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1EEE" format="2">
-  <advance width="1268"/>
+  <advance width="1269"/>
   <unicode hex="1EEE"/>
-  <anchor x="659" y="1322" name="top"/>
-  <anchor x="659" y="-70" name="bottom"/>
+  <anchor x="660" y="1322" name="top"/>
+  <anchor x="660" y="-70" name="bottom"/>
   <outline>
     <component base="Uhorn"/>
     <component base="tildecomb" xOffset="510" yOffset="61"/>

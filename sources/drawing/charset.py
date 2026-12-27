@@ -35,8 +35,10 @@ def horn(c,s,w):
     """the horn of ơ and ư: a short arm from the upper right corner that turns up"""
     import align
     S=align.STEM[w] if c in 'OU' else align.LOW[w];k=1 if c in 'OU' else .84;t=S*.78;l,T,r,_=s.bounds
-    x,y=(l+(r-l)*.809,T+t/2) if c in 'Oo' else (r,T+t/2+S*.14)
-    return _a.st([(x-S*.45,y),(x+13*k+t*.4,y),(x+17*k+t*.4,T-11*k)],t,_a.PLUMB,(21,-10.5))
+    y=T+t/2;x=l+(r-l)*.809 if c in 'Oo' else r
+    # on the slanted top of u the arm starts at the very corner and is cut back under the slant, so nothing pokes through
+    p,cut=(x-S*.45,_a.PLUMB) if c in 'Oo' else (r-S*.25,(S*.5,-t))
+    return _a.st([(p,y),(x+13*k+t*.4,y),(x+17*k+t*.4,T-11*k)],t,cut,(21,-10.5))
 ALT={'uni030C.alt','uni0326.alt','uni0328.alt'}      # as parts: the caron of ď ľ ť Ľ, the turned comma of ģ, the narrower ogonek of į
 def getmark(mark,weight):
     if mark=='\u0309':return hook({300:5.8,400:9,700:10.4}[weight])
@@ -134,7 +136,7 @@ def fullversions():
             if c=='ģ':q=scale(g['‘'],.8,.8);m=centered(q,s.bounds[0]+(s.bounds[2]-s.bounds[0])*.55,s.bounds[1]-6-(q.bounds[3]-q.bounds[1])/2);mk='x'
             if mk in '\u0327\u0328':      # the ogonek and the cedilla grow out of the foot
                 b=s.bounds;iv=s.intersection(align.LineString([(b[0]-9,b[3]-5),(b[2]+9,b[3]-5)]));iv=max(get_parts(iv),key=lambda q:q.bounds[2]).bounds;q=getmark(mk,w)
-                tx=[p[0] for z in get_parts(q) for p in z.exterior.coords if p[1]<q.bounds[1]+1.5];m=mv(q,max((iv[0]+iv[2])/2-(min(tx)+max(tx))/2,iv[0]+.4-min(tx))+({300:3.2 if c=='Į' else 2.3,400:1,700:0}[w] if c in 'Įį' else {300:2,400:.6,700:.4}[w] if c=='ţ' else 0),b[3]-(12 if c in 'ĮįŢ' else 6)-q.bounds[1])
+                tx=[p[0] for z in get_parts(q) for p in z.exterior.coords if p[1]<q.bounds[1]+1.5];m=mv(q,iv[0]-min(tx) if c in 'ŢḨḩ' else max((iv[0]+iv[2])/2-(min(tx)+max(tx))/2,iv[0]+.4-min(tx))+({300:3.2 if c=='Į' else 2.3,400:1,700:0}[w] if c in 'Įį' else {300:2,400:.6,700:.4}[w] if c=='ţ' else 0),b[3]-(12 if c in 'Įį' else 10.5 if c=='Ţ' else 6)-q.bounds[1])
             if c=='į' and w==300:
                 m=mv(scale(mv(m,-3.2,0),.94,1),3.2,0)
             if c=='į':g['uni0328.alt']=centered(m,0,111)
