@@ -2,32 +2,26 @@
 <glyph name="imacron" format="2">
   <advance width="680"/>
   <unicode hex="012B"/>
-  <anchor x="332" y="1096" name="top"/>
-  <anchor x="332" y="-70" name="bottom"/>
+  <anchor x="393" y="1096" name="top"/>
+  <anchor x="393" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="285" y="-14" type="line"/>
-      <point x="378" y="43" type="line"/>
-      <point x="378" y="710" type="line"/>
-      <point x="285" y="652" type="line"/>
+      <point x="346" y="0" type="line"/>
+      <point x="440" y="49" type="line"/>
+      <point x="440" y="706" type="line"/>
+      <point x="346" y="656" type="line"/>
     </contour>
     <contour>
-      <point x="163" y="868" type="line"/>
-      <point x="163" y="818" type="line"/>
-      <point x="500" y="818" type="line"/>
-      <point x="500" y="868" type="line"/>
+      <point x="202" y="868" type="line"/>
+      <point x="202" y="815" type="line"/>
+      <point x="584" y="815" type="line"/>
+      <point x="584" y="868" type="line"/>
     </contour>
     <contour>
-      <point x="609" y="-31" type="line"/>
-      <point x="630" y="48" type="line"/>
-      <point x="71" y="48" type="line"/>
-      <point x="50" y="-31" type="line"/>
-    </contour>
-    <contour>
-      <point x="329" y="519" type="line"/>
-      <point x="350" y="598" type="line"/>
-      <point x="92" y="598" type="line"/>
-      <point x="70" y="519" type="line"/>
+      <point x="382" y="520" type="line"/>
+      <point x="408" y="602" type="line"/>
+      <point x="118" y="602" type="line"/>
+      <point x="92" y="520" type="line"/>
     </contour>
   </outline>
   <lib>

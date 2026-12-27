@@ -2,32 +2,26 @@
 <glyph name="iacute" format="2">
   <advance width="680"/>
   <unicode hex="00ED"/>
-  <anchor x="332" y="1096" name="top"/>
-  <anchor x="332" y="-70" name="bottom"/>
+  <anchor x="432" y="1096" name="top"/>
+  <anchor x="432" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="286" y="-13" type="line"/>
-      <point x="377" y="43" type="line"/>
-      <point x="377" y="702" type="line"/>
-      <point x="286" y="646" type="line"/>
+      <point x="387" y="0" type="line"/>
+      <point x="478" y="47" type="line"/>
+      <point x="478" y="698" type="line"/>
+      <point x="387" y="651" type="line"/>
     </contour>
     <contour>
-      <point x="299" y="813" type="line"/>
-      <point x="441" y="932" type="line"/>
-      <point x="299" y="922" type="line"/>
-      <point x="222" y="813" type="line"/>
+      <point x="389" y="813" type="line"/>
+      <point x="555" y="932" type="line"/>
+      <point x="402" y="924" type="line"/>
+      <point x="308" y="813" type="line"/>
     </contour>
     <contour>
-      <point x="608" y="-31" type="line"/>
-      <point x="628" y="46" type="line"/>
-      <point x="72" y="46" type="line"/>
-      <point x="52" y="-31" type="line"/>
-    </contour>
-    <contour>
-      <point x="328" y="552" type="line"/>
-      <point x="348" y="629" type="line"/>
-      <point x="93" y="629" type="line"/>
-      <point x="72" y="552" type="line"/>
+      <point x="420" y="554" type="line"/>
+      <point x="445" y="633" type="line"/>
+      <point x="159" y="633" type="line"/>
+      <point x="134" y="554" type="line"/>
     </contour>
   </outline>
   <lib>

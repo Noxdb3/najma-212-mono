@@ -51,8 +51,28 @@ def arabic(cs, n, adv, d):
     return move(offset(cs, -d, -d, keep), dy=-d)
 
 def latin(cs, n, ch, d_in, stem, master, zero_width):
+    if ch == '@':
+        a, b, c, e = bounds(cs)
+        want_w = m.CELL - 60
+        sx = want_w / (c - a)
+        sy = min(1.0, sx * 1.25)
+        mx, my = (a + c) / 2, (b + e) / 2
+        cs = move(cs, sx=sx, dx=mx * (1 - sx), sy=sy, dy=my * (1 - sy))
+        delta = max(-22.0, min(26.0, (stem * .78 - colour(cs)) / 2))
+        if abs(delta) > 1:
+            cs = offset(cs, delta, delta)
+        a, b, c, e = bounds(cs)
+        if c - a > want_w:
+            s2 = want_w / (c - a)
+            mx = (a + c) / 2
+            cs = move(cs, sx=s2, dx=mx * (1 - s2))
+            sx *= s2
+            a, b, c, e = bounds(cs)
+        shift = (-m.CELL / 2 if zero_width else m.CELL / 2) - (a + c) / 2
+        cs = move(cs, dx=shift, dy=485 - (b + e) / 2)
+        return cs, sx, shift
     base = unicodedata.normalize('NFD', ch)[0] if ch else ''
-    crowded = base in 'MWmw\u2030\u0152\u0153\u00c6\u00e6@%&' and base != ''
+    crowded = base in 'MWmw\u2030\u0152\u0153\u00c6\u00e6%&' and base != ''
     x0, y0, x1, y1 = bounds(cs)
     if y1 - y0 > 500 and ch not in tuple(m.PUNCT):
         cs = offset(cs, -d_in, -d_in)
@@ -65,12 +85,15 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
         if hits:
             hits.sort(); a, b = hits[0], hits[1]
             mid, h = (a + b) / 2, stem * .72
-            cs = [[(x, max(y, 0) if y > -150 else y) for x, y in c] for c in cs]
+            if root != 'i':
+                cs = [[(x, max(y, 0) if y > -150 else y) for x, y in c] for c in cs]
             top = max(y for c in cs for x, y in c if a - 40 <= x <= b + 40 and y <= (690 if root == 'i' else 1200))
             if root == 'I':
                 bars = [m.bar(mid - 330, mid + 330, 0, h), m.bar(mid - 330, mid + 330, 1000 - h, h)]
+            elif root == 'i':
+                bars = [m.bar(a - 250, mid, top - h - 30, h)]
             else:
-                bars = [m.bar(mid - 310, mid + 330, 0, h), m.bar(a - 250, mid, top - h - (30 if root == 'i' else 55), h)]
+                bars = [m.bar(mid - 310, mid + 330, 0, h), m.bar(a - 250, mid, top - h - 55, h)]
             extra = [r for g in bars for r in rings(g)]
     if ch in ('(', ')'): cs = rings(m.paren(box(*bounds(cs)), stem, ch == '('))
     if ch and ch in m.PUNCT:

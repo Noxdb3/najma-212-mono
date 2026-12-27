@@ -90,12 +90,15 @@ def footed(g, ch, stem):
     if cut.is_empty: return g
     a, _, b, _ = (cut.geoms[0] if hasattr(cut, 'geoms') else cut).bounds
     mid, h = (a + b) / 2, stem * .72
-    g = g.difference(box(-2000, -600, 4000, 0))            # the slanted stem end dips below the foot
+    if base != 'i':
+        g = g.difference(box(-2000, -600, 4000, 0))        # the slanted stem end dips below the foot
     if base == 'I':
         x0, y0, x1, y1 = g.intersection(box(a - 1, 0, b + 1, 1010)).bounds
         return unary_union([g, bar(mid - 330, mid + 330, 0, h), bar(mid - 330, mid + 330, 1000 - h, h)])
     top = g.intersection(box(a - 1, 0, b + 1, 690 if base == 'i' else 1200)).bounds[3]
-    return unary_union([g, bar(mid - 310, mid + 330, 0, h), bar(a - 250, mid, top - h - (30 if base == 'i' else 55), h)])
+    if base == 'i':
+        return unary_union([g, bar(a - 250, mid, top - h - 30, h)])
+    return unary_union([g, bar(mid - 310, mid + 330, 0, h), bar(a - 250, mid, top - h - 55, h)])
 
 def pentagon(cx, cy, r):
     """the star's core, point down"""
@@ -137,7 +140,7 @@ def colour(g):
     """average stroke width of a shape: twice its area over its outline length"""
     return 2 * g.area / g.length if g.length else 0
 
-EVEN = set('{}[]()<>|/\\#$%&@=+-_!?*^~"\'`')
+EVEN = set('{}[]()<>|/\\#$%&=+-_!?*^~"\'`')
 
 def even_out(g, ref):
     """nudge a glyph's strokes toward the common weight"""
@@ -223,8 +226,26 @@ def arabic_thin(g, n, adv, d, band):
 
 def latin(g, n, ch, d_in, stem, master, zero_width):
     """fit one glyph to the cell; returns the shape and the (scale, shift) applied to x"""
+    if ch == '@':
+        a, b, c, e = g.bounds
+        want_w = CELL - 60
+        sx = want_w / (c - a)
+        sy = min(1.0, sx * 1.25)
+        g = affinity.scale(g, sx, sy, origin=((a + c) / 2, (b + e) / 2))
+        delta = max(-22.0, min(26.0, (stem * .78 - colour(g)) / 2))
+        if abs(delta) > 1:
+            g = g.buffer(delta, join_style=2, mitre_limit=3)
+        a, b, c, e = g.bounds
+        if c - a > want_w:
+            s2 = want_w / (c - a)
+            g = affinity.scale(g, s2, 1, origin=((a + c) / 2, (b + e) / 2))
+            sx *= s2
+            a, b, c, e = g.bounds
+        shift = (-CELL / 2 if zero_width else CELL / 2) - (a + c) / 2
+        g = affinity.translate(g, shift, 485 - (b + e) / 2)
+        return g, sx, shift
     base = unicodedata.normalize('NFD', ch)[0] if ch else ''
-    crowded = base in ('M', 'W', 'm', 'w', '\u2030', '\u0152', '\u0153', '\u00c6', '\u00e6', '@', '%', '&')
+    crowded = base in ('M', 'W', 'm', 'w', '\u2030', '\u0152', '\u0153', '\u00c6', '\u00e6', '%', '&')
     x0, y0, x1, y1 = g.bounds
     if y1 - y0 > 500 and ch not in tuple(PUNCT): g = inset(g, d_in)
     if ch: g = footed(g, ch, stem)
