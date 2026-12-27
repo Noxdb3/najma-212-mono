@@ -74,7 +74,7 @@ class GeneratedFontTests(unittest.TestCase):
                     cmap = font.getBestCmap()
                     self.assertTrue(REQUIRED_CODEPOINTS <= cmap.keys())
                     self.assertEqual(font["post"].isFixedPitch, 1)
-                    self.assertEqual(round(font["head"].fontRevision, 3), 1.201)
+                    self.assertEqual(round(font["head"].fontRevision, 3), 1.202)
 
     def test_monospace_latin_and_tifinagh_use_one_cell(self):
         sample = [ord(ch) for ch in "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789"] + [

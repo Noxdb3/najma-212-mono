@@ -4,7 +4,7 @@
   <unicode hex="0055"/>
   <anchor x="510" y="1070" name="top"/>
   <anchor x="510" y="-70" name="bottom"/>
-  <anchor x="874" y="844" name="horn"/>
+  <anchor x="865" y="868" name="horn"/>
   <outline>
     <contour>
       <point x="70" y="915" type="line"/>

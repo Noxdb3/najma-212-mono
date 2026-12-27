@@ -7,7 +7,8 @@
     <contour>
       <point x="69" y="253" type="line"/>
       <point x="332" y="0" type="line"/>
-      <point x="1545" y="-1" type="line"/>
+      <point x="1545" y="0" type="line"/>
+      <point x="1545" y="-2" type="line"/>
       <point x="856" y="525" type="line"/>
       <point x="1469" y="993" type="line"/>
       <point x="1289" y="992" type="line"/>

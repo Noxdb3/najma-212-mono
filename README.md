@@ -13,6 +13,14 @@ Najma 212 is a Moroccan variable display typeface inspired by the star on the na
 
 [Try the typeface](https://najma.lachkar.me/#tester) · [Explore glyphs](https://najma.lachkar.me/#glyphs) · [Website repository](https://github.com/artpumpkin/najma-212-site) · [Specimen PDF](https://najma.lachkar.me/assets/Najma-212.pdf)
 
+## New in version 1.2.2
+
+- Refined Vietnamese `Ơ`/`Ư` horn shapes and stacked tone mark spacing (`Ư`, `ư`, `Ứ`–`Ự`, `ứ`–`ự`).
+- Updated Urdu `ۂ` and `ۓ` glyph shapes and top mark positions.
+- Refined Arabic medial/final kaf and gaf forms (`ك`, `ک`, `ڭ`, `گ`, `ݢ`, `ݣ`).
+- Minor outline and anchor refinements for `Ð`, `Ţ`, `Ƙ`, `Ħ`, `ħ`, `Ω`, `∂`, `₦`, and `₽`.
+- **Najma 212 Mono v1.2.2:** rebuilt monospace companion in [fonts/mono](fonts/mono) from Najma 212 v1.2.2 (variable weight 300 to 700, five static weights Light to Bold, coding ligatures `<=` `>=` `!=` `->` `=>`, and proportional joined Arabic).
+
 ## New in version 1.2.1
 
 - Cleaner sources. Accented and dotted letters are built from shared parts, so a change to one letter reaches every version of it. Kerning is in groups.
@@ -90,7 +98,7 @@ Keep [najma.css](fonts/webfonts/najma.css) beside the variable WOFF2 in [fonts/w
 
 ## Najma 212 Mono
 
-**Version:** 1.2.1 (`Version 1.201` in font metadata)
+**Version:** 1.2.2 (`Version 1.202` in font metadata)
 
 <img width="2560" height="1280" alt="09-mono" src="documentation/09-mono.png" />
 

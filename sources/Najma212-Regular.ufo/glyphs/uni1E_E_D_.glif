@@ -2,8 +2,8 @@
 <glyph name="uni1EED" format="2">
   <advance width="1019"/>
   <unicode hex="1EED"/>
-  <anchor x="534" y="1120" name="top"/>
-  <anchor x="534" y="-70" name="bottom"/>
+  <anchor x="535" y="1120" name="top"/>
+  <anchor x="535" y="-70" name="bottom"/>
   <outline>
     <component base="uhorn"/>
     <component base="hookabovecomb" xOffset="407" yOffset="-180"/>

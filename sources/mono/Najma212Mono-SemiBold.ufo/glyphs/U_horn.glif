@@ -10,21 +10,18 @@
       <point x="152" y="0" type="line"/>
       <point x="415" y="0" type="line"/>
       <point x="502" y="172" type="line"/>
-      <point x="502" y="878" type="line"/>
-      <point x="591" y="878" type="line"/>
-      <point x="615" y="1141" type="line"/>
-      <point x="538" y="1141" type="line"/>
-      <point x="489" y="1081" type="line"/>
-      <point x="482" y="999" type="line"/>
-      <point x="425" y="999" type="line"/>
-      <point x="409" y="980" type="line"/>
-      <point x="401" y="980" type="line"/>
-      <point x="401" y="970" type="line"/>
-      <point x="370" y="932" type="line"/>
-      <point x="370" y="237" type="line"/>
+      <point x="502" y="897" type="line"/>
+      <point x="591" y="897" type="line"/>
+      <point x="615" y="1142" type="line"/>
+      <point x="538" y="1142" type="line"/>
+      <point x="488" y="1080" type="line"/>
+      <point x="480" y="1000" type="line"/>
+      <point x="425" y="1000" type="line"/>
+      <point x="369" y="932" type="line"/>
+      <point x="369" y="238" type="line"/>
       <point x="317" y="133" type="line"/>
       <point x="250" y="133" type="line"/>
-      <point x="197" y="237" type="line"/>
+      <point x="197" y="238" type="line"/>
       <point x="197" y="999" type="line"/>
       <point x="120" y="999" type="line"/>
       <point x="65" y="932" type="line"/>

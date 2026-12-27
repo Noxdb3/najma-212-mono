@@ -3,29 +3,29 @@
   <advance width="680"/>
   <unicode hex="0162"/>
   <anchor x="363" y="1070" name="top"/>
-  <anchor x="340" y="-237" name="bottom"/>
+  <anchor x="340" y="-252" name="bottom"/>
   <outline>
     <contour>
       <point x="111" y="879" type="line"/>
       <point x="273" y="879" type="line"/>
-      <point x="273" y="-24" type="line"/>
-      <point x="387" y="79" type="line"/>
+      <point x="273" y="-23" type="line"/>
+      <point x="387" y="80" type="line"/>
       <point x="387" y="879" type="line"/>
       <point x="569" y="879" type="line"/>
       <point x="616" y="1000" type="line"/>
       <point x="64" y="1000" type="line"/>
     </contour>
     <contour>
-      <point x="287" y="15" type="line"/>
-      <point x="342" y="-46" type="line"/>
-      <point x="299" y="-138" type="line"/>
-      <point x="238" y="-138" type="line"/>
-      <point x="238" y="-167" type="line"/>
-      <point x="349" y="-167" type="line"/>
-      <point x="407" y="-44" type="line"/>
-      <point x="350" y="17" type="line"/>
-      <point x="350" y="99" type="line"/>
-      <point x="287" y="99" type="line"/>
+      <point x="273" y="0" type="line"/>
+      <point x="329" y="-61" type="line"/>
+      <point x="285" y="-153" type="line"/>
+      <point x="224" y="-153" type="line"/>
+      <point x="224" y="-182" type="line"/>
+      <point x="335" y="-182" type="line"/>
+      <point x="393" y="-59" type="line"/>
+      <point x="336" y="2" type="line"/>
+      <point x="336" y="84" type="line"/>
+      <point x="273" y="84" type="line"/>
     </contour>
   </outline>
   <lib>

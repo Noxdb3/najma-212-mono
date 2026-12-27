@@ -2,8 +2,8 @@
 <glyph name="uni1EEB" format="2">
   <advance width="1019"/>
   <unicode hex="1EEB"/>
-  <anchor x="534" y="1015" name="top"/>
-  <anchor x="534" y="-70" name="bottom"/>
+  <anchor x="535" y="1015" name="top"/>
+  <anchor x="535" y="-70" name="bottom"/>
   <outline>
     <component base="uhorn"/>
     <component base="gravecomb" xOffset="408" yOffset="-232"/>

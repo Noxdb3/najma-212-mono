@@ -2,7 +2,7 @@
 <glyph name="uni06C2" format="2">
   <advance width="990"/>
   <unicode hex="06C2"/>
-  <anchor x="512" y="1372" name="top"/>
+  <anchor x="512" y="1396" name="top"/>
   <anchor x="495" y="-75" name="bottom"/>
   <outline>
     <contour>
@@ -20,16 +20,16 @@
       <point x="695" y="756" type="line"/>
     </contour>
     <contour>
-      <point x="494" y="1273" type="line"/>
-      <point x="590" y="1273" type="line"/>
+      <point x="494" y="1297" type="line"/>
       <point x="590" y="1297" type="line"/>
-      <point x="477" y="1297" type="line"/>
-      <point x="437" y="1171" type="line"/>
-      <point x="566" y="1075" type="line"/>
-      <point x="412" y="959" type="line"/>
-      <point x="400" y="922" type="line"/>
-      <point x="605" y="1075" type="line"/>
-      <point x="466" y="1179" type="line"/>
+      <point x="590" y="1321" type="line"/>
+      <point x="477" y="1321" type="line"/>
+      <point x="437" y="1195" type="line"/>
+      <point x="566" y="1099" type="line"/>
+      <point x="412" y="983" type="line"/>
+      <point x="400" y="946" type="line"/>
+      <point x="605" y="1099" type="line"/>
+      <point x="466" y="1203" type="line"/>
     </contour>
   </outline>
   <lib>
