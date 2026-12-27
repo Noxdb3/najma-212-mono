@@ -1626,7 +1626,7 @@
       <key>public.kern2.uni06C1.init</key>
       <integer>-120</integer>
       <key>public.kern2.uni06D2</key>
-      <integer>-150</integer>
+      <integer>-140</integer>
       <key>uni061B</key>
       <integer>-80</integer>
       <key>uni062C.init</key>
@@ -1653,6 +1653,8 @@
       <integer>-50</integer>
       <key>uni06A8.init</key>
       <integer>-40</integer>
+      <key>uni06D2</key>
+      <integer>-160</integer>
     </dict>
     <key>public.kern1.uni0674</key>
     <dict>

@@ -85,12 +85,12 @@ def footed(g, ch, stem):
     base = unicodedata.normalize('NFD', ch)[0]
     base = {'ı': 'i', 'ł': 'l', 'ŀ': 'l'}.get(base, base)
     if base not in 'Il': return g             # i and r keep just their own stroke
-    # the stem is the ink that crosses mid x-height
+    # the stem is the widest piece of ink crossing mid x-height (avoids the slash on ł)
     cut = g.intersection(LineString([(-2000, 350), (4000, 350)]))
     if cut.is_empty: return g
-    a, _, b, _ = (cut.geoms[0] if hasattr(cut, 'geoms') else cut).bounds
+    pieces = cut.geoms if hasattr(cut, 'geoms') else [cut]
+    a, _, b, _ = max(pieces, key=lambda p: p.bounds[2] - p.bounds[0]).bounds
     mid, h = (a + b) / 2, stem * .72
-    g = g.difference(box(-2000, -600, 4000, 0))            # the slanted stem end dips below the foot
     if base == 'I':
         x0, y0, x1, y1 = g.intersection(box(a - 1, 0, b + 1, 1010)).bounds
         return unary_union([g, foot(mid - 330, mid + 330, 0, h), foot(mid - 330, mid + 330, 1000 - h, h)])
@@ -404,7 +404,7 @@ def build(style, weight, masters, variable=None):
     i.openTypeOS2TypoLineGap = i.openTypeHheaLineGap = 0
     boxes = [q.getBounds(ufo) for q in ufo if q.contours]
     i.openTypeOS2WinAscent = max(1600, math.ceil(max(b.yMax for b in boxes)))
-    i.openTypeOS2WinDescent = max(640, math.ceil(-min(b.yMin for b in boxes)))
+    i.openTypeOS2WinDescent = max(806, math.ceil(-min(b.yMin for b in boxes)))
     i.postscriptIsFixedPitch = True
     i.openTypeOS2Panose = [2, 0, 0, 9, 0, 0, 0, 0, 0, 0]
 

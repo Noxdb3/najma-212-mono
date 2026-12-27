@@ -83,13 +83,16 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
     if root in ('I', 'l'):
         hits = [p[0] + (q[0] - p[0]) * (350 - p[1]) / (q[1] - p[1]) for c in cs for p, q in zip(c, c[1:] + c[:1]) if (p[1] - 350) * (q[1] - 350) < 0]
         if hits:
-            hits.sort(); a, b = hits[0], hits[1]
+            hits.sort()
+            pairs = list(zip(hits[::2], hits[1::2]))
+            a, b = max(pairs, key=lambda p: p[1] - p[0]) if pairs else (hits[0], hits[1])
             mid, h = (a + b) / 2, stem * .72
+            is_stem = lambda c: max(y for _, y in c) > 800 and min(y for _, y in c) < 350
             if root == 'I':
-                cs = [[(x, (h / 2 if -150 < y < h / 2 else 1000 - h / 2 if 1000 - h / 2 < y <= 1010 else y) if a - 40 <= x <= b + 40 else y) for x, y in c] for c in cs]
+                cs = [[(x, (h / 2 if -150 < y < h / 2 else 1000 - h / 2 if 1000 - h / 2 < y <= 1010 else y) if a - 40 <= x <= b + 40 else y) for x, y in c] if is_stem(c) else c for c in cs]
                 bars = [m.foot(mid - 330, mid + 330, 0, h), m.foot(mid - 330, mid + 330, 1000 - h, h)]
             else:
-                cs = [[(x, h / 2 if -150 < y < h / 2 and a - 40 <= x <= b + 40 else y) for x, y in c] for c in cs]
+                cs = [[(x, h / 2 if -150 < y < h / 2 and a - 40 <= x <= b + 40 else y) for x, y in c] if is_stem(c) else c for c in cs]
                 top = max(y for c in cs for x, y in c if a - 40 <= x <= b + 40 and y <= 1200)
                 bars = [m.foot(mid - 310, mid + 330, 0, h), m.foot(a - 250, mid, top - h - 55, h)]
             extra = [r for g in bars for r in rings(g)]
