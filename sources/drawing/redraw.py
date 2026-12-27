@@ -40,7 +40,7 @@ def redraw(g,w,S,s):
             if valid(z,g['☆']):g['☆']=z;break
     # đ, ð
     r=g['d'].bounds[2];t=(7.5,9.5,11)[i];g['đ']=MP(g['d'],box(r-s-13,8,r+11,8+t))
-    t=(6.5,8.6,8.6)[i];g['ð']=MP(g['o'],ar.st([(19,-12),(48,35)],s*(.88,.84,.74)[i],ar.FLAT,None),ar.st([(13,14),(57,-5)],t,ar.PLUMB,ar.PLUMB))
+    t=(6.5,8.6,8.6)[i];g['ð']=MP(g['o'],ar.st([(19,-12),((47.8,34.6) if i==0 else (48,35))],s*(.88,.84,.74)[i],ar.FLAT,None),ar.st([(13,14),(57,-5)],t,ar.PLUMB,ar.PLUMB))
     # gamma for Amazigh in Latin letters: one ribbon, crossed over a pentagon loop
     def gamma(W,t,H,b,st_,R0,th):
         f=st_*1.07;c=W/2;yw=b-(R0*.8);hw=st_*.5;k=(c-hw)/(yw-t);L=lambda y:k*(y-t)

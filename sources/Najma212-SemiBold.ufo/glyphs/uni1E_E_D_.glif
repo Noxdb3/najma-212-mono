@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="uni1EED" format="2">
-  <advance width="1047"/>
+  <advance width="1049"/>
   <unicode hex="1EED"/>
   <anchor x="549" y="1120" name="top"/>
   <anchor x="549" y="-70" name="bottom"/>

@@ -6,7 +6,7 @@
   <anchor x="502" y="-252" name="bottom"/>
   <outline>
     <component base="T"/>
-    <component base="uni0327" xOffset="477" yOffset="86"/>
+    <component base="uni0327" xOffset="453" yOffset="71"/>
   </outline>
   <lib>
     <dict>

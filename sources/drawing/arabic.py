@@ -70,6 +70,14 @@ def quad(*p):return Polygon(p)
 def flat(q,i,y):
     """cut the sharp corner i of a stroke off at height y"""
     v=list(q.exterior.coords)[:-1];a,b=v[i];r=[(a+(e-a)*(b-y)/(b-f),y) for e,f in(v[i-1],v[(i+1)%len(v)])];return Polygon(v[:i]+r+v[i+1:])
+def trim(q,x):
+    """cut the sharp lower right corner of a stroke off, so it does not stick out of the join"""
+    v=list(q.exterior.coords)[:-1];i=max(range(len(v)),key=lambda i:v[i][0] if v[i][1]>95 else -999);a,b=v[i];x=min(x,a-.5)
+    return Polygon(v[:i]+[(x,b+(f-b)*(a-x)/(a-e)) for e,f in(v[i-1],v[(i+1)%len(v)])]+v[i+1:])
+def above(base,mark,gap=6):
+    """lift a mark until it stands clear of the letter"""
+    while min(mark.distance(p) for p in base)<gap:mark=af.translate(mark,0,-.1)
+    return mark
 def tooth(x,w,top=TOP):return st([(x,top),(x,100)],w,CUT,FLAT)
 # ---- each function: (weight) -> {form: G}. d = dot kind, up = dots above
 def beh(m,d,up=True):
@@ -82,13 +90,13 @@ def beh(m,d,up=True):
 def hah(m,d,up=True):
     w=W[m];b=100-w/2
     iy=(-.5,8) if up else 0
-    head=[(12,34),(42,34),(42+(b-34)/.766,b)];X=head[2][0]
+    head=[(12,34),(42,34),(42+(b-34)/.766,b)];X=head[2][0];ye=min(100,34+.766*(X-15-w/2/unit(head[1],head[2])[1]))      # the slanted stroke stops inside the join
     e={300:0,400:3.3,600:7,700:13}[m] if d==1 and not up else {300:3,400:9.7,600:17,700:25}[m] if d==-3 else 0      # a longer join keeps the dots of a letter before it apart
     lift={300:0,400:0,600:1.5,700:5.5}[m];top=lambda x,y:dots(d,x,y-lift,m)
     return{'isol':G([st([(4,40),(94,40),(30,89),(94,138)],w,BACK,STEEP)],top(56,9) if up else dots(d,88,89,m) if d!=-3 else che(108,81,m)),
      'fina':G([st([(16,36),(44,36),(44+(b-36)/.766,b),(56,137),(104,173.8)] if 0 else [(16,38),(44,38),(44+(b-38)/.766,b),(62,b+38.3),(106,b+72)],w,BACK,STEEP),bar(44+(b-38-w/2)/.766,133+e,w)],top(50,8) if up else dots(d,115+4*heavy(w),b+37,m) if d!=-3 else che(131.5,b+27.6,m),R=132+e),
      'init':G([st([*head,(-1,b)],w,BACK)],top(48,3) if up else dots(d,56,Dn,m),L=True),
-     'medi':G([st([head[0],head[1],(42+66/.766,100)],w,BACK,FLAT),bar(-1,X+27,w)],top(48,3) if up else dots(d,58,Dn,m),L=True,R=X+26)}
+     'medi':G([st([head[0],head[1],(42+(ye-34)/.766,ye)],w,BACK,FLAT),bar(-1,X+27,w)],top(48,3) if up else dots(d,58,Dn,m),L=True,R=X+26)}
 def dal(m,d):
     w=W[m];b=100-w/2;s=st([(18,32),(62,65.6),(62-(b-65.6)*.309,b),(0,b)],w,FLAT,CUT)
     return{'isol':G([s],dots(d,36,4,m)),'fina':G([s,bar(46,85,w)],dots(d,36,4,m),R=84)}
@@ -140,9 +148,9 @@ def kaf(m,d=0,gaf=False,fa=False):
     w=W[m];b=100-w/2;k=b/1.532;P=lambda x:[(x,b),(x-k,k*.766),(x,0)];h=-7.4-w*.4
     D=lambda x,y=h:dots(d,x,y,m) if d else []
     ex=lambda x:[st([(x-24,-2.4-w*.2),(x+8,-26.9-w*.2)],w*.62,FLAT,FLAT)] if gaf else []
-    r={'init':G([st([(-1,b),*P(88)],w,None,FLAT)],D(44)+ex(58),L=True),'medi':G([st([(-1,b),*P(88)],w,None,FLAT),bar(84,121,w)],D(44)+ex(58),L=True,R=120)}
+    r={'init':G([st([(-1,b),*P(88)],w,None,FLAT)],D(44)+ex(58),L=True),'medi':G([trim(st([(-1,b),*P(88)],w,None,FLAT),121),bar(84,121,w)],D(44)+ex(58),L=True,R=120)}
     if fa:
-        base=[st([(10,50),(10,72),(33,b),*P(136)],w,CUT,FLAT)];r['isol']=G(base,ex(106)+D(92));r['fina']=G(base+[bar(132,167,w)],ex(106)+D(92),R=166)
+        base=[st([(10,50),(10,72),(33,b),*P(136)],w,CUT,FLAT)];r['isol']=G(base,ex(106)+D(92));r['fina']=G([trim(base[0],167),bar(132,167,w)],ex(106)+D(92),R=166)
     else:
         up=[st([(116,tip(w)),(116,b),(33,b),(10,72),(10,TOP)],w,CUT,CUT)];mk=[hz(64,25,.94,w*.42+1.2)];r['isol']=G(up,mk+D(56,-4));r['fina']=G(up+[bar(110,143,w)],mk+D(56,-4),R=142)
     return r
@@ -221,8 +229,10 @@ def letters(m):
     # Urdu, and the dotless letters
     A['ٹ']=beh(m,9);A['ڈ']=dal(m,9);A['ڑ']=reh(m,9);A['ں']=noon(m,0);A['ھ']=heh2(m);A['ہ']=hehgoal(m);A['ۃ']={f:heh(m,2)[f] for f in('isol','fina')}
     A['ۂ']=hehgoal(m)
-    for f,x,y in(('isol',45,-30),('fina',45,-30),('init',41-W[m]/2,-2),('medi',29,-2)):A['ۂ'][f].dots=[*A['ۂ'][f].dots,hz(x,y,1,W[m]*.46)]
-    A['ے']=barree(m);A['ۓ']=barree(m,True);A['ٮ']=beh(m,0);A['ڡ']=feh(m,0);A['ٯ']=feh(m,0,q=True);A['ݣ']=kaf(m,3,fa=True)
+    for f,x,y in(('isol',45,-30),('fina',45,-30),('init',41-W[m]/2,-2),('medi',29,-2)):A['ۂ'][f].dots=[*A['ۂ'][f].dots,above(A['ۂ'][f].parts,hz(x,y,1,W[m]*.46))]
+    A['ے']=barree(m);A['ۓ']=barree(m,True)
+    for v in A['ۓ'].values():v.dots=[above(v.parts,q) for q in v.dots]
+    A['ٮ']=beh(m,0);A['ڡ']=feh(m,0);A['ٯ']=feh(m,0,q=True);A['ݣ']=kaf(m,3,fa=True)
     w=W[m];A['ـ']={'isol':G([bar(-1,41,w)],L=True,R=40)}
     q=DOT[m]*.92;cm=lambda y:Polygon([(0,y),(q*.86,y),(q,y-q*.55),(q+8,y-39),(q*.5,y-25),(0,y-q*.62)])   # a comma turned half way round
     A['،']={'isol':G([cm(100)],sb=(9,9))};A['؛']={'isol':G([cm(66),pent(q*.45,100-DOT[m]*.47,DOT[m]*.95)],sb=(9,9))}
@@ -238,7 +248,7 @@ def letters(m):
     A['؍']=F(st([(10,104),(44,50)],w*.8,FLAT,FLAT));A['۔']=F(Polygon([(0,100-w*.85),(34,100-w*.85),(34,100),(0,100)]))
     # Persian and Urdu digits: 4, 5 and 6 have their own shapes
     for a,b in zip('٠١٢٣٧٨٩','۰۱۲۳۷۸۹'):A[b]=A[a]
-    v=w*.86;A['۴']=F(st([(8,tip(w)),(20,100)],w,CUT,FLAT),st([(64,tip(v)+1),(34,tip(v)+1),(18,26),(30,48),(66,48)],v,PLUMB,PLUMB))
+    v=w*.86;A['۴']=F(st([(8,tip(w)),(20,100)],w,CUT,FLAT),st([(64,tip(v)+1),(34,tip(v)+1),(18,26),(32 if m==600 else 30,48),(66,48)],v,PLUMB,PLUMB))
     A['۵']=F(loop([(42,2),(84,60),(68,100),(42,80),(16,100),(0,60)],w*.86));A['۶']=F(st([(60,w/2),(26,w/2),(12,30),(26,54-w*.2),(62,54-w*.2),(20,100)],w*.92,PLUMB,FLAT))
     A['٫']=F(st([(19,96),(6,120)],w*.8,FLAT,FLAT));A['٬']={'isol':G([cm(28)],sb=(9,9))}
     return A

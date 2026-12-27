@@ -2,7 +2,7 @@
 <glyph name="uni0762.medi" format="2">
   <advance width="1200"/>
   <anchor x="440" y="1370" name="top"/>
-  <anchor x="621" y="-60" name="bottom"/>
+  <anchor x="600" y="-60" name="bottom"/>
   <outline>
     <component base="uni0643.medi"/>
     <component base="part.dot.init" xOffset="60" yOffset="1435"/>

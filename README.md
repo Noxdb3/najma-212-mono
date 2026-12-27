@@ -15,10 +15,9 @@ Najma 212 is a Moroccan variable display typeface inspired by the star on the na
 
 ## New in version 1.2.2
 
-- Refined Vietnamese `Ơ`/`Ư` horn shapes and stacked tone mark spacing (`Ư`, `ư`, `Ứ`–`Ự`, `ứ`–`ự`).
-- Updated Urdu `ۂ` and `ۓ` glyph shapes and top mark positions.
-- Refined Arabic medial/final kaf and gaf forms (`ك`, `ک`, `ڭ`, `گ`, `ݢ`, `ݣ`).
-- Minor outline and anchor refinements for `Ð`, `Ţ`, `Ƙ`, `Ħ`, `ħ`, `Ω`, `∂`, `₦`, and `₽`.
+- The horn of ư and Ư joins the letter cleanly, in every accent and weight. Thanks to Noxdb3 for the report.
+- Every character was checked for strokes that do not join cleanly, at nine weights. Small steps are gone from Ω ₽ ₦ ∂ ð Ƙ Ţ Ḩ ḩ ۴, and bold ج ح خ چ ك ک گ no longer have a spike where they join.
+- The hamza of ۂ and ۓ stands clear of the letter in every weight.
 - **Najma 212 Mono v1.2.2:** rebuilt monospace companion in [fonts/mono](fonts/mono) from Najma 212 v1.2.2 (variable weight 300 to 700, five static weights Light to Bold, coding ligatures `<=` `>=` `!=` `->` `=>`, and proportional joined Arabic).
 
 ## New in version 1.2.1
@@ -151,7 +150,9 @@ python -m unittest discover -s tests -v
 
 Typeface by [Salah Eddine Lachkar](https://www.instagram.com/artpumpkin/). Original MOROCCO lettering (M, O, R and C) by Fahim Islam ([Instagram](https://www.instagram.com/fah1m_visuals/), [TikTok](https://www.tiktok.com/@fah1m_visuals)). [Project on Behance](https://www.behance.net/gallery/260264849/Najma-212-A-Moroccan-Typeface-for-Latin-and-Tifinagh). Monospace specimen and repository packaging by [Noxdb3](https://github.com/Noxdb3).
 
-AI tools were used to help build this font.
+### AI disclosure
+
+AI coding tools were used throughout this project: OpenAI Codex for the first version, and Claude Code for versions 1.1 to 1.2.2. The letters are drawn with Python code, and these tools wrote most of that code, including letter outlines, spacing, Arabic joining and vowel mark positions. They also helped with testing and documentation. I set the design direction, starting from the star and the MOROCCO lettering, and reviewed the results.
 
 ## License
 

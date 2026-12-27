@@ -6,12 +6,6 @@
   <anchor x="611" y="-440" name="bottom"/>
   <outline>
     <component base="uni06D2"/>
-    <component base="part.hamza" xOffset="665" yOffset="-218"/>
+    <component base="part.hamza" xOffset="665" yOffset="-193"/>
   </outline>
-  <lib>
-    <dict>
-      <key>public.truetype.overlap</key>
-      <true/>
-    </dict>
-  </lib>
 </glyph>

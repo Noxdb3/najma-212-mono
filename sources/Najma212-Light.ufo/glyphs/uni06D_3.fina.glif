@@ -7,10 +7,4 @@
     <component base="uni06D2.fina"/>
     <component base="part.hamza" xOffset="570" yOffset="-654"/>
   </outline>
-  <lib>
-    <dict>
-      <key>public.truetype.overlap</key>
-      <true/>
-    </dict>
-  </lib>
 </glyph>

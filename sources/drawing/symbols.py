@@ -15,20 +15,26 @@ def symbols(g,w):
     B=g['B'];l=B.bounds[0]+15;u=t*.66
     g['₿']=M(B,*[box(l+k,y,l+k+u,y+18) for k in(0,24) for y in(-13,95)])
     # naira and cedi: N with two bars, C with an upright one
-    b=t*.5;l,_,q,_=N.bounds;g['₦']=M(N,box(l-10,36-b/2,q+10,36+b/2),box(l-10,64-b/2,q+10,64+b/2))
+    b=t*.5;l,_,q,_=N.bounds;y=36 if w==700 else 32.9      # high enough to leave no pinhole beside the diagonal in Regular
+    g['₦']=M(N,box(l-10,y-b/2,q+10,y+b/2),box(l-10,100-y-b/2,q+10,100-y+b/2))
     q=scale(MultiPolygon([z for y in get_parts(g['đ']) for z in get_parts(y.buffer({300:.5,400:1.1,700:2.}[w],join_style=2,mitre_limit=20))]),.8,.8);q=mv(q,-q.bounds[0],-6-q.bounds[1]);g['₫']=M(q,box(2,100-t*.62,q.bounds[2]-2,100))      # dong: a raised đ on a line
     C=g['C'];x=54-u/2;g['₵']=M(C,box(x,-13,x+u,113))
-    g['₽']=M(g['P'],box(g['P'].bounds[0]-12,71,g['P'].bounds[0]+44,71+t*.72))
+    g['₽']=M(g['P'],box(g['P'].bounds[0]-12,71,g['P'].bounds[0]+47,71+t*.72))      # up to the corner of the bowl
     q=t*.8;g['₹']=fit(M(ar.st([(6,q/2),(40,q/2),(57,32),(40,62),(8,62),(58,106)],q,ar.PLUMB,ar.FLAT),box(2,32-q*.4,80,32+q*.4),box(36,0,80,q)),0,100)
     g['₺']=fit(M(ar.st([(24,0),(24,100-h),(50,100-h),(74,60)],t,ar.FLAT,ar.FLAT),ar.st([(0,50),(56,24)],t*.72,ar.PLUMB,ar.PLUMB),ar.st([(0,72),(56,46)],t*.72,ar.PLUMB,ar.PLUMB)),0,100)
     g['√']=fit(ar.st([(0,60),(17,52),(38,96),(68,h),(104,h)],t*.94,None,ar.PLUMB),-4,100)
     ring=lambda x,y,s,k,q:ar.loop([(x+a*s/100,y+b*k/100) for a,b in ar.PENT],q)
-    g['∂']=M(ring(0,36,72,64,t*.94),ar.st([(63,72),(50,h),(12,h)],t*.94,ar.FLAT,(5,-12)))
+    # the stem of ∂ ends at the right corner of its bowl, so no step is left beside it
+    x,y=72,36+.61803*64;e=x
+    for _ in range(20):u=ar.unit((e,y),(50,h));e=x+t*.47/u[1]
+    g['∂']=M(ring(0,36,72,64,t*.94),ar.st([(e,y),(50,h),(12,h)],t*.94,ar.FLAT,(5,-12)))
     g['∑']=fit(ar.st([(82,h),(14,h),(47,50),(14,100-h),(82,100-h)],t,ar.PLUMB,ar.PLUMB),0,100)
     g['∏']=M(box(-10,0,86,t),box(4,h,4+t,100),box(72-t,h,72,100))
     g['∫']=ar.st([(62,9),(46,-6),(32,8),(32,100),(18,114),(2,99)],t*.94,ar.PLUMB,ar.PLUMB)
     g['∆']=ar.loop([(47,0),(94,100),(0,100)],t*.92)
-    g['Ω']=M(ar.st([(34,100-h),(8,44),(31,h),(75,h),(98,44),(72,100-h)],t,ar.FLAT,ar.FLAT),box(0,100-t*.9,34+t*.3,100),box(72-t*.3,100-t*.9,106,100))
+    u=ar.unit((8,44),(34,100-h));k=34+h/u[1];f=100-t*.9      # the feet of Ω follow the inner side of its legs
+    foot=[(0,f),(k-(t*.9-h)*u[0]/u[1],f),(k,100-h),(k,100),(0,100)]
+    g['Ω']=M(ar.st([(34,100-h),(8,44),(31,h),(75,h),(98,44),(72,100-h)],t,ar.FLAT,ar.FLAT),P(*foot),P(*[(106-x,y) for x,y in foot[::-1]]))
     g['π']=M(box(-4,28,82,28+t*.94),box(12,36,12+t*.94,100),box(66-t*.94,36,66,100))
     g['◊']=ar.loop([(33,0),(66,50),(33,100),(0,50)],t*.84)
     a=g['→'];b=g['←'];a=mv(a,-a.bounds[0]+{300:34,400:46,700:60}[w]);b=mv(b,-b.bounds[0])

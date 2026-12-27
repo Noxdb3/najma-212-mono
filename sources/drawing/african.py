@@ -17,7 +17,7 @@ def african(g,w):
     def hook(x,y,d,t,a,b,drop):return ar.st([(x,y+t/2),(x+d*a,y+t/2),(x+d*(a+b),y+drop)],t,ar.PLUMB,HALF)
     t=S*.84
     for c,b in(('Ɓ','B'),('Ɗ','D')):x=g[b].bounds[0]+4;g[c]=MP(g[b],hook(x,0,-1,t,24+t*.35,8,34))
-    for c,b in(('Ƙ','K'),('Ƴ','Y')):x=g[b].bounds[2] if c=='Ƴ' else max(p[0] for p in ring('K')[0][0] if p[1]<1);x-=S*.75;g[c]=MP(g[b],hook(x,0,1,t,S*.75+6+t*.35,8,34))
+    for c,b in(('Ƙ','K'),('Ƴ','Y')):x=g[b].bounds[2] if c=='Ƴ' else max(p[0] for p in ring('K')[0][0] if p[1]<1);e=.5*(c=='Ƙ' and i==0);x-=S*.75+e;g[c]=MP(g[b],hook(x,0,1,t,S*.75+e+6+t*.35,8,34))
     t=s*.84;x=g['y'].bounds[2]-s*.75;g['ƴ']=MP(g['y'],hook(x,28,1,t,s*.75+4+t*.35,6,27))
     # Ɲ ɲ: the left stem runs down into the tail of ŋ, turned to the left
     for c,b,k,m in(('Ɲ','N',9,S/s),('ɲ','n',10,1)):

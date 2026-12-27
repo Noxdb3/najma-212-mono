@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="partialdiff" format="2">
-  <advance width="839"/>
+  <advance width="830"/>
   <unicode hex="2202"/>
   <outline>
     <contour>
@@ -18,12 +18,12 @@
       <point x="287" y="321" type="line"/>
     </contour>
     <contour>
-      <point x="784" y="280" type="line"/>
-      <point x="634" y="994" type="line"/>
+      <point x="775" y="244" type="line"/>
+      <point x="635" y="994" type="line"/>
       <point x="215" y="994" type="line"/>
       <point x="135" y="800" type="line"/>
-      <point x="476" y="800" type="line"/>
-      <point x="586" y="280" type="line"/>
+      <point x="475" y="800" type="line"/>
+      <point x="578" y="244" type="line"/>
     </contour>
   </outline>
   <lib>

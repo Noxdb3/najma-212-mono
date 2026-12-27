@@ -13,8 +13,6 @@
     <dict>
       <key>ecaron</key>
       <integer>-130</integer>
-      <key>gcaron</key>
-      <integer>-130</integer>
       <key>public.kern2.J</key>
       <integer>-80</integer>
       <key>public.kern2.M</key>
@@ -53,13 +51,9 @@
       <integer>-120</integer>
       <key>public.kern2.x</key>
       <integer>0</integer>
-      <key>uni01D2</key>
-      <integer>-130</integer>
       <key>uni01D4</key>
       <integer>-130</integer>
       <key>uni1EC5</key>
-      <integer>-130</integer>
-      <key>uni1ED7</key>
       <integer>-130</integer>
     </dict>
     <key>Aacute</key>
@@ -791,8 +785,6 @@
     <dict>
       <key>ecaron</key>
       <integer>-130</integer>
-      <key>gcaron</key>
-      <integer>-130</integer>
       <key>imacron</key>
       <integer>-20</integer>
       <key>public.kern2.J</key>
@@ -831,13 +823,9 @@
       <integer>-120</integer>
       <key>public.kern2.x</key>
       <integer>0</integer>
-      <key>uni01D2</key>
-      <integer>-130</integer>
       <key>uni01D4</key>
       <integer>-130</integer>
       <key>uni1EC5</key>
-      <integer>-130</integer>
-      <key>uni1ED7</key>
       <integer>-130</integer>
     </dict>
     <key>L</key>
@@ -859,8 +847,6 @@
     <key>OE</key>
     <dict>
       <key>ecaron</key>
-      <integer>-130</integer>
-      <key>gcaron</key>
       <integer>-130</integer>
       <key>public.kern2.J</key>
       <integer>-80</integer>
@@ -900,13 +886,9 @@
       <integer>-120</integer>
       <key>public.kern2.x</key>
       <integer>0</integer>
-      <key>uni01D2</key>
-      <integer>-130</integer>
       <key>uni01D4</key>
       <integer>-130</integer>
       <key>uni1EC5</key>
-      <integer>-130</integer>
-      <key>uni1ED7</key>
       <integer>-130</integer>
     </dict>
     <key>Ohungarumlaut</key>
@@ -1893,6 +1875,8 @@
       <integer>-150</integer>
       <key>public.kern2.four</key>
       <integer>-80</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-90</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.guillemotleft</key>
@@ -2054,6 +2038,8 @@
       <integer>-90</integer>
       <key>public.kern2.five</key>
       <integer>-40</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-30</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.hcircumflex</key>
@@ -2332,6 +2318,8 @@
       <integer>-30</integer>
       <key>public.kern2.f</key>
       <integer>-30</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-30</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.hcircumflex</key>
@@ -2444,7 +2432,7 @@
       <key>public.kern2.Z</key>
       <integer>-30</integer>
       <key>public.kern2.a</key>
-      <integer>-150</integer>
+      <integer>-160</integer>
       <key>public.kern2.b</key>
       <integer>-20</integer>
       <key>public.kern2.ccaron</key>
@@ -2473,6 +2461,8 @@
       <integer>-30</integer>
       <key>public.kern2.four</key>
       <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-140</integer>
       <key>public.kern2.germandbls</key>
       <integer>-40</integer>
       <key>public.kern2.guillemotleft</key>
@@ -2719,10 +2709,6 @@
       <integer>-160</integer>
       <key>emacron</key>
       <integer>-190</integer>
-      <key>gbreve</key>
-      <integer>-120</integer>
-      <key>gcaron</key>
-      <integer>-110</integer>
       <key>germandbls</key>
       <integer>-100</integer>
       <key>j</key>
@@ -2730,8 +2716,6 @@
       <key>ncaron</key>
       <integer>-90</integer>
       <key>ntilde</key>
-      <integer>-120</integer>
-      <key>obreve</key>
       <integer>-120</integer>
       <key>odieresis</key>
       <integer>-190</integer>
@@ -2809,6 +2793,8 @@
       <integer>-120</integer>
       <key>public.kern2.four</key>
       <integer>-200</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-110</integer>
       <key>public.kern2.germandbls</key>
       <integer>-50</integer>
       <key>public.kern2.guillemotleft</key>
@@ -2899,8 +2885,6 @@
       <integer>-160</integer>
       <key>uni01CE</key>
       <integer>-160</integer>
-      <key>uni01D2</key>
-      <integer>-110</integer>
       <key>uni01D4</key>
       <integer>-120</integer>
       <key>uni01F9</key>
@@ -2933,8 +2917,6 @@
       <integer>-120</integer>
       <key>uni1ED1</key>
       <integer>-160</integer>
-      <key>uni1ED7</key>
-      <integer>-110</integer>
       <key>uni1EDD</key>
       <integer>-160</integer>
       <key>uni1EE1</key>
@@ -3017,7 +2999,7 @@
       <key>public.kern2.j</key>
       <integer>-160</integer>
       <key>public.kern2.jcircumflex</key>
-      <integer>-50</integer>
+      <integer>-60</integer>
       <key>public.kern2.lslash</key>
       <integer>-20</integer>
       <key>public.kern2.oslash</key>
@@ -3136,6 +3118,8 @@
       <key>public.kern2.five</key>
       <integer>-100</integer>
       <key>public.kern2.four</key>
+      <integer>-100</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-100</integer>
       <key>public.kern2.germandbls</key>
       <integer>-110</integer>
@@ -3319,6 +3303,8 @@
       <key>public.kern2.five</key>
       <integer>-60</integer>
       <key>public.kern2.four</key>
+      <integer>-60</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-60</integer>
       <key>public.kern2.germandbls</key>
       <integer>-70</integer>
@@ -3631,10 +3617,6 @@
       <integer>-130</integer>
       <key>emacron</key>
       <integer>-130</integer>
-      <key>gbreve</key>
-      <integer>-80</integer>
-      <key>gcaron</key>
-      <integer>-70</integer>
       <key>gcircumflex</key>
       <integer>-130</integer>
       <key>hcircumflex</key>
@@ -3643,8 +3625,6 @@
       <integer>-200</integer>
       <key>ncaron</key>
       <integer>-50</integer>
-      <key>obreve</key>
-      <integer>-90</integer>
       <key>ocircumflex</key>
       <integer>-140</integer>
       <key>odieresis</key>
@@ -3729,6 +3709,8 @@
       <integer>-90</integer>
       <key>public.kern2.four</key>
       <integer>-120</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-80</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-120</integer>
       <key>public.kern2.guillemotright</key>
@@ -3819,8 +3801,6 @@
       <integer>-50</integer>
       <key>uni01CE</key>
       <integer>-120</integer>
-      <key>uni01D2</key>
-      <integer>-80</integer>
       <key>uni0272</key>
       <integer>-280</integer>
       <key>uni1E21</key>
@@ -3857,8 +3837,6 @@
       <integer>-140</integer>
       <key>uni1ED5</key>
       <integer>-140</integer>
-      <key>uni1ED7</key>
-      <integer>-80</integer>
       <key>uni1ED9</key>
       <integer>-140</integer>
       <key>uni1EDD</key>
@@ -3940,6 +3918,8 @@
       <integer>-150</integer>
       <key>public.kern2.four</key>
       <integer>-170</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-190</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.guillemotleft</key>
@@ -4112,6 +4092,8 @@
       <key>public.kern2.f</key>
       <integer>-150</integer>
       <key>public.kern2.four</key>
+      <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-160</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
@@ -4479,6 +4461,8 @@
       <integer>-50</integer>
       <key>public.kern2.four</key>
       <integer>-120</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-130</integer>
       <key>public.kern2.germandbls</key>
       <integer>-60</integer>
       <key>public.kern2.guillemotleft</key>
@@ -4582,7 +4566,7 @@
       <key>uni013C</key>
       <integer>30</integer>
       <key>uni0162</key>
-      <integer>-280</integer>
+      <integer>-270</integer>
       <key>uni01B3</key>
       <integer>-370</integer>
       <key>uni021B</key>
@@ -4671,6 +4655,8 @@
       <key>public.kern2.f</key>
       <integer>-70</integer>
       <key>public.kern2.five</key>
+      <integer>-30</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-30</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
@@ -4835,6 +4821,8 @@
       <integer>-90</integer>
       <key>public.kern2.four</key>
       <integer>-70</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-100</integer>
       <key>public.kern2.germandbls</key>
       <integer>-50</integer>
       <key>public.kern2.guillemotleft</key>
@@ -5022,6 +5010,8 @@
       <integer>-80</integer>
       <key>public.kern2.five</key>
       <integer>-30</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-40</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.guillemotright</key>
@@ -5187,6 +5177,8 @@
       <integer>-30</integer>
       <key>public.kern2.four</key>
       <integer>-50</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-100</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.guillemotleft</key>
@@ -5330,6 +5322,8 @@
       <integer>-40</integer>
       <key>public.kern2.f</key>
       <integer>-70</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-40</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.guillemotright</key>
@@ -5479,6 +5473,8 @@
       <integer>20</integer>
       <key>public.kern2.four</key>
       <integer>-100</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-160</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-180</integer>
       <key>public.kern2.guillemotright</key>
@@ -5668,6 +5664,8 @@
       <integer>-340</integer>
       <key>public.kern2.four</key>
       <integer>-320</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-350</integer>
       <key>public.kern2.germandbls</key>
       <integer>-340</integer>
       <key>public.kern2.guillemotleft</key>
@@ -5887,6 +5885,8 @@
       <integer>-130</integer>
       <key>public.kern2.five</key>
       <integer>-80</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-20</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-40</integer>
       <key>public.kern2.hcircumflex</key>
@@ -5994,18 +5994,12 @@
       <integer>-160</integer>
       <key>emacron</key>
       <integer>-190</integer>
-      <key>gbreve</key>
-      <integer>-120</integer>
-      <key>gcaron</key>
-      <integer>-110</integer>
       <key>germandbls</key>
       <integer>-90</integer>
       <key>ncaron</key>
       <integer>-80</integer>
       <key>ntilde</key>
       <integer>-110</integer>
-      <key>obreve</key>
-      <integer>-120</integer>
       <key>odieresis</key>
       <integer>-190</integer>
       <key>ograve</key>
@@ -6082,6 +6076,8 @@
       <integer>-120</integer>
       <key>public.kern2.four</key>
       <integer>-260</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-110</integer>
       <key>public.kern2.germandbls</key>
       <integer>-40</integer>
       <key>public.kern2.guillemotleft</key>
@@ -6176,8 +6172,6 @@
       <integer>-180</integer>
       <key>uni01CE</key>
       <integer>-160</integer>
-      <key>uni01D2</key>
-      <integer>-110</integer>
       <key>uni01D4</key>
       <integer>-110</integer>
       <key>uni01F9</key>
@@ -6210,8 +6204,6 @@
       <integer>-120</integer>
       <key>uni1ED1</key>
       <integer>-160</integer>
-      <key>uni1ED7</key>
-      <integer>-110</integer>
       <key>uni1EDD</key>
       <integer>-160</integer>
       <key>uni1EE1</key>
@@ -6305,6 +6297,8 @@
       <integer>-40</integer>
       <key>public.kern2.f</key>
       <integer>-50</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-70</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.hcircumflex</key>
@@ -6476,6 +6470,8 @@
       <integer>-40</integer>
       <key>public.kern2.four</key>
       <integer>-40</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-40</integer>
       <key>public.kern2.germandbls</key>
       <integer>-60</integer>
       <key>public.kern2.guillemotleft</key>
@@ -6567,10 +6563,6 @@
     <dict>
       <key>Idotaccent</key>
       <integer>0</integer>
-      <key>gcaron</key>
-      <integer>-130</integer>
-      <key>germandbls</key>
-      <integer>-60</integer>
       <key>ncaron</key>
       <integer>-100</integer>
       <key>ntilde</key>
@@ -6586,37 +6578,43 @@
       <key>public.kern2.Icircumflex</key>
       <integer>50</integer>
       <key>public.kern2.Igrave</key>
-      <integer>50</integer>
+      <integer>40</integer>
       <key>public.kern2.Imacron</key>
       <integer>60</integer>
       <key>public.kern2.Iogonek</key>
       <integer>-60</integer>
       <key>public.kern2.J</key>
-      <integer>-80</integer>
+      <integer>-110</integer>
       <key>public.kern2.Lslash</key>
       <integer>-160</integer>
       <key>public.kern2.M</key>
-      <integer>-180</integer>
+      <integer>-200</integer>
       <key>public.kern2.M.long</key>
-      <integer>-330</integer>
+      <integer>-340</integer>
       <key>public.kern2.O</key>
       <integer>-160</integer>
       <key>public.kern2.OE</key>
       <integer>-160</integer>
+      <key>public.kern2.P</key>
+      <integer>-20</integer>
       <key>public.kern2.R.long</key>
-      <integer>-350</integer>
+      <integer>-370</integer>
       <key>public.kern2.S</key>
-      <integer>-80</integer>
+      <integer>-100</integer>
       <key>public.kern2.U</key>
       <integer>-60</integer>
       <key>public.kern2.W.long</key>
       <integer>20</integer>
+      <key>public.kern2.X</key>
+      <integer>-20</integer>
+      <key>public.kern2.Z</key>
+      <integer>-20</integer>
       <key>public.kern2.a</key>
-      <integer>-150</integer>
+      <integer>-160</integer>
       <key>public.kern2.ccaron</key>
       <integer>-70</integer>
       <key>public.kern2.ccircumflex</key>
-      <integer>-100</integer>
+      <integer>-110</integer>
       <key>public.kern2.colon</key>
       <integer>-170</integer>
       <key>public.kern2.comma</key>
@@ -6626,7 +6624,7 @@
       <key>public.kern2.dotlessi</key>
       <integer>-160</integer>
       <key>public.kern2.eight</key>
-      <integer>-100</integer>
+      <integer>-120</integer>
       <key>public.kern2.endash</key>
       <integer>-160</integer>
       <key>public.kern2.eng</key>
@@ -6634,13 +6632,15 @@
       <key>public.kern2.exclam</key>
       <integer>-40</integer>
       <key>public.kern2.f</key>
-      <integer>-100</integer>
+      <integer>-160</integer>
       <key>public.kern2.five</key>
-      <integer>-120</integer>
+      <integer>-140</integer>
       <key>public.kern2.four</key>
       <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-140</integer>
       <key>public.kern2.germandbls</key>
-      <integer>-40</integer>
+      <integer>-50</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-160</integer>
       <key>public.kern2.guillemotright</key>
@@ -6656,91 +6656,93 @@
       <key>public.kern2.igrave</key>
       <integer>30</integer>
       <key>public.kern2.ij</key>
-      <integer>-40</integer>
-      <key>public.kern2.itilde</key>
-      <integer>20</integer>
+      <integer>-50</integer>
       <key>public.kern2.j</key>
       <integer>-160</integer>
       <key>public.kern2.jcircumflex</key>
-      <integer>-100</integer>
+      <integer>-110</integer>
       <key>public.kern2.lacute</key>
       <integer>60</integer>
       <key>public.kern2.lslash</key>
-      <integer>-130</integer>
+      <integer>-140</integer>
       <key>public.kern2.m</key>
       <integer>-160</integer>
       <key>public.kern2.nine</key>
-      <integer>-80</integer>
+      <integer>-130</integer>
       <key>public.kern2.one</key>
-      <integer>-60</integer>
+      <integer>-70</integer>
       <key>public.kern2.oslash</key>
       <integer>-160</integer>
       <key>public.kern2.p</key>
-      <integer>-80</integer>
+      <integer>-160</integer>
       <key>public.kern2.period</key>
       <integer>-170</integer>
       <key>public.kern2.question</key>
-      <integer>-80</integer>
+      <integer>-90</integer>
       <key>public.kern2.quoteleft</key>
-      <integer>-70</integer>
+      <integer>-90</integer>
       <key>public.kern2.r</key>
       <integer>-160</integer>
       <key>public.kern2.s</key>
       <integer>-160</integer>
       <key>public.kern2.semicolon</key>
       <integer>-170</integer>
+      <key>public.kern2.seven</key>
+      <integer>-20</integer>
       <key>public.kern2.six</key>
       <integer>-160</integer>
       <key>public.kern2.t</key>
-      <integer>-110</integer>
+      <integer>-160</integer>
       <key>public.kern2.thorn</key>
       <integer>-30</integer>
+      <key>public.kern2.three</key>
+      <integer>-20</integer>
       <key>public.kern2.two</key>
-      <integer>-50</integer>
+      <integer>-60</integer>
       <key>public.kern2.u</key>
-      <integer>-160</integer>
+      <integer>-150</integer>
       <key>public.kern2.uni0181</key>
-      <integer>-110</integer>
+      <integer>-120</integer>
+      <key>public.kern2.uni0186</key>
+      <integer>-20</integer>
       <key>public.kern2.uni0190</key>
-      <integer>-30</integer>
-      <key>public.kern2.uni0194</key>
-      <integer>-30</integer>
-      <key>public.kern2.uni0254</key>
-      <integer>-80</integer>
-      <key>public.kern2.uni025B</key>
-      <integer>-100</integer>
-      <key>public.kern2.uni0263</key>
-      <integer>-100</integer>
-      <key>public.kern2.uni02BC</key>
       <integer>-40</integer>
+      <key>public.kern2.uni0194</key>
+      <integer>-40</integer>
+      <key>public.kern2.uni0254</key>
+      <integer>-160</integer>
+      <key>public.kern2.uni025B</key>
+      <integer>-160</integer>
+      <key>public.kern2.uni0263</key>
+      <integer>-160</integer>
+      <key>public.kern2.uni02BC</key>
+      <integer>-50</integer>
       <key>public.kern2.uni1E3B</key>
-      <integer>-90</integer>
-      <key>public.kern2.uni1EC9</key>
-      <integer>30</integer>
-      <key>public.kern2.v</key>
-      <integer>-80</integer>
-      <key>public.kern2.w</key>
-      <integer>-80</integer>
-      <key>public.kern2.x</key>
-      <integer>-80</integer>
-      <key>public.kern2.zero</key>
-      <integer>-140</integer>
-      <key>scaron</key>
       <integer>-100</integer>
+      <key>public.kern2.uni1EC9</key>
+      <integer>20</integer>
+      <key>public.kern2.v</key>
+      <integer>-150</integer>
+      <key>public.kern2.w</key>
+      <integer>-160</integer>
+      <key>public.kern2.x</key>
+      <integer>-160</integer>
+      <key>public.kern2.zero</key>
+      <integer>-160</integer>
+      <key>scaron</key>
+      <integer>-110</integer>
       <key>scircumflex</key>
-      <integer>-130</integer>
-      <key>ubreve</key>
       <integer>-140</integer>
-      <key>uni01D2</key>
-      <integer>-130</integer>
-      <key>uni01D4</key>
-      <integer>-130</integer>
-      <key>uni01F9</key>
-      <integer>-140</integer>
+      <key>uni0199</key>
+      <integer>-20</integer>
+      <key>uni0253</key>
+      <integer>-20</integer>
       <key>uni1E27</key>
       <integer>30</integer>
       <key>uni1E31</key>
       <integer>60</integer>
+      <key>uni1E91</key>
+      <integer>-140</integer>
       <key>uni1E97</key>
       <integer>-90</integer>
       <key>uni1EC5</key>
@@ -6748,11 +6750,9 @@
       <key>uni1EC8</key>
       <integer>0</integer>
       <key>uni1ED7</key>
-      <integer>-110</integer>
-      <key>uni1EEF</key>
-      <integer>-140</integer>
-      <key>utilde</key>
-      <integer>-140</integer>
+      <integer>-100</integer>
+      <key>zcaron</key>
+      <integer>-100</integer>
     </dict>
     <key>public.kern1.V</key>
     <dict>
@@ -6782,10 +6782,6 @@
       <integer>-160</integer>
       <key>emacron</key>
       <integer>-170</integer>
-      <key>gbreve</key>
-      <integer>-120</integer>
-      <key>gcaron</key>
-      <integer>-110</integer>
       <key>gcircumflex</key>
       <integer>-170</integer>
       <key>germandbls</key>
@@ -6796,8 +6792,6 @@
       <integer>-240</integer>
       <key>ncaron</key>
       <integer>-80</integer>
-      <key>obreve</key>
-      <integer>-120</integer>
       <key>ocircumflex</key>
       <integer>-180</integer>
       <key>odieresis</key>
@@ -6874,6 +6868,8 @@
       <integer>-120</integer>
       <key>public.kern2.four</key>
       <integer>-180</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-110</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.guillemotleft</key>
@@ -6956,8 +6952,6 @@
       <integer>-150</integer>
       <key>uni01CE</key>
       <integer>-160</integer>
-      <key>uni01D2</key>
-      <integer>-110</integer>
       <key>uni01D4</key>
       <integer>-110</integer>
       <key>uni0272</key>
@@ -6996,8 +6990,6 @@
       <integer>-180</integer>
       <key>uni1ED5</key>
       <integer>-180</integer>
-      <key>uni1ED7</key>
-      <integer>-110</integer>
       <key>uni1ED9</key>
       <integer>-180</integer>
       <key>uni1EDD</key>
@@ -7013,12 +7005,6 @@
       <integer>-90</integer>
       <key>ecaron</key>
       <integer>-80</integer>
-      <key>gbreve</key>
-      <integer>-80</integer>
-      <key>gcaron</key>
-      <integer>-80</integer>
-      <key>obreve</key>
-      <integer>-90</integer>
       <key>otilde</key>
       <integer>-90</integer>
       <key>public.kern2.A</key>
@@ -7091,6 +7077,8 @@
       <integer>-70</integer>
       <key>public.kern2.four</key>
       <integer>-70</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-80</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-70</integer>
       <key>public.kern2.guillemotright</key>
@@ -7173,8 +7161,6 @@
       <integer>-70</integer>
       <key>scaron</key>
       <integer>-50</integer>
-      <key>uni01D2</key>
-      <integer>-80</integer>
       <key>uni0272</key>
       <integer>-280</integer>
       <key>uni1E31</key>
@@ -7182,8 +7168,6 @@
       <key>uni1EBD</key>
       <integer>-100</integer>
       <key>uni1EC5</key>
-      <integer>-80</integer>
-      <key>uni1ED7</key>
       <integer>-80</integer>
       <key>uni1EE1</key>
       <integer>-90</integer>
@@ -7234,10 +7218,6 @@
       <integer>-200</integer>
       <key>emacron</key>
       <integer>-200</integer>
-      <key>gbreve</key>
-      <integer>-160</integer>
-      <key>gcaron</key>
-      <integer>-150</integer>
       <key>gcircumflex</key>
       <integer>-200</integer>
       <key>germandbls</key>
@@ -7254,8 +7234,6 @@
       <integer>0</integer>
       <key>ncaron</key>
       <integer>-110</integer>
-      <key>obreve</key>
-      <integer>-160</integer>
       <key>ocircumflex</key>
       <integer>-210</integer>
       <key>odieresis</key>
@@ -7340,6 +7318,8 @@
       <integer>-160</integer>
       <key>public.kern2.four</key>
       <integer>-190</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-150</integer>
       <key>public.kern2.germandbls</key>
       <integer>-70</integer>
       <key>public.kern2.guillemotleft</key>
@@ -7438,8 +7418,6 @@
       <integer>0</integer>
       <key>uni01CE</key>
       <integer>-200</integer>
-      <key>uni01D2</key>
-      <integer>-150</integer>
       <key>uni0253</key>
       <integer>-40</integer>
       <key>uni0272</key>
@@ -7521,12 +7499,6 @@
       <integer>-140</integer>
       <key>ecaron</key>
       <integer>-130</integer>
-      <key>gbreve</key>
-      <integer>-130</integer>
-      <key>gcaron</key>
-      <integer>-120</integer>
-      <key>obreve</key>
-      <integer>-140</integer>
       <key>public.kern2.AE</key>
       <integer>-30</integer>
       <key>public.kern2.Dcroat</key>
@@ -7585,6 +7557,8 @@
       <integer>-150</integer>
       <key>public.kern2.four</key>
       <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-130</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.guillemotleft</key>
@@ -7661,13 +7635,9 @@
       <integer>-160</integer>
       <key>ubreve</key>
       <integer>-140</integer>
-      <key>uni01D2</key>
-      <integer>-130</integer>
       <key>uni01D4</key>
       <integer>-130</integer>
       <key>uni1EC5</key>
-      <integer>-130</integer>
-      <key>uni1ED7</key>
       <integer>-130</integer>
     </dict>
     <key>public.kern1.Z</key>
@@ -7677,12 +7647,6 @@
       <key>ebreve</key>
       <integer>-130</integer>
       <key>ecaron</key>
-      <integer>-120</integer>
-      <key>gbreve</key>
-      <integer>-120</integer>
-      <key>gcaron</key>
-      <integer>-110</integer>
-      <key>obreve</key>
       <integer>-120</integer>
       <key>otilde</key>
       <integer>-130</integer>
@@ -7740,6 +7704,8 @@
       <integer>-120</integer>
       <key>public.kern2.four</key>
       <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-110</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-160</integer>
       <key>public.kern2.guillemotright</key>
@@ -7806,16 +7772,12 @@
       <integer>-160</integer>
       <key>ubreve</key>
       <integer>-130</integer>
-      <key>uni01D2</key>
-      <integer>-110</integer>
       <key>uni01D4</key>
       <integer>-120</integer>
       <key>uni1EBD</key>
       <integer>-140</integer>
       <key>uni1EC5</key>
       <integer>-120</integer>
-      <key>uni1ED7</key>
-      <integer>-110</integer>
       <key>uni1EE1</key>
       <integer>-130</integer>
       <key>uni1EEF</key>
@@ -8193,6 +8155,8 @@
       <integer>-80</integer>
       <key>public.kern2.four</key>
       <integer>-30</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-30</integer>
       <key>public.kern2.germandbls</key>
       <integer>-40</integer>
       <key>public.kern2.guillemotleft</key>
@@ -8534,6 +8498,8 @@
       <integer>-20</integer>
       <key>public.kern2.f</key>
       <integer>-20</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-70</integer>
       <key>public.kern2.germandbls</key>
       <integer>-20</integer>
       <key>public.kern2.hcircumflex</key>
@@ -8670,6 +8636,8 @@
       <key>public.kern2.f</key>
       <integer>-140</integer>
       <key>public.kern2.five</key>
+      <integer>-40</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-40</integer>
       <key>public.kern2.germandbls</key>
       <integer>-20</integer>
@@ -8821,6 +8789,8 @@
       <key>public.kern2.five</key>
       <integer>-30</integer>
       <key>public.kern2.four</key>
+      <integer>-30</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-30</integer>
       <key>public.kern2.germandbls</key>
       <integer>-40</integer>
@@ -8982,6 +8952,8 @@
       <key>public.kern2.five</key>
       <integer>-90</integer>
       <key>public.kern2.four</key>
+      <integer>-120</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-120</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
@@ -9162,6 +9134,8 @@
       <integer>-20</integer>
       <key>public.kern2.four</key>
       <integer>-20</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-20</integer>
       <key>public.kern2.germandbls</key>
       <integer>-40</integer>
       <key>public.kern2.hcircumflex</key>
@@ -9327,6 +9301,8 @@
       <integer>-40</integer>
       <key>public.kern2.four</key>
       <integer>-30</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-40</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.guillemotright</key>
@@ -9617,6 +9593,8 @@
       <integer>-80</integer>
       <key>public.kern2.exclam</key>
       <integer>-40</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-60</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-60</integer>
       <key>public.kern2.hcircumflex</key>
@@ -9887,6 +9865,8 @@
       <integer>-30</integer>
       <key>public.kern2.four</key>
       <integer>-30</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-80</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.hcircumflex</key>
@@ -10055,6 +10035,8 @@
       <key>public.kern2.five</key>
       <integer>-120</integer>
       <key>public.kern2.four</key>
+      <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-160</integer>
       <key>public.kern2.germandbls</key>
       <integer>-80</integer>
@@ -10374,6 +10356,8 @@
       <integer>60</integer>
       <key>public.kern2.four</key>
       <integer>60</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-30</integer>
       <key>public.kern2.hcircumflex</key>
       <integer>-60</integer>
       <key>public.kern2.iacute</key>
@@ -10921,6 +10905,8 @@
       <integer>-20</integer>
       <key>public.kern2.four</key>
       <integer>-30</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-90</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.guillemotleft</key>
@@ -11215,6 +11201,8 @@
       <integer>-30</integer>
       <key>public.kern2.four</key>
       <integer>-100</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-100</integer>
       <key>public.kern2.germandbls</key>
       <integer>30</integer>
       <key>public.kern2.guillemotleft</key>
@@ -11416,6 +11404,8 @@
       <integer>-30</integer>
       <key>public.kern2.four</key>
       <integer>-80</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-80</integer>
       <key>public.kern2.germandbls</key>
       <integer>30</integer>
       <key>public.kern2.guillemotleft</key>
@@ -11568,6 +11558,8 @@
       <key>public.kern2.five</key>
       <integer>-30</integer>
       <key>public.kern2.four</key>
+      <integer>-60</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-60</integer>
       <key>public.kern2.germandbls</key>
       <integer>30</integer>
@@ -11757,16 +11749,10 @@
       <integer>-90</integer>
       <key>ecaron</key>
       <integer>-80</integer>
-      <key>gbreve</key>
-      <integer>-80</integer>
-      <key>gcaron</key>
-      <integer>-70</integer>
       <key>ncaron</key>
       <integer>-30</integer>
       <key>ntilde</key>
       <integer>-30</integer>
-      <key>obreve</key>
-      <integer>-80</integer>
       <key>otilde</key>
       <integer>-70</integer>
       <key>public.kern2.A</key>
@@ -11841,6 +11827,8 @@
       <integer>-60</integer>
       <key>public.kern2.four</key>
       <integer>-100</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-80</integer>
       <key>public.kern2.germandbls</key>
       <integer>20</integer>
       <key>public.kern2.guillemotleft</key>
@@ -11941,8 +11929,6 @@
       <integer>-80</integer>
       <key>umacron</key>
       <integer>-100</integer>
-      <key>uni01D2</key>
-      <integer>-70</integer>
       <key>uni01D4</key>
       <integer>-70</integer>
       <key>uni01F9</key>
@@ -11953,8 +11939,6 @@
       <integer>-80</integer>
       <key>uni1EC5</key>
       <integer>-90</integer>
-      <key>uni1ED7</key>
-      <integer>-80</integer>
       <key>uni1EE1</key>
       <integer>-70</integer>
       <key>uni1EEF</key>
@@ -12039,6 +12023,8 @@
       <key>public.kern2.five</key>
       <integer>-20</integer>
       <key>public.kern2.four</key>
+      <integer>-20</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-20</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
@@ -12206,6 +12192,8 @@
       <key>public.kern2.five</key>
       <integer>-50</integer>
       <key>public.kern2.four</key>
+      <integer>-90</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-90</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-80</integer>
@@ -12379,6 +12367,8 @@
       <key>public.kern2.f</key>
       <integer>-40</integer>
       <key>public.kern2.four</key>
+      <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-160</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
@@ -12921,6 +12911,8 @@
       <integer>-30</integer>
       <key>public.kern2.four</key>
       <integer>-40</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-100</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.guillemotleft</key>
@@ -13070,6 +13062,8 @@
       <integer>60</integer>
       <key>public.kern2.four</key>
       <integer>60</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-40</integer>
       <key>public.kern2.hcircumflex</key>
       <integer>-60</integer>
       <key>public.kern2.iacute</key>
@@ -13344,6 +13338,8 @@
       <integer>-50</integer>
       <key>public.kern2.four</key>
       <integer>-70</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-70</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-80</integer>
       <key>public.kern2.guillemotright</key>
@@ -13473,6 +13469,8 @@
       <integer>80</integer>
       <key>public.kern2.four</key>
       <integer>-70</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-160</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-160</integer>
       <key>public.kern2.guillemotright</key>
@@ -13956,6 +13954,8 @@
       <integer>-20</integer>
       <key>public.kern2.four</key>
       <integer>-40</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-80</integer>
       <key>public.kern2.germandbls</key>
       <integer>-20</integer>
       <key>public.kern2.hcircumflex</key>
@@ -14120,6 +14120,8 @@
       <key>public.kern2.five</key>
       <integer>-30</integer>
       <key>public.kern2.four</key>
+      <integer>-30</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-30</integer>
       <key>public.kern2.germandbls</key>
       <integer>-40</integer>
@@ -14292,6 +14294,8 @@
       <integer>-80</integer>
       <key>public.kern2.four</key>
       <integer>-140</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-160</integer>
       <key>public.kern2.germandbls</key>
       <integer>-50</integer>
       <key>public.kern2.hcircumflex</key>
@@ -14425,6 +14429,8 @@
       <integer>-30</integer>
       <key>public.kern2.four</key>
       <integer>-70</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-100</integer>
       <key>public.kern2.hcircumflex</key>
       <integer>-50</integer>
       <key>public.kern2.hyphen</key>
@@ -14472,18 +14478,12 @@
       <integer>-110</integer>
       <key>ecaron</key>
       <integer>-100</integer>
-      <key>gbreve</key>
-      <integer>-100</integer>
-      <key>gcaron</key>
-      <integer>-90</integer>
       <key>germandbls</key>
       <integer>-30</integer>
       <key>idieresis</key>
       <integer>20</integer>
       <key>ncaron</key>
       <integer>-70</integer>
-      <key>obreve</key>
-      <integer>-110</integer>
       <key>otilde</key>
       <integer>-110</integer>
       <key>public.kern2.A</key>
@@ -14546,6 +14546,8 @@
       <integer>-110</integer>
       <key>public.kern2.four</key>
       <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-100</integer>
       <key>public.kern2.hcircumflex</key>
       <integer>-50</integer>
       <key>public.kern2.hyphen</key>
@@ -14608,13 +14610,9 @@
       <integer>-120</integer>
       <key>scaron</key>
       <integer>-70</integer>
-      <key>uni01D2</key>
-      <integer>-100</integer>
       <key>uni1EBD</key>
       <integer>-120</integer>
       <key>uni1EC5</key>
-      <integer>-100</integer>
-      <key>uni1ED7</key>
       <integer>-100</integer>
       <key>uni1EE1</key>
       <integer>-110</integer>
@@ -14700,6 +14698,8 @@
       <key>public.kern2.five</key>
       <integer>-70</integer>
       <key>public.kern2.four</key>
+      <integer>-150</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-150</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
@@ -14798,16 +14798,10 @@
       <integer>-100</integer>
       <key>emacron</key>
       <integer>-130</integer>
-      <key>gbreve</key>
-      <integer>-100</integer>
-      <key>gcaron</key>
-      <integer>-90</integer>
       <key>germandbls</key>
       <integer>-40</integer>
       <key>idieresis</key>
       <integer>40</integer>
-      <key>obreve</key>
-      <integer>-100</integer>
       <key>omacron</key>
       <integer>-120</integer>
       <key>otilde</key>
@@ -14874,6 +14868,8 @@
       <integer>-80</integer>
       <key>public.kern2.four</key>
       <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-100</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-160</integer>
       <key>public.kern2.guillemotright</key>
@@ -14954,16 +14950,12 @@
       <integer>-100</integer>
       <key>scaron</key>
       <integer>-60</integer>
-      <key>uni01D2</key>
-      <integer>-90</integer>
       <key>uni1E21</key>
       <integer>-120</integer>
       <key>uni1EBD</key>
       <integer>-100</integer>
       <key>uni1EC5</key>
       <integer>-110</integer>
-      <key>uni1ED7</key>
-      <integer>-100</integer>
       <key>uni1EE1</key>
       <integer>-90</integer>
     </dict>
@@ -14977,10 +14969,6 @@
       <integer>-100</integer>
       <key>emacron</key>
       <integer>-130</integer>
-      <key>gbreve</key>
-      <integer>-100</integer>
-      <key>gcaron</key>
-      <integer>-90</integer>
       <key>germandbls</key>
       <integer>-30</integer>
       <key>idieresis</key>
@@ -14989,8 +14977,6 @@
       <integer>-70</integer>
       <key>ntilde</key>
       <integer>-70</integer>
-      <key>obreve</key>
-      <integer>-100</integer>
       <key>omacron</key>
       <integer>-120</integer>
       <key>otilde</key>
@@ -15057,6 +15043,8 @@
       <integer>-90</integer>
       <key>public.kern2.four</key>
       <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-100</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-160</integer>
       <key>public.kern2.guillemotright</key>
@@ -15139,8 +15127,6 @@
       <integer>-60</integer>
       <key>ubreve</key>
       <integer>-100</integer>
-      <key>uni01D2</key>
-      <integer>-90</integer>
       <key>uni01D4</key>
       <integer>-90</integer>
       <key>uni1E21</key>
@@ -15149,8 +15135,6 @@
       <integer>-100</integer>
       <key>uni1EC5</key>
       <integer>-110</integer>
-      <key>uni1ED7</key>
-      <integer>-100</integer>
       <key>uni1EE1</key>
       <integer>-90</integer>
       <key>uni1EEF</key>
@@ -15222,6 +15206,8 @@
       <integer>-50</integer>
       <key>public.kern2.four</key>
       <integer>-30</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-40</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-60</integer>
       <key>public.kern2.hcircumflex</key>
@@ -15426,18 +15412,12 @@
       <integer>-130</integer>
       <key>ecaron</key>
       <integer>-120</integer>
-      <key>gbreve</key>
-      <integer>-120</integer>
-      <key>gcaron</key>
-      <integer>-110</integer>
       <key>germandbls</key>
       <integer>-50</integer>
       <key>ncaron</key>
       <integer>-90</integer>
       <key>ntilde</key>
       <integer>-110</integer>
-      <key>obreve</key>
-      <integer>-120</integer>
       <key>otilde</key>
       <integer>-130</integer>
       <key>public.kern2.A</key>
@@ -15505,6 +15485,8 @@
       <key>public.kern2.five</key>
       <integer>-60</integer>
       <key>public.kern2.four</key>
+      <integer>-120</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-120</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
@@ -15592,15 +15574,11 @@
       <integer>-140</integer>
       <key>ubreve</key>
       <integer>-130</integer>
-      <key>uni01D2</key>
-      <integer>-120</integer>
       <key>uni01D4</key>
       <integer>-120</integer>
       <key>uni1EBD</key>
       <integer>-140</integer>
       <key>uni1EC5</key>
-      <integer>-120</integer>
-      <key>uni1ED7</key>
       <integer>-120</integer>
       <key>uni1EE1</key>
       <integer>-130</integer>
@@ -15830,6 +15808,8 @@
       <integer>-80</integer>
       <key>public.kern2.four</key>
       <integer>-50</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-90</integer>
       <key>public.kern2.germandbls</key>
       <integer>-40</integer>
       <key>public.kern2.guillemotleft</key>
@@ -16116,6 +16096,8 @@
       <integer>60</integer>
       <key>public.kern2.four</key>
       <integer>-30</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-110</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-160</integer>
       <key>public.kern2.guillemotright</key>
@@ -16290,14 +16272,24 @@
       <integer>-60</integer>
       <key>ecircumflex</key>
       <integer>-80</integer>
+      <key>gcircumflex</key>
+      <integer>-80</integer>
       <key>iogonek</key>
-      <integer>-20</integer>
+      <integer>-30</integer>
+      <key>ocircumflex</key>
+      <integer>-80</integer>
+      <key>ohungarumlaut</key>
+      <integer>-70</integer>
+      <key>otilde</key>
+      <integer>-70</integer>
       <key>public.kern2.A</key>
       <integer>-160</integer>
       <key>public.kern2.AE</key>
       <integer>-160</integer>
       <key>public.kern2.B</key>
       <integer>50</integer>
+      <key>public.kern2.Dcroat</key>
+      <integer>-20</integer>
       <key>public.kern2.F</key>
       <integer>80</integer>
       <key>public.kern2.H</key>
@@ -16305,21 +16297,21 @@
       <key>public.kern2.Icircumflex</key>
       <integer>-40</integer>
       <key>public.kern2.Lslash</key>
-      <integer>-60</integer>
+      <integer>-110</integer>
       <key>public.kern2.M</key>
-      <integer>-90</integer>
+      <integer>-100</integer>
       <key>public.kern2.M.long</key>
-      <integer>-210</integer>
+      <integer>-220</integer>
       <key>public.kern2.O</key>
-      <integer>-60</integer>
-      <key>public.kern2.OE</key>
       <integer>-70</integer>
+      <key>public.kern2.OE</key>
+      <integer>-80</integer>
       <key>public.kern2.P</key>
       <integer>40</integer>
       <key>public.kern2.R</key>
       <integer>50</integer>
       <key>public.kern2.R.long</key>
-      <integer>-240</integer>
+      <integer>-250</integer>
       <key>public.kern2.T</key>
       <integer>-30</integer>
       <key>public.kern2.W</key>
@@ -16331,25 +16323,31 @@
       <key>public.kern2.Z</key>
       <integer>-40</integer>
       <key>public.kern2.a</key>
-      <integer>-80</integer>
+      <integer>-100</integer>
       <key>public.kern2.b</key>
       <integer>50</integer>
       <key>public.kern2.ccaron</key>
       <integer>-90</integer>
+      <key>public.kern2.colon</key>
+      <integer>-30</integer>
       <key>public.kern2.comma</key>
       <integer>-170</integer>
       <key>public.kern2.d</key>
-      <integer>-100</integer>
+      <integer>-120</integer>
       <key>public.kern2.exclam</key>
       <integer>30</integer>
-      <key>public.kern2.four</key>
+      <key>public.kern2.five</key>
       <integer>-30</integer>
+      <key>public.kern2.four</key>
+      <integer>-50</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-100</integer>
       <key>public.kern2.germandbls</key>
       <integer>30</integer>
       <key>public.kern2.guillemotleft</key>
-      <integer>-90</integer>
+      <integer>-140</integer>
       <key>public.kern2.hyphen</key>
-      <integer>-20</integer>
+      <integer>-30</integer>
       <key>public.kern2.i</key>
       <integer>40</integer>
       <key>public.kern2.iacute</key>
@@ -16369,23 +16367,23 @@
       <key>public.kern2.lacute</key>
       <integer>30</integer>
       <key>public.kern2.lslash</key>
-      <integer>-40</integer>
+      <integer>-80</integer>
       <key>public.kern2.one</key>
       <integer>30</integer>
       <key>public.kern2.oslash</key>
-      <integer>-100</integer>
+      <integer>-120</integer>
       <key>public.kern2.p</key>
-      <integer>30</integer>
+      <integer>20</integer>
       <key>public.kern2.period</key>
       <integer>-170</integer>
       <key>public.kern2.quoteright</key>
       <integer>50</integer>
       <key>public.kern2.r</key>
-      <integer>-20</integer>
+      <integer>-30</integer>
       <key>public.kern2.s</key>
-      <integer>-20</integer>
+      <integer>-40</integer>
       <key>public.kern2.semicolon</key>
-      <integer>-50</integer>
+      <integer>-60</integer>
       <key>public.kern2.seven</key>
       <integer>-40</integer>
       <key>public.kern2.thorn</key>
@@ -16395,15 +16393,17 @@
       <key>public.kern2.two</key>
       <integer>30</integer>
       <key>public.kern2.u</key>
-      <integer>-20</integer>
+      <integer>-30</integer>
       <key>public.kern2.uni0186</key>
       <integer>-40</integer>
       <key>public.kern2.uni0194</key>
       <integer>-40</integer>
       <key>public.kern2.uni1E3B</key>
-      <integer>-30</integer>
+      <integer>-20</integer>
       <key>public.kern2.uni1EC9</key>
       <integer>20</integer>
+      <key>public.kern2.zero</key>
+      <integer>-30</integer>
       <key>uni01B3</key>
       <integer>-60</integer>
       <key>uni1EBD</key>
@@ -16418,14 +16418,24 @@
       <integer>-80</integer>
       <key>uni1EC7</key>
       <integer>-80</integer>
+      <key>uni1ED1</key>
+      <integer>-80</integer>
+      <key>uni1ED3</key>
+      <integer>-80</integer>
+      <key>uni1ED5</key>
+      <integer>-80</integer>
+      <key>uni1ED7</key>
+      <integer>-80</integer>
+      <key>uni1ED9</key>
+      <integer>-80</integer>
+      <key>uni1EE1</key>
+      <integer>-70</integer>
     </dict>
     <key>public.kern1.uni0194</key>
     <dict>
       <key>Eng</key>
       <integer>-30</integer>
       <key>ecaron</key>
-      <integer>-130</integer>
-      <key>gcaron</key>
       <integer>-130</integer>
       <key>public.kern2.A</key>
       <integer>-160</integer>
@@ -16470,7 +16480,7 @@
       <key>public.kern2.W.long</key>
       <integer>-50</integer>
       <key>public.kern2.a</key>
-      <integer>-150</integer>
+      <integer>-160</integer>
       <key>public.kern2.b</key>
       <integer>-20</integer>
       <key>public.kern2.ccaron</key>
@@ -16499,6 +16509,8 @@
       <integer>-140</integer>
       <key>public.kern2.four</key>
       <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-130</integer>
       <key>public.kern2.germandbls</key>
       <integer>-60</integer>
       <key>public.kern2.guillemotleft</key>
@@ -16587,13 +16599,9 @@
       <integer>-160</integer>
       <key>scaron</key>
       <integer>-100</integer>
-      <key>uni01D2</key>
-      <integer>-130</integer>
       <key>uni01D4</key>
       <integer>-130</integer>
       <key>uni1EC5</key>
-      <integer>-130</integer>
-      <key>uni1ED7</key>
       <integer>-130</integer>
     </dict>
     <key>public.kern1.uni0257</key>
@@ -16699,6 +16707,8 @@
       <key>public.kern2.five</key>
       <integer>-160</integer>
       <key>public.kern2.four</key>
+      <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-160</integer>
       <key>public.kern2.germandbls</key>
       <integer>-140</integer>
@@ -16913,6 +16923,8 @@
       <integer>-60</integer>
       <key>public.kern2.four</key>
       <integer>-130</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-140</integer>
       <key>public.kern2.germandbls</key>
       <integer>-30</integer>
       <key>public.kern2.guillemotleft</key>
@@ -16996,10 +17008,6 @@
     <dict>
       <key>ecaron</key>
       <integer>-130</integer>
-      <key>gbreve</key>
-      <integer>-130</integer>
-      <key>gcaron</key>
-      <integer>-120</integer>
       <key>germandbls</key>
       <integer>-60</integer>
       <key>ncaron</key>
@@ -17076,6 +17084,8 @@
       <integer>-140</integer>
       <key>public.kern2.four</key>
       <integer>-160</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-130</integer>
       <key>public.kern2.germandbls</key>
       <integer>-40</integer>
       <key>public.kern2.guillemotleft</key>
@@ -17164,11 +17174,7 @@
       <integer>-150</integer>
       <key>scaron</key>
       <integer>-100</integer>
-      <key>uni01D2</key>
-      <integer>-130</integer>
       <key>uni1EC5</key>
-      <integer>-130</integer>
-      <key>uni1ED7</key>
       <integer>-130</integer>
     </dict>
     <key>public.kern1.uni060C</key>
@@ -18520,7 +18526,7 @@
       <key>public.kern2.uni06C1.init</key>
       <integer>-120</integer>
       <key>public.kern2.uni06D2</key>
-      <integer>-150</integer>
+      <integer>-140</integer>
       <key>uni061B</key>
       <integer>-80</integer>
       <key>uni062C.init</key>
@@ -18547,6 +18553,8 @@
       <integer>-50</integer>
       <key>uni06A8.init</key>
       <integer>-40</integer>
+      <key>uni06D2</key>
+      <integer>-160</integer>
     </dict>
     <key>public.kern1.uni0674</key>
     <dict>
@@ -18825,12 +18833,8 @@
     <dict>
       <key>OE</key>
       <integer>-20</integer>
-      <key>hcircumflex</key>
-      <integer>-70</integer>
-      <key>i</key>
-      <integer>0</integer>
       <key>public.kern2.AE</key>
-      <integer>-60</integer>
+      <integer>-50</integer>
       <key>public.kern2.Dcroat</key>
       <integer>-20</integer>
       <key>public.kern2.F</key>
@@ -18849,10 +18853,8 @@
       <integer>-20</integer>
       <key>public.kern2.M.long</key>
       <integer>30</integer>
-      <key>public.kern2.OE</key>
-      <integer>20</integer>
       <key>public.kern2.S</key>
-      <integer>-50</integer>
+      <integer>-40</integer>
       <key>public.kern2.T</key>
       <integer>-260</integer>
       <key>public.kern2.U</key>
@@ -18864,9 +18866,9 @@
       <key>public.kern2.W.long</key>
       <integer>-180</integer>
       <key>public.kern2.X</key>
-      <integer>-50</integer>
+      <integer>-40</integer>
       <key>public.kern2.Z</key>
-      <integer>-30</integer>
+      <integer>-20</integer>
       <key>public.kern2.d</key>
       <integer>-20</integer>
       <key>public.kern2.eng</key>
@@ -18879,14 +18881,12 @@
       <integer>-50</integer>
       <key>public.kern2.hyphen</key>
       <integer>-20</integer>
-      <key>public.kern2.i</key>
-      <integer>20</integer>
       <key>public.kern2.iacute</key>
       <integer>-50</integer>
       <key>public.kern2.ibreve</key>
-      <integer>-100</integer>
+      <integer>-90</integer>
       <key>public.kern2.icircumflex</key>
-      <integer>-100</integer>
+      <integer>-90</integer>
       <key>public.kern2.idieresis</key>
       <integer>-70</integer>
       <key>public.kern2.igrave</key>
@@ -18894,7 +18894,7 @@
       <key>public.kern2.ij</key>
       <integer>-30</integer>
       <key>public.kern2.itilde</key>
-      <integer>-110</integer>
+      <integer>-100</integer>
       <key>public.kern2.j</key>
       <integer>-40</integer>
       <key>public.kern2.jcircumflex</key>
@@ -18904,9 +18904,9 @@
       <key>public.kern2.nine</key>
       <integer>-70</integer>
       <key>public.kern2.one</key>
-      <integer>-50</integer>
+      <integer>-40</integer>
       <key>public.kern2.oslash</key>
-      <integer>30</integer>
+      <integer>20</integer>
       <key>public.kern2.p</key>
       <integer>50</integer>
       <key>public.kern2.question</key>
@@ -18922,9 +18922,9 @@
       <key>public.kern2.t</key>
       <integer>-40</integer>
       <key>public.kern2.thorn</key>
-      <integer>30</integer>
+      <integer>20</integer>
       <key>public.kern2.three</key>
-      <integer>-50</integer>
+      <integer>-40</integer>
       <key>public.kern2.u</key>
       <integer>-40</integer>
       <key>public.kern2.uni0181</key>
@@ -18958,21 +18958,15 @@
       <key>uni1E5F</key>
       <integer>0</integer>
       <key>uni1E6E</key>
-      <integer>-210</integer>
+      <integer>-220</integer>
       <key>uni1E7D</key>
       <integer>-80</integer>
       <key>uni1E7F</key>
       <integer>-80</integer>
-      <key>uni1E8B</key>
-      <integer>-50</integer>
-      <key>uni1E8D</key>
-      <integer>-50</integer>
       <key>uni1ECA</key>
-      <integer>30</integer>
+      <integer>20</integer>
       <key>v</key>
       <integer>-80</integer>
-      <key>x</key>
-      <integer>-50</integer>
     </dict>
     <key>public.kern1.uni1E3B</key>
     <dict>
@@ -19077,6 +19071,8 @@
       <key>public.kern2.five</key>
       <integer>-80</integer>
       <key>public.kern2.four</key>
+      <integer>-80</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-80</integer>
       <key>public.kern2.germandbls</key>
       <integer>-100</integer>
@@ -19274,6 +19270,8 @@
       <key>public.kern2.five</key>
       <integer>-20</integer>
       <key>public.kern2.four</key>
+      <integer>-20</integer>
+      <key>public.kern2.gbreve</key>
       <integer>-20</integer>
       <key>public.kern2.hyphen</key>
       <integer>-40</integer>
@@ -20236,6 +20234,8 @@
       <integer>-50</integer>
       <key>public.kern2.four</key>
       <integer>-90</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-140</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-100</integer>
       <key>public.kern2.guillemotright</key>
@@ -20375,6 +20375,8 @@
       <integer>-50</integer>
       <key>public.kern2.four</key>
       <integer>-50</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-100</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-50</integer>
       <key>public.kern2.guillemotright</key>
@@ -20510,6 +20512,8 @@
       <integer>-30</integer>
       <key>public.kern2.four</key>
       <integer>-90</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-140</integer>
       <key>public.kern2.guillemotleft</key>
       <integer>-130</integer>
       <key>public.kern2.guillemotright</key>
@@ -20639,6 +20643,8 @@
       <integer>60</integer>
       <key>public.kern2.four</key>
       <integer>60</integer>
+      <key>public.kern2.gbreve</key>
+      <integer>-70</integer>
       <key>public.kern2.hcircumflex</key>
       <integer>-60</integer>
       <key>public.kern2.iacute</key>
@@ -20856,8 +20862,6 @@
     <dict>
       <key>ecaron</key>
       <integer>-130</integer>
-      <key>gcaron</key>
-      <integer>-130</integer>
       <key>imacron</key>
       <integer>-20</integer>
       <key>public.kern2.J</key>
@@ -20896,13 +20900,9 @@
       <integer>-120</integer>
       <key>public.kern2.x</key>
       <integer>0</integer>
-      <key>uni01D2</key>
-      <integer>-130</integer>
       <key>uni01D4</key>
       <integer>-130</integer>
       <key>uni1EC5</key>
-      <integer>-130</integer>
-      <key>uni1ED7</key>
       <integer>-130</integer>
     </dict>
     <key>uni013B</key>
@@ -21042,8 +21042,6 @@
     <dict>
       <key>ecaron</key>
       <integer>-130</integer>
-      <key>gcaron</key>
-      <integer>-130</integer>
       <key>public.kern2.J</key>
       <integer>-80</integer>
       <key>public.kern2.M</key>
@@ -21082,13 +21080,9 @@
       <integer>-120</integer>
       <key>public.kern2.x</key>
       <integer>0</integer>
-      <key>uni01D2</key>
-      <integer>-130</integer>
       <key>uni01D4</key>
       <integer>-130</integer>
       <key>uni1EC5</key>
-      <integer>-130</integer>
-      <key>uni1ED7</key>
       <integer>-130</integer>
     </dict>
     <key>uni0194</key>
@@ -21658,49 +21652,39 @@
     <key>uni1E28</key>
     <dict>
       <key>Oslash</key>
-      <integer>20</integer>
+      <integer>0</integer>
       <key>j</key>
-      <integer>-40</integer>
-      <key>public.kern2.AE</key>
       <integer>-60</integer>
+      <key>public.kern2.AE</key>
+      <integer>-50</integer>
       <key>public.kern2.M</key>
       <integer>0</integer>
       <key>public.kern2.M.long</key>
-      <integer>30</integer>
+      <integer>0</integer>
       <key>public.kern2.R.long</key>
       <integer>0</integer>
       <key>public.kern2.comma</key>
-      <integer>0</integer>
+      <integer>-20</integer>
       <key>public.kern2.oslash</key>
-      <integer>20</integer>
+      <integer>0</integer>
       <key>public.kern2.p</key>
-      <integer>50</integer>
+      <integer>30</integer>
       <key>public.kern2.semicolon</key>
-      <integer>0</integer>
+      <integer>-30</integer>
       <key>public.kern2.thorn</key>
-      <integer>20</integer>
+      <integer>0</integer>
       <key>public.kern2.uni1E3B</key>
-      <integer>100</integer>
+      <integer>80</integer>
       <key>uni013C</key>
-      <integer>50</integer>
+      <integer>30</integer>
       <key>uni019D</key>
-      <integer>0</integer>
+      <integer>-30</integer>
       <key>uni0272</key>
-      <integer>-40</integer>
-      <key>uni1E37</key>
-      <integer>30</integer>
-      <key>uni1E5F</key>
-      <integer>0</integer>
-      <key>uni1ECA</key>
-      <integer>30</integer>
-      <key>uni1ECB</key>
-      <integer>20</integer>
+      <integer>-60</integer>
     </dict>
     <key>uni1E30</key>
     <dict>
       <key>ecaron</key>
-      <integer>-130</integer>
-      <key>gcaron</key>
       <integer>-130</integer>
       <key>imacron</key>
       <integer>-20</integer>
@@ -21740,21 +21724,15 @@
       <integer>-120</integer>
       <key>public.kern2.x</key>
       <integer>0</integer>
-      <key>uni01D2</key>
-      <integer>-130</integer>
       <key>uni01D4</key>
       <integer>-130</integer>
       <key>uni1EC5</key>
-      <integer>-130</integer>
-      <key>uni1ED7</key>
       <integer>-130</integer>
     </dict>
     <key>uni1E32</key>
     <dict>
       <key>ecaron</key>
       <integer>-130</integer>
-      <key>gcaron</key>
-      <integer>-130</integer>
       <key>imacron</key>
       <integer>-20</integer>
       <key>public.kern2.J</key>
@@ -21793,21 +21771,15 @@
       <integer>-120</integer>
       <key>public.kern2.x</key>
       <integer>0</integer>
-      <key>uni01D2</key>
-      <integer>-130</integer>
       <key>uni01D4</key>
       <integer>-130</integer>
       <key>uni1EC5</key>
-      <integer>-130</integer>
-      <key>uni1ED7</key>
       <integer>-130</integer>
     </dict>
     <key>uni1E34</key>
     <dict>
       <key>ecaron</key>
       <integer>-130</integer>
-      <key>gcaron</key>
-      <integer>-130</integer>
       <key>imacron</key>
       <integer>-20</integer>
       <key>public.kern2.J</key>
@@ -21846,13 +21818,9 @@
       <integer>-120</integer>
       <key>public.kern2.x</key>
       <integer>0</integer>
-      <key>uni01D2</key>
-      <integer>-130</integer>
       <key>uni01D4</key>
       <integer>-130</integer>
       <key>uni1EC5</key>
-      <integer>-130</integer>
-      <key>uni1ED7</key>
       <integer>-130</integer>
     </dict>
     <key>uni1E36</key>
