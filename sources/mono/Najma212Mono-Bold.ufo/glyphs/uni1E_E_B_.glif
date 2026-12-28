@@ -28,11 +28,11 @@
       <point x="332" y="25" type="line"/>
     </contour>
     <contour>
-      <point x="408" y="784" type="line"/>
       <point x="337" y="942" type="line"/>
       <point x="229" y="944" type="line"/>
       <point x="143" y="944" type="line"/>
       <point x="255" y="784" type="line"/>
+      <point x="408" y="784" type="line"/>
     </contour>
   </outline>
   <lib>

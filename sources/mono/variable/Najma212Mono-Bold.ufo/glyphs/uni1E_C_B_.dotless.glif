@@ -5,17 +5,17 @@
   <anchor x="340" y="-268" name="bottom"/>
   <outline>
     <contour>
-      <point x="252" y="-15" type="line"/>
-      <point x="428" y="69" type="line"/>
-      <point x="428" y="720" type="line"/>
-      <point x="252" y="636" type="line"/>
+      <point x="254" y="-14" type="line"/>
+      <point x="426" y="69" type="line"/>
+      <point x="426" y="720" type="line"/>
+      <point x="254" y="637" type="line"/>
     </contour>
     <contour>
-      <point x="257" y="-138" type="line"/>
+      <point x="259" y="-139" type="line"/>
       <point x="340" y="-198" type="line"/>
-      <point x="422" y="-138" type="line"/>
-      <point x="391" y="-40" type="line"/>
-      <point x="289" y="-40" type="line"/>
+      <point x="420" y="-139" type="line"/>
+      <point x="390" y="-44" type="line"/>
+      <point x="290" y="-44" type="line"/>
     </contour>
   </outline>
   <lib>

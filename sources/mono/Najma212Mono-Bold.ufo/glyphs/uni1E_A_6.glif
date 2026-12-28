@@ -16,9 +16,9 @@
       <point x="62" y="0" type="line"/>
     </contour>
     <contour>
+      <point x="340" y="734" type="line"/>
       <point x="389" y="403" type="line"/>
       <point x="291" y="403" type="line"/>
-      <point x="340" y="734" type="line"/>
     </contour>
     <contour>
       <point x="192" y="1075" type="line"/>
@@ -30,11 +30,11 @@
       <point x="264" y="1221" type="line"/>
     </contour>
     <contour>
+      <point x="322" y="1267" type="line"/>
       <point x="465" y="1267" type="line"/>
       <point x="398" y="1413" type="line"/>
       <point x="292" y="1415" type="line"/>
       <point x="217" y="1415" type="line"/>
-      <point x="322" y="1267" type="line"/>
     </contour>
   </outline>
 </glyph>

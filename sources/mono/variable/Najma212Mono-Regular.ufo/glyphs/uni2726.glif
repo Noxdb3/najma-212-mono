@@ -4,14 +4,14 @@
   <unicode hex="2726"/>
   <outline>
     <contour>
-      <point x="263" y="575" type="line"/>
+      <point x="264" y="582" type="line"/>
       <point x="76" y="480" type="line"/>
-      <point x="263" y="385" type="line"/>
-      <point x="340" y="-82" type="line"/>
-      <point x="417" y="385" type="line"/>
+      <point x="264" y="378" type="line"/>
+      <point x="365" y="-20" type="line"/>
+      <point x="416" y="378" type="line"/>
       <point x="604" y="480" type="line"/>
-      <point x="417" y="575" type="line"/>
-      <point x="340" y="1042" type="line"/>
+      <point x="416" y="582" type="line"/>
+      <point x="315" y="980" type="line"/>
     </contour>
   </outline>
   <lib>

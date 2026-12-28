@@ -4,22 +4,22 @@
   <unicode hex="00DE"/>
   <outline>
     <contour>
-      <point x="615" y="481" type="line"/>
-      <point x="527" y="864" type="line"/>
-      <point x="149" y="864" type="line"/>
-      <point x="149" y="1010" type="line"/>
-      <point x="65" y="952" type="line"/>
-      <point x="65" y="-10" type="line"/>
-      <point x="149" y="48" type="line"/>
-      <point x="149" y="212" type="line"/>
-      <point x="371" y="212" type="line"/>
+      <point x="615" y="480" type="line"/>
+      <point x="526" y="864" type="line"/>
+      <point x="148" y="864" type="line"/>
+      <point x="148" y="1000" type="line"/>
+      <point x="65" y="954" type="line"/>
+      <point x="65" y="0" type="line"/>
+      <point x="148" y="46" type="line"/>
+      <point x="148" y="213" type="line"/>
+      <point x="370" y="213" type="line"/>
     </contour>
     <contour>
       <point x="337" y="286" type="line"/>
-      <point x="149" y="286" type="line"/>
-      <point x="149" y="791" type="line"/>
+      <point x="148" y="286" type="line"/>
+      <point x="148" y="791" type="line"/>
       <point x="474" y="791" type="line"/>
-      <point x="534" y="505" type="line"/>
+      <point x="534" y="507" type="line"/>
     </contour>
   </outline>
   <lib>

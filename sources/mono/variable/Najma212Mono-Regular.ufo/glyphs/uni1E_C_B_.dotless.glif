@@ -5,10 +5,10 @@
   <anchor x="340" y="-255" name="bottom"/>
   <outline>
     <contour>
-      <point x="280" y="1" type="line"/>
-      <point x="400" y="60" type="line"/>
-      <point x="400" y="720" type="line"/>
-      <point x="280" y="660" type="line"/>
+      <point x="281" y="1" type="line"/>
+      <point x="399" y="60" type="line"/>
+      <point x="399" y="720" type="line"/>
+      <point x="281" y="660" type="line"/>
     </contour>
     <contour>
       <point x="284" y="-142" type="line"/>

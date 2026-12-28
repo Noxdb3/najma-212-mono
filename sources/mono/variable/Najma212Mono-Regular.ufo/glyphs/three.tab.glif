@@ -3,21 +3,21 @@
   <advance width="680"/>
   <outline>
     <contour>
-      <point x="120" y="889" type="line"/>
-      <point x="437" y="887" type="line"/>
-      <point x="178" y="563" type="line"/>
-      <point x="178" y="466" type="line"/>
-      <point x="458" y="466" type="line"/>
-      <point x="502" y="269" type="line"/>
-      <point x="363" y="106" type="line"/>
-      <point x="120" y="106" type="line"/>
-      <point x="71" y="0" type="line"/>
-      <point x="412" y="0" type="line"/>
-      <point x="611" y="236" type="line"/>
-      <point x="549" y="551" type="line"/>
-      <point x="307" y="554" type="line"/>
-      <point x="589" y="896" type="line"/>
-      <point x="610" y="1000" type="line"/>
+      <point x="120" y="890" type="line"/>
+      <point x="438" y="888" type="line"/>
+      <point x="178" y="568" type="line"/>
+      <point x="178" y="467" type="line"/>
+      <point x="459" y="467" type="line"/>
+      <point x="501" y="273" type="line"/>
+      <point x="363" y="104" type="line"/>
+      <point x="120" y="104" type="line"/>
+      <point x="72" y="0" type="line"/>
+      <point x="411" y="0" type="line"/>
+      <point x="611" y="232" type="line"/>
+      <point x="548" y="551" type="line"/>
+      <point x="305" y="554" type="line"/>
+      <point x="587" y="891" type="line"/>
+      <point x="609" y="1000" type="line"/>
       <point x="71" y="1000" type="line"/>
     </contour>
   </outline>

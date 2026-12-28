@@ -2,36 +2,36 @@
 <glyph name="uni1EDB" format="2">
   <advance width="680"/>
   <unicode hex="1EDB"/>
-  <anchor x="341" y="1002" name="top"/>
-  <anchor x="341" y="-70" name="bottom"/>
+  <anchor x="342" y="1002" name="top"/>
+  <anchor x="342" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="602" y="640" type="line"/>
-      <point x="633" y="842" type="line"/>
-      <point x="542" y="774" type="line"/>
-      <point x="531" y="709" type="line"/>
-      <point x="421" y="709" type="line"/>
-      <point x="421" y="640" type="line"/>
+      <point x="604" y="639" type="line"/>
+      <point x="633" y="819" type="line"/>
+      <point x="544" y="780" type="line"/>
+      <point x="532" y="709" type="line"/>
+      <point x="422" y="709" type="line"/>
+      <point x="422" y="639" type="line"/>
     </contour>
     <contour>
-      <point x="49" y="276" type="line"/>
-      <point x="309" y="-12" type="line"/>
-      <point x="569" y="276" type="line"/>
-      <point x="476" y="709" type="line"/>
-      <point x="141" y="709" type="line"/>
+      <point x="49" y="273" type="line"/>
+      <point x="321" y="0" type="line"/>
+      <point x="572" y="274" type="line"/>
+      <point x="479" y="709" type="line"/>
+      <point x="142" y="709" type="line"/>
     </contour>
     <contour>
-      <point x="409" y="638" type="line"/>
-      <point x="482" y="295" type="line"/>
-      <point x="309" y="103" type="line"/>
-      <point x="135" y="295" type="line"/>
-      <point x="209" y="638" type="line"/>
+      <point x="410" y="637" type="line"/>
+      <point x="483" y="298" type="line"/>
+      <point x="301" y="94" type="line"/>
+      <point x="139" y="298" type="line"/>
+      <point x="211" y="637" type="line"/>
     </contour>
     <contour>
-      <point x="291" y="808" type="line"/>
-      <point x="414" y="933" type="line"/>
-      <point x="271" y="920" type="line"/>
-      <point x="206" y="808" type="line"/>
+      <point x="293" y="807" type="line"/>
+      <point x="416" y="932" type="line"/>
+      <point x="273" y="922" type="line"/>
+      <point x="206" y="807" type="line"/>
     </contour>
   </outline>
   <lib>

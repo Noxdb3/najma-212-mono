@@ -9,8 +9,8 @@
       <point x="405" y="-82" type="line"/>
       <point x="195" y="-273" type="line"/>
       <point x="243" y="-340" type="line"/>
-      <point x="482" y="-130" type="line"/>
-      <point x="482" y="720" type="line"/>
+      <point x="483" y="-130" type="line"/>
+      <point x="483" y="720" type="line"/>
       <point x="405" y="679" type="line"/>
     </contour>
   </outline>

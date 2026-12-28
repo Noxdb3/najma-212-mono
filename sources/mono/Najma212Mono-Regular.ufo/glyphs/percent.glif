@@ -4,40 +4,40 @@
   <unicode hex="0025"/>
   <outline>
     <contour>
-      <point x="368" y="176" type="line"/>
-      <point x="465" y="13" type="line"/>
-      <point x="519" y="13" type="line"/>
-      <point x="616" y="176" type="line"/>
-      <point x="579" y="440" type="line"/>
-      <point x="405" y="440" type="line"/>
+      <point x="226" y="1" type="line"/>
+      <point x="538" y="999" type="line"/>
+      <point x="454" y="999" type="line"/>
+      <point x="142" y="1" type="line"/>
     </contour>
     <contour>
-      <point x="485" y="350" type="line"/>
-      <point x="499" y="350" type="line"/>
-      <point x="520" y="201" type="line"/>
-      <point x="492" y="155" type="line"/>
-      <point x="464" y="201" type="line"/>
+      <point x="161" y="594" type="line"/>
+      <point x="199" y="594" type="line"/>
+      <point x="294" y="749" type="line"/>
+      <point x="257" y="1004" type="line"/>
+      <point x="103" y="1004" type="line"/>
+      <point x="66" y="749" type="line"/>
     </contour>
     <contour>
-      <point x="132" y="1" type="line"/>
-      <point x="243" y="1" type="line"/>
-      <point x="548" y="999" type="line"/>
-      <point x="437" y="999" type="line"/>
+      <point x="226" y="770" type="line"/>
+      <point x="180" y="696" type="line"/>
+      <point x="134" y="770" type="line"/>
+      <point x="159" y="939" type="line"/>
+      <point x="201" y="939" type="line"/>
     </contour>
     <contour>
-      <point x="161" y="577" type="line"/>
-      <point x="215" y="577" type="line"/>
-      <point x="312" y="740" type="line"/>
-      <point x="275" y="1004" type="line"/>
-      <point x="101" y="1004" type="line"/>
-      <point x="64" y="740" type="line"/>
+      <point x="386" y="170" type="line"/>
+      <point x="481" y="14" type="line"/>
+      <point x="519" y="14" type="line"/>
+      <point x="614" y="170" type="line"/>
+      <point x="578" y="424" type="line"/>
+      <point x="423" y="424" type="line"/>
     </contour>
     <contour>
-      <point x="216" y="766" type="line"/>
-      <point x="188" y="719" type="line"/>
-      <point x="160" y="766" type="line"/>
-      <point x="181" y="914" type="line"/>
-      <point x="195" y="914" type="line"/>
+      <point x="479" y="359" type="line"/>
+      <point x="521" y="359" type="line"/>
+      <point x="546" y="190" type="line"/>
+      <point x="500" y="116" type="line"/>
+      <point x="454" y="190" type="line"/>
     </contour>
   </outline>
 </glyph>

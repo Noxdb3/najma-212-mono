@@ -6,18 +6,18 @@
   <anchor x="342" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="66" y="0" type="line"/>
-      <point x="613" y="0" type="line"/>
-      <point x="544" y="156" type="line"/>
-      <point x="221" y="156" type="line"/>
-      <point x="221" y="439" type="line"/>
-      <point x="437" y="439" type="line"/>
-      <point x="493" y="571" type="line"/>
-      <point x="221" y="571" type="line"/>
-      <point x="221" y="844" type="line"/>
-      <point x="544" y="844" type="line"/>
-      <point x="613" y="1000" type="line"/>
-      <point x="66" y="1000" type="line"/>
+      <point x="68" y="0" type="line"/>
+      <point x="610" y="0" type="line"/>
+      <point x="543" y="153" type="line"/>
+      <point x="220" y="153" type="line"/>
+      <point x="220" y="441" type="line"/>
+      <point x="436" y="441" type="line"/>
+      <point x="490" y="570" type="line"/>
+      <point x="220" y="570" type="line"/>
+      <point x="220" y="847" type="line"/>
+      <point x="543" y="847" type="line"/>
+      <point x="610" y="1000" type="line"/>
+      <point x="68" y="1000" type="line"/>
     </contour>
   </outline>
   <lib>

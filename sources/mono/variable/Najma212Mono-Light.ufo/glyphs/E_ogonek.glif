@@ -20,14 +20,14 @@
       <point x="63" y="1000" type="line"/>
     </contour>
     <contour>
-      <point x="222" y="-60" type="line"/>
+      <point x="221" y="-58" type="line"/>
       <point x="261" y="-181" type="line"/>
       <point x="410" y="-181" type="line"/>
       <point x="410" y="-160" type="line"/>
       <point x="313" y="-160" type="line"/>
-      <point x="270" y="-55" type="line"/>
-      <point x="343" y="27" type="line"/>
-      <point x="296" y="17" type="line"/>
+      <point x="271" y="-57" type="line"/>
+      <point x="340" y="24" type="line"/>
+      <point x="298" y="18" type="line"/>
     </contour>
   </outline>
   <lib>

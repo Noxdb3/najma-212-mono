@@ -7,18 +7,18 @@
   <anchor x="581" y="626" name="horn"/>
   <outline>
     <contour>
-      <point x="57" y="266" type="line"/>
-      <point x="340" y="1" type="line"/>
-      <point x="539" y="189" type="line"/>
-      <point x="539" y="0" type="line"/>
-      <point x="623" y="0" type="line"/>
-      <point x="623" y="725" type="line"/>
-      <point x="539" y="673" type="line"/>
-      <point x="539" y="286" type="line"/>
-      <point x="340" y="92" type="line"/>
-      <point x="141" y="285" type="line"/>
-      <point x="141" y="725" type="line"/>
-      <point x="57" y="673" type="line"/>
+      <point x="56" y="265" type="line"/>
+      <point x="343" y="4" type="line"/>
+      <point x="538" y="196" type="line"/>
+      <point x="538" y="0" type="line"/>
+      <point x="624" y="0" type="line"/>
+      <point x="624" y="720" type="line"/>
+      <point x="538" y="675" type="line"/>
+      <point x="538" y="288" type="line"/>
+      <point x="337" y="90" type="line"/>
+      <point x="142" y="287" type="line"/>
+      <point x="142" y="720" type="line"/>
+      <point x="56" y="675" type="line"/>
     </contour>
   </outline>
   <lib>

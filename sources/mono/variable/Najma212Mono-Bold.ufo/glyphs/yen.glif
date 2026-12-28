@@ -4,13 +4,13 @@
   <unicode hex="00A5"/>
   <outline>
     <contour>
-      <point x="260" y="449" type="line"/>
-      <point x="260" y="-68" type="line"/>
-      <point x="420" y="95" type="line"/>
-      <point x="420" y="449" type="line"/>
+      <point x="260" y="443" type="line"/>
+      <point x="260" y="0" type="line"/>
+      <point x="420" y="83" type="line"/>
+      <point x="420" y="443" type="line"/>
       <point x="616" y="1000" type="line"/>
       <point x="439" y="1000" type="line"/>
-      <point x="340" y="712" type="line"/>
+      <point x="377" y="613" type="line"/>
       <point x="241" y="1000" type="line"/>
       <point x="64" y="1000" type="line"/>
     </contour>

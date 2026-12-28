@@ -25,11 +25,11 @@
       <point x="62" y="3" type="line"/>
     </contour>
     <contour>
+      <point x="220" y="462" type="line"/>
       <point x="220" y="851" type="line"/>
       <point x="343" y="851" type="line"/>
       <point x="400" y="606" type="line"/>
       <point x="303" y="462" type="line"/>
-      <point x="220" y="462" type="line"/>
     </contour>
   </outline>
 </glyph>

@@ -4,30 +4,30 @@
   <unicode hex="00F0"/>
   <outline>
     <contour>
-      <point x="49" y="275" type="line"/>
-      <point x="340" y="-7" type="line"/>
-      <point x="631" y="275" type="line"/>
+      <point x="47" y="273" type="line"/>
+      <point x="347" y="0" type="line"/>
+      <point x="632" y="274" type="line"/>
       <point x="525" y="711" type="line"/>
       <point x="155" y="711" type="line"/>
     </contour>
     <contour>
-      <point x="461" y="637" type="line"/>
-      <point x="544" y="297" type="line"/>
-      <point x="340" y="99" type="line"/>
-      <point x="136" y="297" type="line"/>
-      <point x="219" y="637" type="line"/>
+      <point x="460" y="636" type="line"/>
+      <point x="543" y="300" type="line"/>
+      <point x="334" y="95" type="line"/>
+      <point x="137" y="300" type="line"/>
+      <point x="220" y="636" type="line"/>
     </contour>
     <contour>
-      <point x="386" y="633" type="line"/>
-      <point x="457" y="690" type="line"/>
-      <point x="253" y="1120" type="line"/>
-      <point x="156" y="1120" type="line"/>
+      <point x="380" y="642" type="line"/>
+      <point x="459" y="687" type="line"/>
+      <point x="254" y="1120" type="line"/>
+      <point x="155" y="1120" type="line"/>
     </contour>
     <contour>
-      <point x="499" y="1037" type="line"/>
-      <point x="499" y="1088" type="line"/>
-      <point x="149" y="890" type="line"/>
-      <point x="149" y="839" type="line"/>
+      <point x="500" y="1033" type="line"/>
+      <point x="500" y="1080" type="line"/>
+      <point x="148" y="893" type="line"/>
+      <point x="148" y="846" type="line"/>
     </contour>
   </outline>
   <lib>

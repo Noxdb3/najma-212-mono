@@ -22,11 +22,11 @@
       <point x="380" y="454" type="line"/>
     </contour>
     <contour>
+      <point x="179" y="893" type="line"/>
+      <point x="387" y="893" type="line"/>
       <point x="454" y="716" type="line"/>
       <point x="378" y="555" type="line"/>
       <point x="179" y="555" type="line"/>
-      <point x="179" y="893" type="line"/>
-      <point x="387" y="893" type="line"/>
     </contour>
     <contour>
       <point x="293" y="1204" type="line"/>

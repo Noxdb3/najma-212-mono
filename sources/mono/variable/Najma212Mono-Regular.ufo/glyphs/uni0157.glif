@@ -7,8 +7,8 @@
   <outline>
     <contour>
       <point x="118" y="1" type="line"/>
-      <point x="235" y="59" type="line"/>
-      <point x="235" y="718" type="line"/>
+      <point x="234" y="59" type="line"/>
+      <point x="234" y="718" type="line"/>
       <point x="118" y="660" type="line"/>
     </contour>
     <contour>

@@ -6,24 +6,24 @@
   <anchor x="339" y="-268" name="bottom"/>
   <outline>
     <contour>
+      <point x="390" y="1028" type="line"/>
+      <point x="290" y="1028" type="line"/>
       <point x="260" y="902" type="line"/>
       <point x="340" y="824" type="line"/>
       <point x="420" y="902" type="line"/>
-      <point x="390" y="1028" type="line"/>
-      <point x="290" y="1028" type="line"/>
     </contour>
     <contour>
-      <point x="271" y="654" type="line"/>
-      <point x="271" y="-14" type="line"/>
       <point x="408" y="75" type="line"/>
       <point x="408" y="743" type="line"/>
+      <point x="271" y="654" type="line"/>
+      <point x="271" y="-14" type="line"/>
     </contour>
     <contour>
+      <point x="380" y="-30" type="line"/>
       <point x="299" y="-30" type="line"/>
       <point x="275" y="-134" type="line"/>
       <point x="340" y="-198" type="line"/>
       <point x="405" y="-134" type="line"/>
-      <point x="380" y="-30" type="line"/>
     </contour>
   </outline>
 </glyph>

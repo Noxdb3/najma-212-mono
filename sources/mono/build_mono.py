@@ -9,7 +9,7 @@ from pathlib import Path
 import ufoLib2, ufo2ft
 from fontTools.designspaceLib import DesignSpaceDocument
 from fontTools.otlLib.builder import buildStatTable
-from fontTools.ttLib import TTFont
+from fontTools.ttLib import TTFont, newTable
 from fontTools.varLib import instancer
 from fontTools.pens.recordingPen import DecomposingRecordingPen
 from shapely.geometry import Polygon, LineString, box
@@ -125,7 +125,24 @@ def inset(g, d):
     """thin every stroke by 2d, keeping corners sharp and the baseline and cap line in place"""
     if d <= 0 or g.is_empty: return g
     x0, y0, x1, y1 = g.bounds
-    out = g.buffer(-d, join_style=2, mitre_limit=3)
+    parts = []
+    for p in polys(g):
+        px0, py0, px1, py1 = p.bounds
+        dp = d
+        if max(px1 - px0, py1 - py0) < 350:
+            stroke = 2 * p.area / p.length if p.length else 0
+            dp = min(dp, max(0, (stroke - 36) / 2))
+        cand = p.buffer(-dp, join_style=2, mitre_limit=3) if dp > 0 else p
+        if cand.is_empty or len(polys(cand)) != 1 or len(polys(cand)[0].interiors) < len(p.interiors):
+            kept = p
+            for k in (0.7, 0.5, 0.35, 0.2):
+                c2 = p.buffer(-dp * k, join_style=2, mitre_limit=3)
+                if not c2.is_empty and len(polys(c2)) == 1 and len(polys(c2)[0].interiors) >= len(p.interiors):
+                    kept = c2
+                    break
+            cand = kept
+        parts.append(cand)
+    out = unary_union(parts)
     if out.is_empty: return g
     a, b, c, e = out.bounds
     if e - b > 250:                                       # letters keep their height; dots and dashes do not stretch
@@ -138,13 +155,31 @@ def colour(g):
     return 2 * g.area / g.length if g.length else 0
 
 EVEN = set('{}[]()<>|/\\#$%&=+-_!?*^~"\'`')
+CROWDED = set('MWmw\u2030\u0152\u0153\u00c6\u00e6%&\u2116\u00ae')
+TIGHT_CROWDED = set('%\u2030\u2116\u00ae\u00c6')
 
-def even_out(g, ref):
+def even_out(g, ref, ch=None):
     """nudge a glyph's strokes toward the common weight"""
     d = max(-24.0, min(24.0, (ref - colour(g)) / 2))
+    if ch in TIGHT_CROWDED: d = min(d, 0.0)
     if abs(d) < 2: return g
     x0, y0, x1, y1 = g.bounds
-    out = g.buffer(d, join_style=2, mitre_limit=3)
+    if d < 0:
+        parts = []
+        for p in polys(g):
+            cand = p.buffer(d, join_style=2, mitre_limit=3)
+            if cand.is_empty or len(polys(cand)) != 1 or len(polys(cand)[0].interiors) < len(p.interiors):
+                kept = p
+                for k in (0.6, 0.35, 0.2):
+                    c2 = p.buffer(d * k, join_style=2, mitre_limit=3)
+                    if not c2.is_empty and len(polys(c2)) == 1 and len(polys(c2)[0].interiors) >= len(p.interiors):
+                        kept = c2
+                        break
+                cand = kept
+            parts.append(cand)
+        out = unary_union(parts)
+    else:
+        out = g.buffer(d, join_style=2, mitre_limit=3)
     if out.is_empty: return g
     a, b, c, e = out.bounds
     if e - b > 250:                                          # keep height and width where they were
@@ -242,7 +277,8 @@ def latin(g, n, ch, d_in, stem, master, zero_width):
         g = affinity.translate(g, shift, 485 - (b + e) / 2)
         return g, sx, shift
     base = unicodedata.normalize('NFD', ch)[0] if ch else ''
-    crowded = base in ('M', 'W', 'm', 'w', '\u2030', '\u0152', '\u0153', '\u00c6', '\u00e6', '%', '&')
+    crowded = base in CROWDED
+    tight = base in TIGHT_CROWDED
     x0, y0, x1, y1 = g.bounds
     if y1 - y0 > 500 and ch not in tuple(PUNCT): g = inset(g, d_in)
     if ch: g = footed(g, ch, stem)
@@ -264,7 +300,10 @@ def latin(g, n, ch, d_in, stem, master, zero_width):
     if b - a > ROOM:
         own = stem * .8 if crowded else stem
         s = (ROOM - own) / (b - a - own)
-        g = thicken(affinity.scale(g, s, 1, origin=(0, 0)), own * (1 - s) * (.9 if crowded else 1))
+        add = own * (1 - s) * (.9 if crowded else 1)
+        if tight:
+            add = min(add, 30.0 if base == '\u2030' else 38.0)
+        g = thicken(affinity.scale(g, s, 1, origin=(0, 0)), add)
         a, _, b, _ = g.bounds
         scale *= s
     if base == 'j' and not zero_width:
@@ -368,7 +407,7 @@ def build(style, weight, masters, variable=None):
         if n in latin_names and ch:
             x0, y0, x1, y1 = variable.bounds(g) if variable else g.bounds
             if (unicodedata.category(ch) in ('Lu', 'Ll', 'Nd') or ch in EVEN) and max(x1 - x0, y1 - y0) > 260:
-                g = (variable.even_out if variable else even_out)(g, ref)
+                g = (variable.even_out if variable else even_out)(g, ref, ch)
         (variable.draw if variable else draw)(ufo[n], g)
     for n, g in (variable.ligatures(stem) if variable else shapes(stem, 2 * CELL)).items():
         q = ufo.newGlyph(n); q.width = 2 * CELL; (variable.draw if variable else draw)(q, g)
@@ -413,6 +452,9 @@ def build(style, weight, masters, variable=None):
     path = ROOT / f'sources/mono/Najma212Mono-{style}.ufo'
     ufo.save(path, overwrite=True)
     ttf = ufo2ft.compileTTF(ufoLib2.Font.open(path), removeOverlaps=False)
+    gasp = newTable('gasp')
+    gasp.gaspRange = {65535: 15}
+    ttf['gasp'] = gasp
     ttf.save(ROOT / f'fonts/mono/ttf/Najma212Mono-{style}.ttf')
     ttf.flavor = 'woff2'
     ttf.save(ROOT / f'fonts/mono/webfonts/Najma212Mono-{style}.woff2')
@@ -431,6 +473,9 @@ def build_variable(masters):
         ds.addInstanceDescriptor(location={'Weight': w}, familyName='Najma 212 Mono', styleName=style,
                                  postScriptFontName=f'Najma212Mono-{style}')
     vf = ufo2ft.compileVariableTTF(ds)
+    gasp = newTable('gasp')
+    gasp.gaspRange = {65535: 15}
+    vf['gasp'] = gasp
     buildStatTable(vf, [dict(tag='wght', name='Weight', values=[
         dict(value=w, name=s, **(dict(flags=2, linkedValue=700) if s == 'Regular' else {})) for s, (w, _) in STYLES.items()])])
     vf.save(ROOT / 'fonts/mono/variable/Najma212Mono[wght].ttf')

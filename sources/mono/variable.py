@@ -19,15 +19,31 @@ def offset(cs, gx, gy, keep=lambda x: False):
                 l = math.hypot(ex, ey) or 1
                 nx, ny = -ey / l, ex / l
                 normals.append((nx, ny, gx * nx * nx + gy * ny * ny))
-            (a, b, e), (d, f, g) = normals
-            det = a * f - b * d
-            if abs(det) > .2: vx, vy = (e * f - b * g) / det, (a * g - e * d) / det
-            else: vx, vy = (a * e + d * g) / 2, (b * e + f * g) / 2
+            if gy == 0:
+                # horizontal-only offset must not slide angled tops/bottoms vertically into accents
+                vy = 0.0
+                nx = max((n[0] for n in normals), key=abs)
+                vx = gx * nx
+            else:
+                (a, b, e), (d, f, g) = normals
+                det = a * f - b * d
+                if abs(det) > .2: vx, vy = (e * f - b * g) / det, (a * g - e * d) / det
+                else: vx, vy = (a * e + d * g) / 2, (b * e + f * g) / 2
             lim = 2.5 * max(abs(gx), abs(gy))
             l = math.hypot(vx, vy)
             if l > lim: vx, vy = vx * lim / l, vy * lim / l
             pts.append((p[0] + (0 if keep(p[0]) else vx), p[1] + vy))
         out.append(pts)
+    return out
+
+def inset_cs(cs, d):
+    """thin contours inward by d, capping erosion on small upper diacritics so rings never invert"""
+    if d <= 0: return cs
+    out = []
+    for c in cs:
+        a, b, e, f = bounds([c])
+        dp = min(d, 8.0) if max(e - a, f - b) < 300 and b > 700 else d
+        out += offset([c], -dp, -dp)
     return out
 
 def move(cs, sx=1, dx=0, sy=1, dy=0):
@@ -72,10 +88,11 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
         cs = move(cs, dx=shift, dy=485 - (b + e) / 2)
         return cs, sx, shift
     base = unicodedata.normalize('NFD', ch)[0] if ch else ''
-    crowded = base in 'MWmw\u2030\u0152\u0153\u00c6\u00e6%&' and base != ''
+    crowded = base in m.CROWDED
+    tight = base in m.TIGHT_CROWDED
     x0, y0, x1, y1 = bounds(cs)
     if y1 - y0 > 500 and ch not in tuple(m.PUNCT):
-        cs = offset(cs, -d_in, -d_in)
+        cs = inset_cs(cs, d_in)
         _, b, _, e = bounds(cs)
         if e - b > 250: cs = move(cs, sy=(y1 - y0) / (e - b), dy=y0 - b * (y1 - y0) / (e - b))
     extra = []
@@ -121,7 +138,10 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
     if b - a > m.ROOM:
         own = stem * .8 if crowded else stem
         s = (m.ROOM - own) / (b - a - own)
-        cs = offset(move(cs, sx=s), own * (1 - s) * (.9 if crowded else 1) / 2, 0)
+        add = own * (1 - s) * (.9 if crowded else 1)
+        if tight:
+            add = min(add, 30.0 if base == '\u2030' else 38.0)
+        cs = offset(move(cs, sx=s), add / 2, 0)
         a, _, b, _ = bounds(cs)
         scale *= s
     if base == 'j' and not zero_width:
@@ -155,12 +175,13 @@ def chevron(tip, back, yc, h, t):
 def colour(cs):
     return m.colour(m.shape(cs))
 
-def even_out(cs, ref):
+def even_out(cs, ref, ch=None):
     """the static fonts' stroke balancing, done point by point; height stays put"""
     d = max(-24.0, min(24.0, (ref - colour(cs)) / 2))
+    if ch in m.TIGHT_CROWDED: d = min(d, 0.0)
     if abs(d) < 2: return cs
     _, y0, _, y1 = bounds(cs)
-    out = offset(cs, d, d)
+    out = inset_cs(cs, -d) if d < 0 else offset(cs, d, d)
     _, b, _, e = bounds(out)
     if e - b > 250: out = move(out, sy=(y1 - y0) / (e - b), dy=y0 - b * (y1 - y0) / (e - b))
     return out

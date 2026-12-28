@@ -3,21 +3,21 @@
   <advance width="680"/>
   <outline>
     <contour>
-      <point x="300" y="1024" type="line"/>
-      <point x="68" y="710" type="line"/>
-      <point x="119" y="422" type="line"/>
-      <point x="423" y="422" type="line"/>
-      <point x="185" y="0" type="line"/>
-      <point x="362" y="0" type="line"/>
-      <point x="612" y="445" type="line"/>
-      <point x="554" y="822" type="line"/>
+      <point x="283" y="1000" type="line"/>
+      <point x="68" y="717" type="line"/>
+      <point x="120" y="423" type="line"/>
+      <point x="425" y="423" type="line"/>
+      <point x="187" y="0" type="line"/>
+      <point x="361" y="0" type="line"/>
+      <point x="612" y="440" type="line"/>
+      <point x="551" y="833" type="line"/>
     </contour>
     <contour>
-      <point x="213" y="684" type="line"/>
-      <point x="331" y="836" type="line"/>
-      <point x="412" y="777" type="line"/>
-      <point x="448" y="543" type="line"/>
-      <point x="244" y="543" type="line"/>
+      <point x="214" y="678" type="line"/>
+      <point x="348" y="863" type="line"/>
+      <point x="415" y="767" type="line"/>
+      <point x="449" y="542" type="line"/>
+      <point x="243" y="542" type="line"/>
     </contour>
   </outline>
   <lib>

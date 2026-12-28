@@ -4,15 +4,15 @@
   <unicode hex="2D62"/>
   <outline>
     <contour>
-      <point x="62" y="800" type="line"/>
-      <point x="454" y="475" type="line"/>
+      <point x="62" y="796" type="line"/>
+      <point x="453" y="475" type="line"/>
       <point x="65" y="0" type="line"/>
       <point x="204" y="1" type="line"/>
-      <point x="600" y="488" type="line"/>
-      <point x="232" y="790" type="line"/>
-      <point x="618" y="912" type="line"/>
-      <point x="618" y="1005" type="line"/>
-      <point x="62" y="837" type="line"/>
+      <point x="601" y="489" type="line"/>
+      <point x="234" y="789" type="line"/>
+      <point x="618" y="909" type="line"/>
+      <point x="618" y="1000" type="line"/>
+      <point x="62" y="839" type="line"/>
     </contour>
   </outline>
   <lib>

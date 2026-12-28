@@ -3,23 +3,23 @@
   <advance width="680"/>
   <unicode hex="0061"/>
   <anchor x="375" y="790" name="top"/>
-  <anchor x="339" y="-70" name="bottom"/>
+  <anchor x="340" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="477" y="112" type="line"/>
+      <point x="477" y="146" type="line"/>
       <point x="477" y="1" type="line"/>
-      <point x="621" y="1" type="line"/>
-      <point x="621" y="720" type="line"/>
-      <point x="157" y="720" type="line"/>
-      <point x="59" y="286" type="line"/>
-      <point x="340" y="-15" type="line"/>
+      <point x="622" y="1" type="line"/>
+      <point x="622" y="720" type="line"/>
+      <point x="156" y="720" type="line"/>
+      <point x="57" y="281" type="line"/>
+      <point x="326" y="0" type="line"/>
     </contour>
     <contour>
-      <point x="470" y="593" type="line"/>
-      <point x="470" y="297" type="line"/>
-      <point x="343" y="158" type="line"/>
-      <point x="209" y="325" type="line"/>
-      <point x="270" y="593" type="line"/>
+      <point x="470" y="592" type="line"/>
+      <point x="470" y="304" type="line"/>
+      <point x="359" y="140" type="line"/>
+      <point x="212" y="329" type="line"/>
+      <point x="271" y="592" type="line"/>
     </contour>
   </outline>
   <lib>

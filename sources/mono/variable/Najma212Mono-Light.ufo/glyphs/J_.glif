@@ -2,20 +2,20 @@
 <glyph name="J" format="2">
   <advance width="680"/>
   <unicode hex="004A"/>
-  <anchor x="395" y="1070" name="top"/>
+  <anchor x="396" y="1070" name="top"/>
   <anchor x="339" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="151" y="912" type="line"/>
-      <point x="519" y="912" type="line"/>
-      <point x="421" y="410" type="line"/>
-      <point x="196" y="128" type="line"/>
-      <point x="110" y="240" type="line"/>
-      <point x="69" y="151" type="line"/>
-      <point x="196" y="-16" type="line"/>
-      <point x="495" y="377" type="line"/>
-      <point x="611" y="1000" type="line"/>
-      <point x="188" y="1000" type="line"/>
+      <point x="149" y="910" type="line"/>
+      <point x="518" y="910" type="line"/>
+      <point x="421" y="417" type="line"/>
+      <point x="210" y="118" type="line"/>
+      <point x="100" y="223" type="line"/>
+      <point x="67" y="151" type="line"/>
+      <point x="209" y="0" type="line"/>
+      <point x="496" y="372" type="line"/>
+      <point x="613" y="1000" type="line"/>
+      <point x="187" y="1000" type="line"/>
     </contour>
   </outline>
   <lib>
