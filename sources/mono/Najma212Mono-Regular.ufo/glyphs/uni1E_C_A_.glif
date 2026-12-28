@@ -7,12 +7,12 @@
   <outline>
     <contour>
       <point x="280" y="908" type="line"/>
-      <point x="280" y="90" type="line"/>
-      <point x="85" y="90" type="line"/>
+      <point x="280" y="89" type="line"/>
+      <point x="85" y="89" type="line"/>
       <point x="62" y="-2" type="line"/>
       <point x="595" y="-2" type="line"/>
-      <point x="618" y="90" type="line"/>
-      <point x="400" y="90" type="line"/>
+      <point x="618" y="89" type="line"/>
+      <point x="400" y="89" type="line"/>
       <point x="400" y="908" type="line"/>
       <point x="595" y="908" type="line"/>
       <point x="618" y="1000" type="line"/>
@@ -20,12 +20,12 @@
       <point x="62" y="908" type="line"/>
     </contour>
     <contour>
-      <point x="378" y="-70" type="line"/>
-      <point x="302" y="-70" type="line"/>
-      <point x="284" y="-142" type="line"/>
+      <point x="380" y="-63" type="line"/>
+      <point x="300" y="-63" type="line"/>
+      <point x="281" y="-140" type="line"/>
       <point x="327" y="-185" type="line"/>
       <point x="353" y="-185" type="line"/>
-      <point x="396" y="-142" type="line"/>
+      <point x="399" y="-140" type="line"/>
     </contour>
   </outline>
 </glyph>

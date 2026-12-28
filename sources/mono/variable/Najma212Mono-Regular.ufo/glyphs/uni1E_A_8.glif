@@ -22,13 +22,13 @@
       <point x="334" y="882" type="line"/>
     </contour>
     <contour>
-      <point x="307" y="1086" type="line"/>
-      <point x="340" y="1168" type="line"/>
-      <point x="373" y="1086" type="line"/>
-      <point x="461" y="1085" type="line"/>
-      <point x="399" y="1201" type="line"/>
-      <point x="281" y="1201" type="line"/>
-      <point x="219" y="1085" type="line"/>
+      <point x="307" y="1084" type="line"/>
+      <point x="340" y="1165" type="line"/>
+      <point x="373" y="1084" type="line"/>
+      <point x="463" y="1083" type="line"/>
+      <point x="399" y="1203" type="line"/>
+      <point x="281" y="1203" type="line"/>
+      <point x="217" y="1083" type="line"/>
     </contour>
     <contour>
       <point x="332" y="1466" type="line"/>

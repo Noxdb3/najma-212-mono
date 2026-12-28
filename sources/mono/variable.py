@@ -41,12 +41,19 @@ def offset(cs, gx, gy, keep=lambda x: False):
     return out
 
 def inset_cs(cs, d):
-    """thin contours inward by d, capping erosion on small upper diacritics so rings never invert"""
+    """thin contours inward by d, capping erosion on small upper diacritics and thin strokes so contours never invert"""
     if d <= 0: return cs
     out = []
     for c in cs:
         a, b, e, f = bounds([c])
-        dp = min(d, 8.0) if max(e - a, f - b) < 300 and b > 700 else d
+        p = Polygon(c).buffer(0)
+        stroke = (2 * p.area / p.length) if p.length else 0
+        if max(e - a, f - b) < 350 and b > 700:
+            dp = min(d, 8.0)
+        elif stroke > 0 and stroke < 95:
+            dp = min(d, max(0.0, (stroke - 42.0) / 2.0))
+        else:
+            dp = d
         out += offset([c], -dp, -dp)
     return out
 
@@ -95,7 +102,7 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
     crowded = base in m.CROWDED
     tight = base in m.TIGHT_CROWDED
     x0, y0, x1, y1 = bounds(cs)
-    if y1 - y0 > 500 and ch not in tuple(m.PUNCT):
+    if y1 - y0 > 500 and (not ch or (ch not in tuple(m.PUNCT) and ch not in '\u2074\u2077\u2264\u2265')):
         cs = inset_cs(cs, d_in)
         _, b, _, e = bounds(cs)
         if e - b > 250: cs = move(cs, sy=(y1 - y0) / (e - b), dy=y0 - b * (y1 - y0) / (e - b))

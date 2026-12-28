@@ -2,26 +2,26 @@
 <glyph name="racute" format="2">
   <advance width="680"/>
   <unicode hex="0155"/>
-  <anchor x="448" y="1002" name="top"/>
-  <anchor x="325" y="-70" name="bottom"/>
+  <anchor x="442" y="1002" name="top"/>
+  <anchor x="319" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="93" y="0" type="line"/>
-      <point x="212" y="60" type="line"/>
-      <point x="212" y="719" type="line"/>
-      <point x="93" y="659" type="line"/>
+      <point x="88" y="0" type="line"/>
+      <point x="206" y="59" type="line"/>
+      <point x="206" y="716" type="line"/>
+      <point x="88" y="656" type="line"/>
     </contour>
     <contour>
-      <point x="557" y="720" type="line"/>
-      <point x="380" y="719" type="line"/>
-      <point x="125" y="513" type="line"/>
-      <point x="194" y="428" type="line"/>
+      <point x="550" y="717" type="line"/>
+      <point x="374" y="716" type="line"/>
+      <point x="119" y="510" type="line"/>
+      <point x="188" y="426" type="line"/>
     </contour>
     <contour>
-      <point x="408" y="791" type="line"/>
-      <point x="604" y="932" type="line"/>
-      <point x="410" y="927" type="line"/>
-      <point x="291" y="791" type="line"/>
+      <point x="403" y="783" type="line"/>
+      <point x="609" y="932" type="line"/>
+      <point x="402" y="928" type="line"/>
+      <point x="274" y="783" type="line"/>
     </contour>
   </outline>
   <lib>

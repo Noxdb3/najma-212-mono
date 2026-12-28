@@ -130,9 +130,9 @@ def inset(g, d):
     for p in polys(g):
         px0, py0, px1, py1 = p.bounds
         dp = d
-        if max(px1 - px0, py1 - py0) < 350:
-            stroke = 2 * p.area / p.length if p.length else 0
-            dp = min(dp, max(0, (stroke - 36) / 2))
+        stroke = 2 * p.area / p.length if p.length else 0
+        if max(px1 - px0, py1 - py0) < 350 or stroke < 95:
+            dp = min(dp, max(0, (stroke - 42) / 2))
         cand = p.buffer(-dp, join_style=2, mitre_limit=3) if dp > 0 else p
         if cand.is_empty or len(polys(cand)) != 1 or len(polys(cand)[0].interiors) < len(p.interiors):
             kept = p

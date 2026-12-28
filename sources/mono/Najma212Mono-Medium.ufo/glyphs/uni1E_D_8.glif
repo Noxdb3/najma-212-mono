@@ -8,17 +8,17 @@
     <contour>
       <point x="524" y="999" type="line"/>
       <point x="156" y="999" type="line"/>
-      <point x="62" y="382" type="line"/>
-      <point x="308" y="1" type="line"/>
-      <point x="372" y="1" type="line"/>
-      <point x="618" y="382" type="line"/>
+      <point x="62" y="384" type="line"/>
+      <point x="308" y="3" type="line"/>
+      <point x="372" y="3" type="line"/>
+      <point x="618" y="384" type="line"/>
     </contour>
     <contour>
       <point x="259" y="881" type="line"/>
       <point x="421" y="881" type="line"/>
-      <point x="490" y="425" type="line"/>
-      <point x="340" y="192" type="line"/>
-      <point x="190" y="425" type="line"/>
+      <point x="490" y="427" type="line"/>
+      <point x="340" y="194" type="line"/>
+      <point x="190" y="427" type="line"/>
     </contour>
     <contour>
       <point x="427" y="1210" type="line"/>
@@ -30,12 +30,12 @@
       <point x="489" y="1076" type="line"/>
     </contour>
     <contour>
-      <point x="387" y="-79" type="line"/>
-      <point x="293" y="-79" type="line"/>
-      <point x="283" y="-145" type="line"/>
+      <point x="388" y="-74" type="line"/>
+      <point x="292" y="-74" type="line"/>
+      <point x="282" y="-143" type="line"/>
       <point x="308" y="-185" type="line"/>
       <point x="372" y="-185" type="line"/>
-      <point x="397" y="-145" type="line"/>
+      <point x="398" y="-143" type="line"/>
     </contour>
   </outline>
 </glyph>

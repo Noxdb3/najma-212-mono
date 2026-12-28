@@ -6,29 +6,29 @@
   <anchor x="346" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="236" y="627" type="line"/>
+      <point x="236" y="626" type="line"/>
       <point x="236" y="183" type="line"/>
       <point x="495" y="0" type="line"/>
       <point x="532" y="0" type="line"/>
       <point x="613" y="109" type="line"/>
       <point x="516" y="109" type="line"/>
       <point x="353" y="231" type="line"/>
-      <point x="353" y="627" type="line"/>
-      <point x="533" y="627" type="line"/>
-      <point x="609" y="716" type="line"/>
-      <point x="353" y="716" type="line"/>
-      <point x="353" y="991" type="line"/>
-      <point x="236" y="933" type="line"/>
-      <point x="236" y="716" type="line"/>
-      <point x="67" y="716" type="line"/>
-      <point x="67" y="627" type="line"/>
+      <point x="353" y="626" type="line"/>
+      <point x="533" y="626" type="line"/>
+      <point x="609" y="715" type="line"/>
+      <point x="353" y="715" type="line"/>
+      <point x="353" y="989" type="line"/>
+      <point x="236" y="931" type="line"/>
+      <point x="236" y="715" type="line"/>
+      <point x="67" y="715" type="line"/>
+      <point x="67" y="626" type="line"/>
     </contour>
     <contour>
-      <point x="378" y="1204" type="line"/>
-      <point x="304" y="1204" type="line"/>
-      <point x="279" y="1122" type="line"/>
-      <point x="341" y="1075" type="line"/>
-      <point x="403" y="1122" type="line"/>
+      <point x="380" y="1204" type="line"/>
+      <point x="302" y="1204" type="line"/>
+      <point x="276" y="1118" type="line"/>
+      <point x="341" y="1069" type="line"/>
+      <point x="406" y="1118" type="line"/>
     </contour>
   </outline>
 </glyph>

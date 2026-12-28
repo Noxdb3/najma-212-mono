@@ -2,27 +2,27 @@
 <glyph name="rcaron" format="2">
   <advance width="680"/>
   <unicode hex="0159"/>
-  <anchor x="431" y="999" name="top"/>
-  <anchor x="308" y="-70" name="bottom"/>
+  <anchor x="423" y="999" name="top"/>
+  <anchor x="289" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="334" y="929" type="line"/>
-      <point x="259" y="930" type="line"/>
-      <point x="356" y="814" type="line"/>
-      <point x="482" y="814" type="line"/>
-      <point x="580" y="930" type="line"/>
-      <point x="504" y="929" type="line"/>
-      <point x="419" y="846" type="line"/>
+      <point x="213" y="930" type="line"/>
+      <point x="343" y="791" type="line"/>
+      <point x="483" y="791" type="line"/>
+      <point x="613" y="930" type="line"/>
+      <point x="506" y="929" type="line"/>
+      <point x="412" y="847" type="line"/>
+      <point x="320" y="929" type="line"/>
     </contour>
     <contour>
-      <point x="360" y="712" type="line"/>
-      <point x="187" y="556" type="line"/>
-      <point x="187" y="703" type="line"/>
-      <point x="100" y="655" type="line"/>
-      <point x="100" y="0" type="line"/>
-      <point x="187" y="49" type="line"/>
-      <point x="187" y="444" type="line"/>
-      <point x="485" y="712" type="line"/>
+      <point x="151" y="538" type="line"/>
+      <point x="151" y="687" type="line"/>
+      <point x="67" y="645" type="line"/>
+      <point x="67" y="4" type="line"/>
+      <point x="151" y="46" type="line"/>
+      <point x="151" y="438" type="line"/>
+      <point x="477" y="700" type="line"/>
+      <point x="352" y="700" type="line"/>
     </contour>
   </outline>
   <lib>
