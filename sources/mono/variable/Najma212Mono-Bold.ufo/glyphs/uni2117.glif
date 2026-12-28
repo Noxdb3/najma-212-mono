@@ -41,11 +41,11 @@
       <point x="208" y="765" type="line"/>
     </contour>
     <contour>
-      <point x="320" y="674" type="line"/>
+      <point x="332" y="674" type="line"/>
       <point x="341" y="560" type="line"/>
-      <point x="304" y="481" type="line"/>
-      <point x="343" y="481" type="line"/>
-      <point x="343" y="674" type="line"/>
+      <point x="324" y="481" type="line"/>
+      <point x="322" y="481" type="line"/>
+      <point x="330" y="674" type="line"/>
     </contour>
   </outline>
   <lib>

@@ -37,6 +37,27 @@ def offset(cs, gx, gy, keep=lambda x: False):
             l = math.hypot(vx, vy)
             if l > lim: vx, vy = vx * lim / l, vy * lim / l
             pts.append((p[0] + (0 if keep(p[0]) else vx), p[1] + vy))
+        # prevent narrow horizontal edges or V-notches from flipping past each other and creating bowties;
+        # keep a 2-unit gap in the original direction so ufo2ft never drops a zero-length segment
+        for i in range(n):
+            j = (i + 1) % n
+            if abs(c[i][1] - c[j][1]) < 6:
+                odx = c[j][0] - c[i][0]
+                ndx = pts[j][0] - pts[i][0]
+                if odx != 0 and odx * ndx < 0:
+                    mx = (pts[i][0] + pts[j][0]) / 2
+                    sgn = 1.0 if odx > 0 else -1.0
+                    pts[i] = (mx - sgn, pts[i][1])
+                    pts[j] = (mx + sgn, pts[j][1])
+            k = (i + 2) % n
+            if n in (7, 8, 14) and abs(c[i][1] - c[k][1]) < 6:
+                odx = c[k][0] - c[i][0]
+                ndx = pts[k][0] - pts[i][0]
+                if odx != 0 and odx * ndx < 0:
+                    mx = (pts[i][0] + pts[k][0]) / 2
+                    sgn = 1.0 if odx > 0 else -1.0
+                    pts[i] = (mx - sgn, pts[i][1])
+                    pts[k] = (mx + sgn, pts[k][1])
         out.append(pts)
     return out
 
