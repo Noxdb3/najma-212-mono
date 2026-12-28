@@ -303,16 +303,18 @@ def latin(g, n, ch, d_in, stem, master, zero_width):
         add = own * (1 - s) * (.9 if crowded else 1)
         if tight:
             add = min(add, 30.0 if base == '\u2030' else 38.0)
-        if ch == '\u1e98':
-            # keep upper ring accent un-squished and open above the compressed w
-            ring_parts = [p for p in polys(g) if p.bounds[1] > 740]
-            base_parts = [p for p in polys(g) if p.bounds[1] <= 740]
+        if ch and ch in '\u00c5\u00e5\u016e\u016f\u1e98\u1e99':
+            # keep upper ring accent un-squished and open above the compressed base letter
+            y_cut = 1030 if ch in '\u00c5\u016e' else 740
+            ring_parts = [p for p in polys(g) if p.bounds[1] > y_cut]
+            base_parts = [p for p in polys(g) if p.bounds[1] <= y_cut]
             if ring_parts and base_parts:
                 bg = thicken(affinity.scale(unary_union(base_parts), s, 1, origin=(0, 0)), add)
                 rg = unary_union(ring_parts)
-                rx0, _, rx1, _ = rg.bounds
-                bx0, _, bx1, _ = bg.bounds
-                rg = affinity.translate(rg, (bx0 + bx1) / 2 - (rx0 + rx1) / 2)
+                rx0, ry0, rx1, _ = rg.bounds
+                bx0, _, bx1, by1 = bg.bounds
+                dy = max(0, (by1 + 65) - ry0)
+                rg = affinity.translate(rg, (bx0 + bx1) / 2 - (rx0 + rx1) / 2, dy)
                 g = unary_union([bg, rg])
             else:
                 g = thicken(affinity.scale(g, s, 1, origin=(0, 0)), add)

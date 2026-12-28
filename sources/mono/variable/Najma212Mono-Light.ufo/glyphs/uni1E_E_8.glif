@@ -28,10 +28,10 @@
       <point x="62" y="927" type="line"/>
     </contour>
     <contour>
-      <point x="276" y="1109" type="line"/>
-      <point x="345" y="1212" type="line"/>
-      <point x="246" y="1203" type="line"/>
-      <point x="209" y="1109" type="line"/>
+      <point x="278" y="1109" type="line"/>
+      <point x="347" y="1212" type="line"/>
+      <point x="248" y="1203" type="line"/>
+      <point x="211" y="1109" type="line"/>
     </contour>
   </outline>
   <lib>

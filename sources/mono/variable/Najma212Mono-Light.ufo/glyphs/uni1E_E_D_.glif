@@ -32,12 +32,12 @@
       <point x="277" y="930" type="line"/>
       <point x="221" y="878" type="line"/>
       <point x="221" y="786" type="line"/>
-      <point x="296" y="786" type="line"/>
-      <point x="296" y="846" type="line"/>
-      <point x="358" y="906" type="line"/>
-      <point x="328" y="1050" type="line"/>
-      <point x="183" y="1050" type="line"/>
-      <point x="183" y="991" type="line"/>
+      <point x="297" y="786" type="line"/>
+      <point x="297" y="846" type="line"/>
+      <point x="359" y="906" type="line"/>
+      <point x="329" y="1050" type="line"/>
+      <point x="184" y="1050" type="line"/>
+      <point x="184" y="991" type="line"/>
     </contour>
   </outline>
   <lib>

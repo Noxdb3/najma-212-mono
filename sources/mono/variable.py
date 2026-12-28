@@ -135,20 +135,25 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
         scale = (want - stem) / (b - a - stem)
         cs = offset(move(cs, sx=scale), -stem * (scale - 1) / 2, 0)
         a, _, b, _ = bounds(cs)
+    RING_CHARS = '\u00c5\u00e5\u016e\u016f\u1e98\u1e99'
+    HORN_UPPER = '\u1ee8\u1eea\u1eec\u1eee\u1eda\u1edc\u1ede\u1ee0'
+    HORN_LOWER = '\u1ee9\u1eeb\u1eed\u1eef\u1edb\u1edd\u1edf\u1ee1'
     if b - a > m.ROOM:
         own = stem * .8 if crowded else stem
         s = (m.ROOM - own) / (b - a - own)
         add = own * (1 - s) * (.9 if crowded else 1)
         if tight:
             add = min(add, 30.0 if base == '\u2030' else 38.0)
-        if ch == '\u1e98':
-            ring_cs = [c for c in cs if bounds([c])[1] > 740]
-            base_cs = [c for c in cs if bounds([c])[1] <= 740]
+        if ch and ch in RING_CHARS:
+            y_cut = 1030 if ch in '\u00c5\u016e' else 740
+            ring_cs = [c for c in cs if bounds([c])[1] > y_cut]
+            base_cs = [c for c in cs if bounds([c])[1] <= y_cut]
             if ring_cs and base_cs:
                 base_cs = offset(move(base_cs, sx=s), add / 2, 0)
-                rx0, _, rx1, _ = bounds(ring_cs)
-                bx0, _, bx1, _ = bounds(base_cs)
-                ring_cs = move(ring_cs, dx=(bx0 + bx1) / 2 - (rx0 + rx1) / 2)
+                rx0, ry0, rx1, _ = bounds(ring_cs)
+                bx0, _, bx1, by1 = bounds(base_cs)
+                dy = max(0, (by1 + 65) - ry0)
+                ring_cs = move(ring_cs, dx=(bx0 + bx1) / 2 - (rx0 + rx1) / 2, dy=dy)
                 cs = base_cs + ring_cs
             else:
                 cs = offset(move(cs, sx=s), add / 2, 0)
@@ -156,6 +161,26 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
             cs = offset(move(cs, sx=s), add / 2, 0)
         a, _, b, _ = bounds(cs)
         scale *= s
+    if ch and (ch in HORN_UPPER or ch in HORN_LOWER):
+        is_up = ch in HORN_UPPER
+        y_cut = 1030 if is_up else 740
+        acc_cs = [c for c in cs if bounds([c])[1] > y_cut]
+        rest_cs = [c for c in cs if bounds([c])[1] <= y_cut]
+        base_cs = [c for c in rest_cs if bounds([c])[1] < 100]
+        horn_cs = [c for c in rest_cs if bounds([c])[1] >= 500]
+        if acc_cs and base_cs:
+            ax0, ay0, ax1, ay1 = bounds(acc_cs)
+            bx0, _, bx1, by1 = bounds(base_cs)
+            min_gap = 74 if is_up else 64
+            dy = max(0, (by1 + min_gap) - ay0)
+            dx = (bx0 + bx1) / 2 - (ax0 + ax1) / 2
+            if horn_cs:
+                hx0, _, _, hy1 = bounds(horn_cs)
+                if ay0 + dy < hy1 + 10 and (ax1 + dx) > (hx0 - 20):
+                    dx -= (ax1 + dx) - (hx0 - 20)
+            acc_cs = move(acc_cs, dx=dx, dy=dy)
+            cs = rest_cs + acc_cs
+            a, _, b, _ = bounds(cs)
     if base == 'j' and not zero_width:
         hits = [p[0] + (q[0] - p[0]) * (350 - p[1]) / (q[1] - p[1]) for c in cs for p, q in zip(c, c[1:] + c[:1]) if (p[1] - 350) * (q[1] - 350) < 0]
         if len(hits) >= 2:
