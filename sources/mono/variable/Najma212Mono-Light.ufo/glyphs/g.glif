@@ -16,12 +16,12 @@
       <point x="624" y="720" type="line"/>
       <point x="160" y="720" type="line"/>
       <point x="56" y="310" type="line"/>
-      <point x="347" y="17" type="line"/>
+      <point x="340" y="17" type="line"/>
     </contour>
     <contour>
       <point x="537" y="657" type="line"/>
       <point x="537" y="313" type="line"/>
-      <point x="345" y="129" type="line"/>
+      <point x="339" y="129" type="line"/>
       <point x="135" y="334" type="line"/>
       <point x="217" y="657" type="line"/>
     </contour>

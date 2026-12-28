@@ -6,8 +6,8 @@
   <anchor x="340" y="-255" name="bottom"/>
   <outline>
     <contour>
-      <point x="47" y="275" type="line"/>
-      <point x="351" y="-2" type="line"/>
+      <point x="47" y="276" type="line"/>
+      <point x="340" y="-2" type="line"/>
       <point x="633" y="276" type="line"/>
       <point x="528" y="720" type="line"/>
       <point x="152" y="720" type="line"/>
@@ -15,14 +15,14 @@
     <contour>
       <point x="442" y="623" type="line"/>
       <point x="516" y="310" type="line"/>
-      <point x="331" y="121" type="line"/>
+      <point x="340" y="121" type="line"/>
       <point x="164" y="310" type="line"/>
       <point x="238" y="623" type="line"/>
     </contour>
     <contour>
       <point x="280" y="-143" type="line"/>
-      <point x="352" y="-185" type="line"/>
-      <point x="399" y="-141" type="line"/>
+      <point x="340" y="-185" type="line"/>
+      <point x="399" y="-143" type="line"/>
       <point x="382" y="-70" type="line"/>
       <point x="297" y="-70" type="line"/>
     </contour>

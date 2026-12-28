@@ -4,52 +4,52 @@
   <unicode hex="2030"/>
   <outline>
     <contour>
-      <point x="117" y="1005" type="line"/>
-      <point x="92" y="731" type="line"/>
-      <point x="157" y="561" type="line"/>
-      <point x="249" y="731" type="line"/>
-      <point x="225" y="1005" type="line"/>
+      <point x="108" y="1005" type="line"/>
+      <point x="84" y="731" type="line"/>
+      <point x="171" y="561" type="line"/>
+      <point x="258" y="731" type="line"/>
+      <point x="234" y="1005" type="line"/>
     </contour>
     <contour>
-      <point x="167" y="898" type="line"/>
       <point x="175" y="898" type="line"/>
-      <point x="187" y="767" type="line"/>
-      <point x="185" y="686" type="line"/>
-      <point x="155" y="767" type="line"/>
+      <point x="166" y="898" type="line"/>
+      <point x="178" y="767" type="line"/>
+      <point x="171" y="686" type="line"/>
+      <point x="164" y="767" type="line"/>
     </contour>
     <contour>
-      <point x="205" y="0" type="line"/>
-      <point x="397" y="1000" type="line"/>
-      <point x="326" y="1000" type="line"/>
-      <point x="133" y="0" type="line"/>
+      <point x="214" y="0" type="line"/>
+      <point x="406" y="1000" type="line"/>
+      <point x="317" y="1000" type="line"/>
+      <point x="124" y="0" type="line"/>
     </contour>
     <contour>
-      <point x="281" y="176" type="line"/>
-      <point x="374" y="7" type="line"/>
-      <point x="438" y="176" type="line"/>
-      <point x="414" y="450" type="line"/>
-      <point x="306" y="450" type="line"/>
+      <point x="272" y="176" type="line"/>
+      <point x="360" y="7" type="line"/>
+      <point x="447" y="176" type="line"/>
+      <point x="423" y="450" type="line"/>
+      <point x="297" y="450" type="line"/>
     </contour>
     <contour>
-      <point x="364" y="343" type="line"/>
-      <point x="376" y="212" type="line"/>
-      <point x="374" y="131" type="line"/>
-      <point x="344" y="212" type="line"/>
       <point x="355" y="343" type="line"/>
+      <point x="367" y="212" type="line"/>
+      <point x="360" y="131" type="line"/>
+      <point x="353" y="212" type="line"/>
+      <point x="364" y="343" type="line"/>
     </contour>
     <contour>
-      <point x="563" y="450" type="line"/>
-      <point x="455" y="450" type="line"/>
-      <point x="431" y="176" type="line"/>
-      <point x="523" y="7" type="line"/>
-      <point x="588" y="176" type="line"/>
+      <point x="572" y="450" type="line"/>
+      <point x="446" y="450" type="line"/>
+      <point x="422" y="176" type="line"/>
+      <point x="509" y="7" type="line"/>
+      <point x="596" y="176" type="line"/>
     </contour>
     <contour>
-      <point x="493" y="212" type="line"/>
-      <point x="505" y="343" type="line"/>
-      <point x="513" y="343" type="line"/>
-      <point x="525" y="212" type="line"/>
-      <point x="495" y="131" type="line"/>
+      <point x="502" y="212" type="line"/>
+      <point x="514" y="343" type="line"/>
+      <point x="504" y="343" type="line"/>
+      <point x="516" y="212" type="line"/>
+      <point x="509" y="131" type="line"/>
     </contour>
   </outline>
   <lib>

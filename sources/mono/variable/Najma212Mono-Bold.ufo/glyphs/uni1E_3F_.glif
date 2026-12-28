@@ -8,21 +8,21 @@
     <contour>
       <point x="49" y="0" type="line"/>
       <point x="206" y="82" type="line"/>
-      <point x="206" y="400" type="line"/>
-      <point x="238" y="522" type="line"/>
-      <point x="269" y="461" type="line"/>
+      <point x="206" y="399" type="line"/>
+      <point x="256" y="522" type="line"/>
+      <point x="269" y="463" type="line"/>
       <point x="269" y="0" type="line"/>
       <point x="426" y="82" type="line"/>
-      <point x="426" y="422" type="line"/>
-      <point x="445" y="522" type="line"/>
-      <point x="474" y="461" type="line"/>
+      <point x="426" y="421" type="line"/>
+      <point x="463" y="522" type="line"/>
+      <point x="474" y="463" type="line"/>
       <point x="474" y="0" type="line"/>
       <point x="631" y="82" type="line"/>
       <point x="631" y="530" type="line"/>
-      <point x="493" y="736" type="line"/>
-      <point x="344" y="587" type="line"/>
-      <point x="290" y="748" type="line"/>
-      <point x="201" y="609" type="line"/>
+      <point x="463" y="738" type="line"/>
+      <point x="362" y="586" type="line"/>
+      <point x="258" y="744" type="line"/>
+      <point x="198" y="609" type="line"/>
       <point x="206" y="737" type="line"/>
       <point x="49" y="654" type="line"/>
     </contour>

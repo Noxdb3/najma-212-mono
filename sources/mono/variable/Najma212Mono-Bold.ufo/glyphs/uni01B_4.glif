@@ -9,19 +9,19 @@
       <point x="214" y="95" type="line"/>
       <point x="111" y="-340" type="line"/>
       <point x="283" y="-340" type="line"/>
-      <point x="515" y="720" type="line"/>
+      <point x="516" y="720" type="line"/>
       <point x="358" y="720" type="line"/>
-      <point x="261" y="260" type="line"/>
+      <point x="296" y="260" type="line"/>
       <point x="215" y="720" type="line"/>
-      <point x="59" y="720" type="line"/>
+      <point x="58" y="720" type="line"/>
     </contour>
     <contour>
-      <point x="459" y="600" type="line"/>
-      <point x="486" y="423" type="line"/>
+      <point x="459" y="599" type="line"/>
+      <point x="486" y="422" type="line"/>
       <point x="621" y="477" type="line"/>
       <point x="584" y="720" type="line"/>
       <point x="382" y="720" type="line"/>
-      <point x="382" y="600" type="line"/>
+      <point x="382" y="599" type="line"/>
     </contour>
   </outline>
   <lib>

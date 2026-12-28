@@ -21,7 +21,7 @@
     </contour>
     <contour>
       <point x="284" y="1130" type="line"/>
-      <point x="355" y="1085" type="line"/>
+      <point x="340" y="1085" type="line"/>
       <point x="395" y="1130" type="line"/>
       <point x="381" y="1204" type="line"/>
       <point x="298" y="1204" type="line"/>

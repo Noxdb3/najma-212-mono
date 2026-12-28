@@ -20,10 +20,14 @@ def offset(cs, gx, gy, keep=lambda x: False):
                 nx, ny = -ey / l, ex / l
                 normals.append((nx, ny, gx * nx * nx + gy * ny * ny))
             if gy == 0:
-                # horizontal-only offset must not slide angled tops/bottoms vertically into accents
+                # horizontal-only offset must not slide angled tops/bottoms vertically into accents;
+                # on a symmetric pointed tip, average opposite normals so tips stay centered
                 vy = 0.0
-                nx = max((n[0] for n in normals), key=abs)
-                vx = gx * nx
+                n0x, n1x = normals[0][0], normals[1][0]
+                if n0x * n1x < 0 and abs(abs(n0x) - abs(n1x)) < 0.15:
+                    vx = gx * (n0x + n1x) / 2
+                else:
+                    vx = gx * max((n0x, n1x), key=abs)
             else:
                 (a, b, e), (d, f, g) = normals
                 det = a * f - b * d
@@ -143,7 +147,8 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
         s = (m.ROOM - own) / (b - a - own)
         add = own * (1 - s) * (.9 if crowded else 1)
         if tight:
-            add = min(add, 30.0 if base == '\u2030' else 38.0)
+            cap = 48.0 if base == '\u2030' else 38.0 if base == '\u00c6' else 58.0
+            add = min(add, cap)
         if ch and ch in RING_CHARS:
             y_cut = 1030 if ch in '\u00c5\u016e' else 740
             ring_cs = [c for c in cs if bounds([c])[1] > y_cut]

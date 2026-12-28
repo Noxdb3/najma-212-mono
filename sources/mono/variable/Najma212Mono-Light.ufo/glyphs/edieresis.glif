@@ -23,18 +23,18 @@
       <point x="467" y="628" type="line"/>
     </contour>
     <contour>
-      <point x="241" y="787" type="line"/>
+      <point x="235" y="787" type="line"/>
       <point x="299" y="840" type="line"/>
       <point x="278" y="924" type="line"/>
       <point x="193" y="924" type="line"/>
-      <point x="172" y="839" type="line"/>
+      <point x="172" y="840" type="line"/>
     </contour>
     <contour>
-      <point x="449" y="787" type="line"/>
+      <point x="443" y="787" type="line"/>
       <point x="507" y="840" type="line"/>
       <point x="486" y="924" type="line"/>
       <point x="401" y="924" type="line"/>
-      <point x="380" y="839" type="line"/>
+      <point x="380" y="840" type="line"/>
     </contour>
   </outline>
   <lib>

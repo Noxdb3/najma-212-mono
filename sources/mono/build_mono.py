@@ -94,7 +94,8 @@ def footed(g, ch, stem):
     if base == 'I':
         x0, y0, x1, y1 = g.intersection(box(a - 1, 0, b + 1, 1010)).bounds
         return unary_union([g, foot(mid - 330, mid + 330, 0, h), foot(mid - 330, mid + 330, 1000 - h, h)])
-    top = g.intersection(box(a - 1, 0, b + 1, 1200)).bounds[3]
+    stem_poly = next((p for p in polys(g) if p.contains(LineString([(a, 350), (b, 350)]).centroid)), g)
+    top = stem_poly.intersection(box(a - 1, 0, b + 1, 1120)).bounds[3]
     return unary_union([g, foot(mid - 310, mid + 330, 0, h), foot(a - 250, mid, top - h - 55, h)])
 
 def pentagon(cx, cy, r):
@@ -302,7 +303,8 @@ def latin(g, n, ch, d_in, stem, master, zero_width):
         s = (ROOM - own) / (b - a - own)
         add = own * (1 - s) * (.9 if crowded else 1)
         if tight:
-            add = min(add, 30.0 if base == '\u2030' else 38.0)
+            cap = 48.0 if base == '\u2030' else 38.0 if base == '\u00c6' else 58.0
+            add = min(add, cap)
         if ch and ch in '\u00c5\u00e5\u016e\u016f\u1e98\u1e99':
             # keep upper ring accent un-squished and open above the compressed base letter
             y_cut = 1030 if ch in '\u00c5\u016e' else 740

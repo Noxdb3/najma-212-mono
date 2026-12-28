@@ -8,11 +8,11 @@
     <contour>
       <point x="253" y="445" type="line"/>
       <point x="253" y="0" type="line"/>
-      <point x="427" y="88" type="line"/>
+      <point x="427" y="89" type="line"/>
       <point x="427" y="445" type="line"/>
       <point x="625" y="1001" type="line"/>
-      <point x="433" y="1001" type="line"/>
-      <point x="375" y="630" type="line"/>
+      <point x="434" y="1001" type="line"/>
+      <point x="340" y="631" type="line"/>
       <point x="246" y="1001" type="line"/>
       <point x="55" y="1001" type="line"/>
     </contour>
@@ -20,8 +20,8 @@
       <point x="175" y="1066" type="line"/>
       <point x="309" y="1122" type="line"/>
       <point x="419" y="1062" type="line"/>
-      <point x="504" y="1141" type="line"/>
-      <point x="504" y="1245" type="line"/>
+      <point x="505" y="1140" type="line"/>
+      <point x="505" y="1245" type="line"/>
       <point x="374" y="1189" type="line"/>
       <point x="267" y="1249" type="line"/>
       <point x="175" y="1171" type="line"/>

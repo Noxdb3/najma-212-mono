@@ -9,13 +9,13 @@
       <point x="597" y="917" type="line"/>
       <point x="622" y="1141" type="line"/>
       <point x="514" y="1089" type="line"/>
-      <point x="505" y="1006" type="line"/>
+      <point x="504" y="1006" type="line"/>
       <point x="414" y="1006" type="line"/>
       <point x="414" y="917" type="line"/>
     </contour>
     <contour>
       <point x="58" y="387" type="line"/>
-      <point x="346" y="2" type="line"/>
+      <point x="321" y="2" type="line"/>
       <point x="585" y="387" type="line"/>
       <point x="496" y="1006" type="line"/>
       <point x="147" y="1006" type="line"/>
@@ -23,14 +23,14 @@
     <contour>
       <point x="401" y="898" type="line"/>
       <point x="469" y="426" type="line"/>
-      <point x="345" y="139" type="line"/>
+      <point x="321" y="138" type="line"/>
       <point x="174" y="426" type="line"/>
       <point x="241" y="898" type="line"/>
     </contour>
     <contour>
       <point x="270" y="-150" type="line"/>
-      <point x="347" y="-185" type="line"/>
-      <point x="373" y="-149" type="line"/>
+      <point x="321" y="-185" type="line"/>
+      <point x="373" y="-150" type="line"/>
       <point x="364" y="-90" type="line"/>
       <point x="278" y="-90" type="line"/>
     </contour>

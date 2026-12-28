@@ -33,10 +33,10 @@
     </contour>
     <contour>
       <point x="220" y="441" type="line"/>
-      <point x="391" y="243" type="line"/>
+      <point x="365" y="243" type="line"/>
       <point x="471" y="373" type="line"/>
-      <point x="471" y="444" type="line"/>
-      <point x="339" y="314" type="line"/>
+      <point x="443" y="444" type="line"/>
+      <point x="365" y="314" type="line"/>
       <point x="309" y="462" type="line"/>
       <point x="342" y="702" type="line"/>
       <point x="446" y="702" type="line"/>

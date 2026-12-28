@@ -10,16 +10,16 @@
       <point x="514" y="1100" type="line"/>
       <point x="514" y="717" type="line"/>
       <point x="157" y="717" type="line"/>
-      <point x="57" y="284" type="line"/>
+      <point x="56" y="284" type="line"/>
       <point x="331" y="0" type="line"/>
       <point x="623" y="162" type="line"/>
     </contour>
     <contour>
-      <point x="514" y="629" type="line"/>
-      <point x="514" y="210" type="line"/>
+      <point x="514" y="628" type="line"/>
+      <point x="514" y="211" type="line"/>
       <point x="357" y="110" type="line"/>
       <point x="159" y="316" type="line"/>
-      <point x="243" y="629" type="line"/>
+      <point x="243" y="628" type="line"/>
     </contour>
   </outline>
   <lib>

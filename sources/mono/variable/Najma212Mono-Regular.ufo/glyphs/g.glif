@@ -6,7 +6,7 @@
   <anchor x="339" y="-410" name="bottom"/>
   <outline>
     <contour>
-      <point x="515" y="213" type="line"/>
+      <point x="514" y="213" type="line"/>
       <point x="513" y="-71" type="line"/>
       <point x="351" y="-234" type="line"/>
       <point x="168" y="-234" type="line"/>
@@ -16,14 +16,14 @@
       <point x="624" y="720" type="line"/>
       <point x="158" y="720" type="line"/>
       <point x="55" y="303" type="line"/>
-      <point x="351" y="5" type="line"/>
+      <point x="341" y="5" type="line"/>
     </contour>
     <contour>
-      <point x="513" y="635" type="line"/>
+      <point x="513" y="634" type="line"/>
       <point x="513" y="316" type="line"/>
-      <point x="349" y="145" type="line"/>
+      <point x="340" y="145" type="line"/>
       <point x="161" y="335" type="line"/>
-      <point x="236" y="635" type="line"/>
+      <point x="236" y="634" type="line"/>
     </contour>
   </outline>
   <lib>

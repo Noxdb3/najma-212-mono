@@ -28,13 +28,13 @@
       <point x="522" y="998" type="line"/>
     </contour>
     <contour>
-      <point x="505" y="-12" type="line"/>
+      <point x="531" y="-12" type="line"/>
       <point x="579" y="18" type="line"/>
       <point x="579" y="110" type="line"/>
       <point x="611" y="110" type="line"/>
       <point x="617" y="145" type="line"/>
       <point x="579" y="145" type="line"/>
-      <point x="579" y="287" type="line"/>
+      <point x="553" y="287" type="line"/>
       <point x="505" y="257" type="line"/>
       <point x="505" y="145" type="line"/>
       <point x="448" y="145" type="line"/>

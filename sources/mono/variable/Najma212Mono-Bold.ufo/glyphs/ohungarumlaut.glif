@@ -7,7 +7,7 @@
   <outline>
     <contour>
       <point x="46" y="280" type="line"/>
-      <point x="359" y="0" type="line"/>
+      <point x="340" y="0" type="line"/>
       <point x="634" y="280" type="line"/>
       <point x="533" y="727" type="line"/>
       <point x="147" y="727" type="line"/>
@@ -15,21 +15,21 @@
     <contour>
       <point x="403" y="585" type="line"/>
       <point x="461" y="330" type="line"/>
-      <point x="323" y="181" type="line"/>
-      <point x="218" y="329" type="line"/>
+      <point x="340" y="181" type="line"/>
+      <point x="219" y="330" type="line"/>
       <point x="277" y="585" type="line"/>
     </contour>
     <contour>
       <point x="391" y="942" type="line"/>
       <point x="216" y="941" type="line"/>
-      <point x="140" y="772" type="line"/>
-      <point x="273" y="772" type="line"/>
+      <point x="139" y="771" type="line"/>
+      <point x="273" y="771" type="line"/>
     </contour>
     <contour>
-      <point x="542" y="942" type="line"/>
+      <point x="543" y="942" type="line"/>
       <point x="367" y="941" type="line"/>
-      <point x="291" y="772" type="line"/>
-      <point x="425" y="772" type="line"/>
+      <point x="291" y="771" type="line"/>
+      <point x="425" y="771" type="line"/>
     </contour>
   </outline>
   <lib>

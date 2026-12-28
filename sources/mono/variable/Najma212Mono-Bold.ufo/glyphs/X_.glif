@@ -9,13 +9,13 @@
       <point x="252" y="500" type="line"/>
       <point x="65" y="0" type="line"/>
       <point x="240" y="0" type="line"/>
-      <point x="303" y="364" type="line"/>
+      <point x="340" y="364" type="line"/>
       <point x="440" y="0" type="line"/>
       <point x="615" y="0" type="line"/>
       <point x="428" y="500" type="line"/>
       <point x="615" y="1000" type="line"/>
       <point x="440" y="1000" type="line"/>
-      <point x="377" y="636" type="line"/>
+      <point x="340" y="636" type="line"/>
       <point x="240" y="1000" type="line"/>
       <point x="65" y="1000" type="line"/>
     </contour>

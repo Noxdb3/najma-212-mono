@@ -12,23 +12,23 @@
       <point x="254" y="1022" type="line"/>
     </contour>
     <contour>
-      <point x="260" y="-145" type="line"/>
-      <point x="347" y="-198" type="line"/>
+      <point x="260" y="-144" type="line"/>
+      <point x="335" y="-198" type="line"/>
       <point x="411" y="-144" type="line"/>
-      <point x="388" y="-55" type="line"/>
-      <point x="283" y="-55" type="line"/>
+      <point x="388" y="-54" type="line"/>
+      <point x="282" y="-54" type="line"/>
     </contour>
     <contour>
-      <point x="597" y="-2" type="line"/>
-      <point x="631" y="130" type="line"/>
-      <point x="90" y="130" type="line"/>
-      <point x="56" y="-2" type="line"/>
+      <point x="598" y="-2" type="line"/>
+      <point x="632" y="131" type="line"/>
+      <point x="89" y="131" type="line"/>
+      <point x="55" y="-2" type="line"/>
     </contour>
     <contour>
-      <point x="330" y="908" type="line"/>
+      <point x="330" y="907" type="line"/>
       <point x="364" y="1040" type="line"/>
-      <point x="83" y="1040" type="line"/>
-      <point x="49" y="908" type="line"/>
+      <point x="82" y="1040" type="line"/>
+      <point x="48" y="907" type="line"/>
     </contour>
   </outline>
   <lib>

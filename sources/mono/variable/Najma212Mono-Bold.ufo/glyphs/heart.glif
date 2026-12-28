@@ -7,11 +7,11 @@
       <point x="618" y="531" type="line"/>
       <point x="571" y="860" type="line"/>
       <point x="380" y="920" type="line"/>
-      <point x="374" y="747" type="line"/>
+      <point x="340" y="747" type="line"/>
       <point x="300" y="920" type="line"/>
       <point x="109" y="860" type="line"/>
       <point x="62" y="531" type="line"/>
-      <point x="374" y="20" type="line"/>
+      <point x="340" y="20" type="line"/>
     </contour>
   </outline>
   <lib>

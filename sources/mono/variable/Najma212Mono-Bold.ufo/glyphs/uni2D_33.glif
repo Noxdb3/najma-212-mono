@@ -4,7 +4,7 @@
   <unicode hex="2D33"/>
   <outline>
     <contour>
-      <point x="374" y="342" type="line"/>
+      <point x="339" y="342" type="line"/>
       <point x="446" y="0" type="line"/>
       <point x="614" y="0" type="line"/>
       <point x="430" y="436" type="line"/>
@@ -17,7 +17,7 @@
       <point x="234" y="0" type="line"/>
     </contour>
     <contour>
-      <point x="304" y="561" type="line"/>
+      <point x="339" y="561" type="line"/>
       <point x="255" y="871" type="line"/>
       <point x="424" y="871" type="line"/>
     </contour>

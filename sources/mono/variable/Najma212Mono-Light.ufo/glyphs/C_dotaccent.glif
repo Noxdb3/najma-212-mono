@@ -7,20 +7,20 @@
   <outline>
     <contour>
       <point x="57" y="374" type="line"/>
-      <point x="386" y="0" type="line"/>
+      <point x="396" y="0" type="line"/>
       <point x="622" y="244" type="line"/>
-      <point x="622" y="348" type="line"/>
-      <point x="407" y="106" type="line"/>
+      <point x="622" y="349" type="line"/>
+      <point x="396" y="106" type="line"/>
       <point x="150" y="406" type="line"/>
       <point x="249" y="892" type="line"/>
       <point x="555" y="892" type="line"/>
-      <point x="594" y="979" type="line"/>
+      <point x="595" y="979" type="line"/>
       <point x="181" y="979" type="line"/>
     </contour>
     <contour>
       <point x="309" y="1124" type="line"/>
-      <point x="377" y="1075" type="line"/>
-      <point x="422" y="1125" type="line"/>
+      <point x="366" y="1075" type="line"/>
+      <point x="423" y="1124" type="line"/>
       <point x="407" y="1204" type="line"/>
       <point x="325" y="1204" type="line"/>
     </contour>

@@ -9,17 +9,17 @@
       <point x="120" y="828" type="line"/>
       <point x="247" y="828" type="line"/>
       <point x="247" y="-1" type="line"/>
-      <point x="416" y="85" type="line"/>
-      <point x="416" y="828" type="line"/>
+      <point x="417" y="85" type="line"/>
+      <point x="417" y="828" type="line"/>
       <point x="560" y="828" type="line"/>
       <point x="622" y="1000" type="line"/>
       <point x="58" y="1000" type="line"/>
     </contour>
     <contour>
-      <point x="193" y="-67" type="line"/>
-      <point x="193" y="-161" type="line"/>
-      <point x="487" y="-161" type="line"/>
-      <point x="487" y="-67" type="line"/>
+      <point x="192" y="-67" type="line"/>
+      <point x="192" y="-161" type="line"/>
+      <point x="488" y="-161" type="line"/>
+      <point x="488" y="-67" type="line"/>
     </contour>
   </outline>
   <lib>

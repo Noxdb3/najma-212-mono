@@ -12,15 +12,15 @@
       <point x="399" y="434" type="line"/>
       <point x="620" y="993" type="line"/>
       <point x="487" y="993" type="line"/>
-      <point x="361" y="562" type="line"/>
+      <point x="340" y="563" type="line"/>
       <point x="193" y="993" type="line"/>
       <point x="60" y="993" type="line"/>
     </contour>
     <contour>
       <point x="335" y="1085" type="line"/>
-      <point x="435" y="1212" type="line"/>
+      <point x="436" y="1212" type="line"/>
       <point x="299" y="1205" type="line"/>
-      <point x="242" y="1085" type="line"/>
+      <point x="241" y="1085" type="line"/>
     </contour>
   </outline>
   <lib>

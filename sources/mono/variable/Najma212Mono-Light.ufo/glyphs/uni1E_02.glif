@@ -30,7 +30,7 @@
     </contour>
     <contour>
       <point x="290" y="1130" type="line"/>
-      <point x="353" y="1085" type="line"/>
+      <point x="341" y="1085" type="line"/>
       <point x="393" y="1130" type="line"/>
       <point x="379" y="1204" type="line"/>
       <point x="304" y="1204" type="line"/>

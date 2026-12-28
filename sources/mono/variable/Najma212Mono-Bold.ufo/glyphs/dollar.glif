@@ -8,29 +8,29 @@
       <point x="99" y="573" type="line"/>
       <point x="425" y="390" type="line"/>
       <point x="451" y="241" type="line"/>
-      <point x="390" y="152" type="line"/>
-      <point x="132" y="152" type="line"/>
-      <point x="72" y="2" type="line"/>
+      <point x="390" y="153" type="line"/>
+      <point x="132" y="153" type="line"/>
+      <point x="71" y="2" type="line"/>
       <point x="470" y="2" type="line"/>
-      <point x="611" y="182" type="line"/>
-      <point x="551" y="503" type="line"/>
-      <point x="222" y="690" type="line"/>
-      <point x="252" y="848" type="line"/>
-      <point x="531" y="848" type="line"/>
+      <point x="611" y="183" type="line"/>
+      <point x="552" y="503" type="line"/>
+      <point x="223" y="690" type="line"/>
+      <point x="252" y="847" type="line"/>
+      <point x="531" y="847" type="line"/>
       <point x="592" y="998" type="line"/>
       <point x="129" y="998" type="line"/>
     </contour>
     <contour>
       <point x="277" y="1130" type="line"/>
-      <point x="277" y="965" type="line"/>
-      <point x="396" y="965" type="line"/>
+      <point x="277" y="964" type="line"/>
+      <point x="396" y="964" type="line"/>
       <point x="396" y="1130" type="line"/>
     </contour>
     <contour>
-      <point x="277" y="35" type="line"/>
+      <point x="277" y="36" type="line"/>
       <point x="277" y="-130" type="line"/>
       <point x="396" y="-130" type="line"/>
-      <point x="396" y="35" type="line"/>
+      <point x="396" y="36" type="line"/>
     </contour>
   </outline>
   <lib>

@@ -6,13 +6,13 @@
   <anchor x="340" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="149" y="63" type="line"/>
-      <point x="154" y="856" type="line"/>
+      <point x="148" y="63" type="line"/>
+      <point x="140" y="856" type="line"/>
       <point x="519" y="0" type="line"/>
       <point x="615" y="0" type="line"/>
       <point x="615" y="982" type="line"/>
-      <point x="531" y="937" type="line"/>
-      <point x="526" y="144" type="line"/>
+      <point x="532" y="937" type="line"/>
+      <point x="540" y="144" type="line"/>
       <point x="161" y="1000" type="line"/>
       <point x="65" y="1000" type="line"/>
       <point x="65" y="18" type="line"/>
