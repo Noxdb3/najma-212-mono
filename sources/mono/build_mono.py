@@ -303,7 +303,21 @@ def latin(g, n, ch, d_in, stem, master, zero_width):
         add = own * (1 - s) * (.9 if crowded else 1)
         if tight:
             add = min(add, 30.0 if base == '\u2030' else 38.0)
-        g = thicken(affinity.scale(g, s, 1, origin=(0, 0)), add)
+        if ch == '\u1e98':
+            # keep upper ring accent un-squished and open above the compressed w
+            ring_parts = [p for p in polys(g) if p.bounds[1] > 740]
+            base_parts = [p for p in polys(g) if p.bounds[1] <= 740]
+            if ring_parts and base_parts:
+                bg = thicken(affinity.scale(unary_union(base_parts), s, 1, origin=(0, 0)), add)
+                rg = unary_union(ring_parts)
+                rx0, _, rx1, _ = rg.bounds
+                bx0, _, bx1, _ = bg.bounds
+                rg = affinity.translate(rg, (bx0 + bx1) / 2 - (rx0 + rx1) / 2)
+                g = unary_union([bg, rg])
+            else:
+                g = thicken(affinity.scale(g, s, 1, origin=(0, 0)), add)
+        else:
+            g = thicken(affinity.scale(g, s, 1, origin=(0, 0)), add)
         a, _, b, _ = g.bounds
         scale *= s
     if base == 'j' and not zero_width:

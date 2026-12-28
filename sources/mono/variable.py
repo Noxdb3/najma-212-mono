@@ -141,7 +141,19 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
         add = own * (1 - s) * (.9 if crowded else 1)
         if tight:
             add = min(add, 30.0 if base == '\u2030' else 38.0)
-        cs = offset(move(cs, sx=s), add / 2, 0)
+        if ch == '\u1e98':
+            ring_cs = [c for c in cs if bounds([c])[1] > 740]
+            base_cs = [c for c in cs if bounds([c])[1] <= 740]
+            if ring_cs and base_cs:
+                base_cs = offset(move(base_cs, sx=s), add / 2, 0)
+                rx0, _, rx1, _ = bounds(ring_cs)
+                bx0, _, bx1, _ = bounds(base_cs)
+                ring_cs = move(ring_cs, dx=(bx0 + bx1) / 2 - (rx0 + rx1) / 2)
+                cs = base_cs + ring_cs
+            else:
+                cs = offset(move(cs, sx=s), add / 2, 0)
+        else:
+            cs = offset(move(cs, sx=s), add / 2, 0)
         a, _, b, _ = bounds(cs)
         scale *= s
     if base == 'j' and not zero_width:
