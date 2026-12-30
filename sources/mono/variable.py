@@ -249,6 +249,18 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
     if ch == '0' and not n.startswith('zero.slash'):
         a, b, e, f = bounds(cs)
         cs += rings(m.pentagon((a + e) / 2, (b + f) / 2, max(62, stem * .62)))
+    if ch == '\u2116':
+        # raise the underline bar (-) and little circle (o) so № sits cleanly balanced
+        raised = []
+        for c in cs:
+            a, b, e, f = bounds([c])
+            if a > 350 and f < 320:
+                raised.append([(x + 12, y + 95) for x, y in c])
+            elif a > 350 and b > 350:
+                raised.append([(x + 10, y + 85) for x, y in c])
+            else:
+                raised.append(c)
+        cs = raised
     if ch and ch in '\u01af\u01b0\u1ee8\u1ee9\u1eea\u1eeb\u1eec\u1eed\u1eee\u1eef\u1ef0\u1ef1\u01a0\u01a1\u1eda\u1edb\u1edc\u1edd\u1ede\u1edf\u1ee0\u1ee1\u1ee2\u1ee3':
         cs = smooth_horn_cs(cs)
     return cs, scale, shift

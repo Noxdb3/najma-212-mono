@@ -339,6 +339,18 @@ def latin(g, n, ch, d_in, stem, master, zero_width):
     if ch == '0' and not n.startswith('zero.slash'):
         x0, y0, x1, y1 = g.bounds
         g = unary_union([g, pentagon((x0 + x1) / 2, (y0 + y1) / 2, max(62, stem * .62))])
+    if ch == '\u2116':
+        # raise the underline bar (-) and little circle (o) so № sits cleanly balanced
+        raised = []
+        for p in polys(g):
+            x0, y0, x1, y1 = p.bounds
+            if x0 > 350 and y1 < 320:
+                raised.append(affinity.translate(p, 12, 95))
+            elif x0 > 350 and y0 > 350:
+                raised.append(affinity.translate(p, 10, 85))
+            else:
+                raised.append(p)
+        g = unary_union(raised)
     if ch and ch in '\u01af\u01b0\u1ee8\u1ee9\u1eea\u1eeb\u1eec\u1eed\u1eee\u1eef\u1ef0\u1ef1\u01a0\u01a1\u1eda\u1edb\u1edc\u1edd\u1ede\u1edf\u1ee0\u1ee1\u1ee2\u1ee3':
         import variable
         # replace the jagged stair-step horn with a smooth diagonal edge while keeping the static outline clean

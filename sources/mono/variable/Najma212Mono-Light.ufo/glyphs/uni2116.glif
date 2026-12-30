@@ -16,24 +16,24 @@
       <point x="64" y="16" type="line"/>
     </contour>
     <contour>
-      <point x="413" y="605" type="line"/>
-      <point x="514" y="427" type="line"/>
-      <point x="616" y="605" type="line"/>
-      <point x="584" y="895" type="line"/>
-      <point x="444" y="895" type="line"/>
+      <point x="423" y="690" type="line"/>
+      <point x="524" y="512" type="line"/>
+      <point x="626" y="690" type="line"/>
+      <point x="594" y="980" type="line"/>
+      <point x="454" y="980" type="line"/>
     </contour>
     <contour>
-      <point x="536" y="859" type="line"/>
-      <point x="562" y="618" type="line"/>
-      <point x="514" y="471" type="line"/>
-      <point x="466" y="618" type="line"/>
-      <point x="492" y="859" type="line"/>
+      <point x="546" y="944" type="line"/>
+      <point x="572" y="703" type="line"/>
+      <point x="524" y="556" type="line"/>
+      <point x="476" y="703" type="line"/>
+      <point x="502" y="944" type="line"/>
     </contour>
     <contour>
-      <point x="417" y="238" type="line"/>
-      <point x="417" y="183" type="line"/>
-      <point x="612" y="183" type="line"/>
-      <point x="612" y="238" type="line"/>
+      <point x="429" y="333" type="line"/>
+      <point x="429" y="278" type="line"/>
+      <point x="624" y="278" type="line"/>
+      <point x="624" y="333" type="line"/>
     </contour>
   </outline>
   <lib>
