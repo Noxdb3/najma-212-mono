@@ -339,6 +339,35 @@ def latin(g, n, ch, d_in, stem, master, zero_width):
     if ch == '0' and not n.startswith('zero.slash'):
         x0, y0, x1, y1 = g.bounds
         g = unary_union([g, pentagon((x0 + x1) / 2, (y0 + y1) / 2, max(62, stem * .62))])
+    if ch and ch in '\u01af\u01b0\u1ee8\u1ee9\u1eea\u1eeb\u1eec\u1eed\u1eee\u1eef\u1ef0\u1ef1\u01a0\u01a1\u1eda\u1edb\u1edc\u1edd\u1ede\u1edf\u1ee0\u1ee1\u1ee2\u1ee3':
+        import variable
+        # replace the jagged stair-step horn with a smooth diagonal edge while keeping the static outline clean
+        raw_parts = []
+        for p in polys(g):
+            c = list(p.exterior.coords)[:-1]
+            # Smooth any 2-step notch on the upper-right horn edge (flat step + short rise to tip)
+            if len(c) >= 6:
+                xs = [pt[0] for pt in c]; ys = [pt[1] for pt in c]
+                x_max, y_max = max(xs), max(ys)
+                y_cut = 1000 if ch in '\u01af\u1ee8\u1eea\u1eec\u1eee\u1ef0\u01a0\u1eda\u1edc\u1ede\u1ee0\u1ee2' else 720
+                if y_max > y_cut + 20 and len(c) > 8:
+                    # Find horn tip vertex (max x near top) and replace stair vertices with a straight line
+                    tip_i = max((i for i, pt in enumerate(c) if pt[1] > y_cut + 10), key=lambda i: c[i][0], default=None)
+                    if tip_i is not None:
+                        nc = len(c)
+                        for sdir in (-1, 1):
+                            i1 = (tip_i + sdir) % nc
+                            i2 = (tip_i + 2 * sdir) % nc
+                            i3 = (tip_i + 3 * sdir) % nc
+                            if (c[i1][1] < c[tip_i][1] - 10 and c[i2][1] < c[i1][1] + 5 and c[i3][1] < c[tip_i][1] - 10
+                                    and c[i3][1] >= y_cut - 20 and c[i2][0] < c[tip_i][0] - 20):
+                                p_b, p_a = c[tip_i], c[i3]
+                                c[i1] = (p_b[0] + (p_a[0] - p_b[0]) * 0.33, p_b[1] + (p_a[1] - p_b[1]) * 0.33)
+                                c[i2] = (p_b[0] + (p_a[0] - p_b[0]) * 0.67, p_b[1] + (p_a[1] - p_b[1]) * 0.67)
+                                p = Polygon(c, [list(r.coords)[:-1] for r in p.interiors]).buffer(0)
+                                break
+            raw_parts.append(p)
+        g = unary_union(raw_parts)
     return g, scale, shift
 
 def draw(glyph, g):

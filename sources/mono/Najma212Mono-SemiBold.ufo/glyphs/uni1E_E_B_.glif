@@ -6,6 +6,7 @@
   <anchor x="340" y="-70" name="bottom"/>
   <outline>
     <contour>
+      <point x="62" y="658" type="line"/>
       <point x="62" y="256" type="line"/>
       <point x="242" y="0" type="line"/>
       <point x="310" y="0" type="line"/>
@@ -25,7 +26,6 @@
       <point x="200" y="300" type="line"/>
       <point x="200" y="722" type="line"/>
       <point x="131" y="722" type="line"/>
-      <point x="62" y="658" type="line"/>
     </contour>
     <contour>
       <point x="263" y="781" type="line"/>

@@ -98,6 +98,34 @@ def arabic(cs, n, adv, d):
     keep = lambda x: (left and x <= -8) or (right and x >= adv + 8)
     return move(offset(cs, -d, -d, keep), dy=-d)
 
+def smooth_horn_cs(cs):
+    """remove the 2-step staircase on the 6-point horn contour by placing the two inner notch points on the diagonal"""
+    out = []
+    for c in cs:
+        if len(c) == 6:
+            # Find the longest top-to-bottom outer bottom edge, then straighten the opposite 2-point stair
+            ys = [p[1] for p in c]
+            y_min, y_max = min(ys), max(ys)
+            if y_max - y_min > 120:
+                idx_max = ys.index(y_max)
+                # Walk both sides from idx_max to find the corner at ~y_min+100 (where the stem meets the horn)
+                p_tip = c[idx_max]
+                p_prev = c[(idx_max - 2) % 6]
+                p_next = c[(idx_max + 2) % 6]
+                # The stair side is the one with the intermediate corner strictly below y_max and above y_min + 60
+                for step in (-1, 1):
+                    i1 = (idx_max + step) % 6
+                    i2 = (idx_max + 2 * step) % 6
+                    i3 = (idx_max + 3 * step) % 6
+                    if y_min + 40 < c[i1][1] < y_max - 15 and y_min + 40 < c[i2][1] < y_max - 15 and c[i2][1] <= c[i1][1] + 5:
+                        p_a, p_b = c[i3], p_tip
+                        c = list(c)
+                        c[i1] = (p_b[0] + (p_a[0] - p_b[0]) * 0.33, p_b[1] + (p_a[1] - p_b[1]) * 0.33)
+                        c[i2] = (p_b[0] + (p_a[0] - p_b[0]) * 0.67, p_b[1] + (p_a[1] - p_b[1]) * 0.67)
+                        break
+        out.append(c)
+    return out
+
 def latin(cs, n, ch, d_in, stem, master, zero_width):
     if ch == '@':
         a, b, c, e = bounds(cs)
@@ -221,6 +249,8 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
     if ch == '0' and not n.startswith('zero.slash'):
         a, b, e, f = bounds(cs)
         cs += rings(m.pentagon((a + e) / 2, (b + f) / 2, max(62, stem * .62)))
+    if ch and ch in '\u01af\u01b0\u1ee8\u1ee9\u1eea\u1eeb\u1eec\u1eed\u1eee\u1eef\u1ef0\u1ef1\u01a0\u01a1\u1eda\u1edb\u1edc\u1edd\u1ede\u1edf\u1ee0\u1ee1\u1ee2\u1ee3':
+        cs = smooth_horn_cs(cs)
     return cs, scale, shift
 
 def chevron(tip, back, yc, h, t):
