@@ -142,7 +142,7 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
                 bars = [m.foot(mid - 330, mid + 330, 0, h), m.foot(mid - 330, mid + 330, 1000 - h, h)]
             else:
                 cs = [[(x, h / 2 if -150 < y < h / 2 and a - 40 <= x <= b + 40 else y) for x, y in c] if is_stem(c) else c for c in cs]
-                top = max(y for c in cs for x, y in c if a - 40 <= x <= b + 40 and y <= 1200)
+                top = max(y for c in cs if is_stem(c) for x, y in c if a - 40 <= x <= b + 40 and y <= 1120)
                 bars = [m.foot(mid - 310, mid + 330, 0, h), m.foot(a - 250, mid, top - h - 55, h)]
             extra = [r for g in bars for r in rings(g)]
     if ch in ('(', ')'): cs = rings(m.paren(box(*bounds(cs)), stem, ch == '('))
