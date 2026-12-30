@@ -6,34 +6,34 @@
   <anchor x="339" y="-70" name="bottom"/>
   <outline>
     <contour>
-      <point x="513" y="160" type="line"/>
-      <point x="513" y="3" type="line"/>
-      <point x="633" y="3" type="line"/>
-      <point x="633" y="719" type="line"/>
-      <point x="151" y="719" type="line"/>
-      <point x="45" y="283" type="line"/>
+      <point x="519" y="167" type="line"/>
+      <point x="519" y="0" type="line"/>
+      <point x="627" y="0" type="line"/>
+      <point x="627" y="709" type="line"/>
+      <point x="156" y="709" type="line"/>
+      <point x="52" y="278" type="line"/>
       <point x="342" y="0" type="line"/>
     </contour>
     <contour>
-      <point x="504" y="613" type="line"/>
-      <point x="504" y="293" type="line"/>
-      <point x="340" y="115" type="line"/>
-      <point x="172" y="322" type="line"/>
-      <point x="243" y="613" type="line"/>
+      <point x="511" y="614" type="line"/>
+      <point x="511" y="284" type="line"/>
+      <point x="340" y="98" type="line"/>
+      <point x="165" y="314" type="line"/>
+      <point x="238" y="614" type="line"/>
     </contour>
     <contour>
       <point x="340" y="777" type="line"/>
-      <point x="480" y="873" type="line"/>
-      <point x="426" y="1026" type="line"/>
-      <point x="254" y="1026" type="line"/>
-      <point x="200" y="873" type="line"/>
+      <point x="468" y="870" type="line"/>
+      <point x="419" y="1021" type="line"/>
+      <point x="260" y="1021" type="line"/>
+      <point x="211" y="870" type="line"/>
     </contour>
     <contour>
-      <point x="411" y="885" type="line"/>
-      <point x="340" y="841" type="line"/>
-      <point x="269" y="885" type="line"/>
-      <point x="297" y="960" type="line"/>
-      <point x="383" y="960" type="line"/>
+      <point x="340" y="835" type="line"/>
+      <point x="267" y="888" type="line"/>
+      <point x="295" y="973" type="line"/>
+      <point x="384" y="973" type="line"/>
+      <point x="412" y="888" type="line"/>
     </contour>
   </outline>
   <lib>

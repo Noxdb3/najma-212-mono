@@ -102,6 +102,15 @@ def pentagon(cx, cy, r):
     """the star's core, point down"""
     return Polygon([(cx + r * math.cos(math.radians(a)), cy + r * math.sin(math.radians(a))) for a in (-90, -18, 54, 126, 198)])
 
+def uniform_ring(cx, y_bot, stem, r=135):
+    """regular pentagonal ring, point down, with mathematically equal perpendicular thickness on all 5 sides"""
+    t = min(60.0, max(44.0, stem * 0.44))
+    r_in = r - t / math.cos(math.radians(36))
+    cy = y_bot + r
+    return pentagon(cx, cy, r).difference(pentagon(cx, cy, r_in))
+
+RING_CHARS = '\u00c5\u00e5\u016e\u016f\u1e98\u1e99'
+
 PUNCT = '.,:;!?¡¿·…'
 
 def grow_dots(g, stem, k=1.28):
@@ -305,19 +314,12 @@ def latin(g, n, ch, d_in, stem, master, zero_width):
         if tight:
             cap = 48.0 if base == '\u2030' else 38.0 if base == '\u00c6' else 58.0
             add = min(add, cap)
-        if ch and ch in '\u00c5\u00e5\u016e\u016f\u1e98\u1e99':
-            # keep upper ring accent un-squished and open above the compressed base letter
+        if ch and ch in RING_CHARS:
+            # drop source ring; uniform_ring() adds a perfectly equal-thickness pentagon after even_out()
             y_cut = 1030 if ch in '\u00c5\u016e' else 740
-            ring_parts = [p for p in polys(g) if p.bounds[1] > y_cut]
             base_parts = [p for p in polys(g) if p.bounds[1] <= y_cut]
-            if ring_parts and base_parts:
-                bg = thicken(affinity.scale(unary_union(base_parts), s, 1, origin=(0, 0)), add)
-                rg = unary_union(ring_parts)
-                rx0, ry0, rx1, _ = rg.bounds
-                bx0, _, bx1, by1 = bg.bounds
-                dy = max(0, (by1 + 65) - ry0)
-                rg = affinity.translate(rg, (bx0 + bx1) / 2 - (rx0 + rx1) / 2, dy)
-                g = unary_union([bg, rg])
+            if base_parts:
+                g = thicken(affinity.scale(unary_union(base_parts), s, 1, origin=(0, 0)), add)
             else:
                 g = thicken(affinity.scale(g, s, 1, origin=(0, 0)), add)
         else:
@@ -423,9 +425,26 @@ def build(style, weight, masters, variable=None):
     ref = sorted(measure(geo[cm[ord(c)]][0]) for c in 'abdehnopqHNEFLTUPDB')[9]
     for n, (g, ch) in geo.items():
         if n in latin_names and ch:
-            x0, y0, x1, y1 = variable.bounds(g) if variable else g.bounds
-            if (unicodedata.category(ch) in ('Lu', 'Ll', 'Nd') or ch in EVEN) and max(x1 - x0, y1 - y0) > 260:
-                g = (variable.even_out if variable else even_out)(g, ref, ch)
+            if ch in RING_CHARS:
+                if not variable:
+                    y_cut = 1030 if ch in '\u00c5\u016e' else 740
+                    base_parts = [p for p in polys(g) if p.bounds[1] <= y_cut]
+                    if base_parts:
+                        g = unary_union(base_parts)
+                        bx0, _, bx1, by1 = g.bounds
+                        g = even_out(g, ref, ch)
+                        g = unary_union([g, uniform_ring((bx0 + bx1) / 2, by1 + 68, stem)])
+                else:
+                    y_cut = 1030 if ch in '\u00c5\u016e' else 740
+                    base_cs = [c for c in g if variable.bounds([c])[1] <= y_cut]
+                    if base_cs:
+                        base_cs = variable.even_out(base_cs, ref, ch)
+                        bx0, _, bx1, by1 = variable.bounds(base_cs)
+                        g = base_cs + variable.rings(uniform_ring((bx0 + bx1) / 2, by1 + 68, stem))
+            else:
+                x0, y0, x1, y1 = variable.bounds(g) if variable else g.bounds
+                if (unicodedata.category(ch) in ('Lu', 'Ll', 'Nd') or ch in EVEN) and max(x1 - x0, y1 - y0) > 260:
+                    g = (variable.even_out if variable else even_out)(g, ref, ch)
         (variable.draw if variable else draw)(ufo[n], g)
     for n, g in (variable.ligatures(stem) if variable else shapes(stem, 2 * CELL)).items():
         q = ufo.newGlyph(n); q.width = 2 * CELL; (variable.draw if variable else draw)(q, g)

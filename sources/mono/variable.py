@@ -179,15 +179,9 @@ def latin(cs, n, ch, d_in, stem, master, zero_width):
             add = min(add, cap)
         if ch and ch in RING_CHARS:
             y_cut = 1030 if ch in '\u00c5\u016e' else 740
-            ring_cs = [c for c in cs if bounds([c])[1] > y_cut]
             base_cs = [c for c in cs if bounds([c])[1] <= y_cut]
-            if ring_cs and base_cs:
-                base_cs = offset(move(base_cs, sx=s), add / 2, 0)
-                rx0, ry0, rx1, _ = bounds(ring_cs)
-                bx0, _, bx1, by1 = bounds(base_cs)
-                dy = max(0, (by1 + 65) - ry0)
-                ring_cs = move(ring_cs, dx=(bx0 + bx1) / 2 - (rx0 + rx1) / 2, dy=dy)
-                cs = base_cs + ring_cs
+            if base_cs:
+                cs = offset(move(base_cs, sx=s), add / 2, 0)
             else:
                 cs = offset(move(cs, sx=s), add / 2, 0)
         else:
